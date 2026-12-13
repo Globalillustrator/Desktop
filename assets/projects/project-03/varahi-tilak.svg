@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#1A1410"/>
+  <!-- inverted triangle (tilak) -->
+  <path d="M120 120 L280 120 L200 280 Z" fill="none" stroke="#B8965E" stroke-width="2"/>
+  <!-- inner inverted triangle -->
+  <path d="M150 140 L250 140 L200 240 Z" fill="none" stroke="#8B6F47" stroke-width="1.5"/>
+  <!-- V inside -->
+  <g transform="translate(160,140)">
+    <path d="M65 0 L40 75 L15 0 H0 L40 95 L80 0 H65 Z" fill="#B8965E"/>
+    <path d="M40 35 L50 0 H30 L40 35 Z" fill="#B8965E"/>
+  </g>
+  <!-- dot (third eye) -->
+  <circle cx="200" cy="105" r="5" fill="#B8965E"/>
+  <text x="200" y="375" font-family="Poppins, Helvetica, Arial, sans-serif" font-size="12" fill="#555" text-anchor="middle" opacity="0.5">Tilak · Shakti</text>
+</svg>

@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Varahi — Illustration Guidelines. A consistent illustration language reflecting Varahi's identity as a luxury South Indian heritage handicrafts brand.">
+  <title>Varahi — Illustration Guidelines</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+  /* ============================================================
+     VARAHI — ILLUSTRATION GUIDELINES
+     Luxury South Indian heritage brand. 8 sections + DO/DON'T.
+     White editorial document with one dark charcoal gallery section.
+     ============================================================ */
+  :root{
+    --black:#000000; --white:#FFFFFF;
+    --lt:#EEEEEE; --med:#A0A0A0; --dk:#555555;
+    --charcoal:#1A1A1A; --charcoal-2:#222222;
+    --line:#D8D8D8; --line-soft:#E8E8E8;
+    --text:#333333; --mute:#888888;
+    --maxw:1200px; --pad:56px;
+    --font:'Poppins',Helvetica,Arial,sans-serif;
+    /* Functional colours */
+    --c-success:#2E7D32; --c-error:#C62828; --c-warning:#F9A825; --c-info:#1565C0;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{font-family:var(--font);font-size:14px;line-height:1.7;color:var(--text);background:var(--white);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+  img,svg{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  .doc{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}
+  .doc--wide{max-width:100%;padding:0}
+  .doc--wide-inner{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}
+
+  /* ---------- Header ---------- */
+  .hd{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+  .hd__inner{display:flex;justify-content:space-between;align-items:flex-start;height:64px}
+  .hd__left{font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--black);line-height:1.2}
+  .hd__left span{display:block;font-weight:400;color:var(--mute);font-size:13px}
+  .hd__right{font-size:14px;font-weight:700;letter-spacing:.2em;color:var(--black)}
+
+  /* ---------- Section ---------- */
+  .sec{padding:80px 0;border-bottom:1px solid var(--line)}
+  .sec:last-of-type{border-bottom:none}
+  .sec--dark{background:var(--charcoal);color:var(--white);border-bottom:none}
+  .sec__head{text-align:center;margin-bottom:48px}
+  .sec__num{display:block;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--mute);margin-bottom:12px}
+  .sec--dark .sec__num{color:var(--med)}
+  .sec__title{font-size:22px;font-weight:600;letter-spacing:.01em;color:var(--black);line-height:1.3}
+  .sec--dark .sec__title{color:var(--white)}
+  .sec__desc{max-width:680px;margin:20px auto 0;font-size:14px;line-height:1.75;color:var(--text)}
+  .sec--dark .sec__desc{color:#BBBBBB}
+  .sec__sub{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);text-align:center;margin:40px auto 24px}
+  .sec--dark .sec__sub{color:var(--med)}
+
+  /* ---------- Grids ---------- */
+  .grid{display:grid;gap:20px}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .grid-4{grid-template-columns:repeat(4,1fr)}
+  .grid-5{grid-template-columns:repeat(5,1fr)}
+
+  /* ---------- Principle cards ---------- */
+  .principles{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:40px}
+  .principle{text-align:center;padding:32px 20px;border:1px solid var(--line-soft)}
+  .principle__num{font-size:32px;font-weight:300;color:var(--lt);line-height:1;margin-bottom:16px}
+  .principle__title{font-size:13px;font-weight:600;color:var(--black);margin-bottom:10px}
+  .principle__desc{font-size:12px;color:var(--mute);line-height:1.65}
+
+  /* ---------- Illustration tile ---------- */
+  .ill{aspect-ratio:1;display:flex;align-items:center;justify-content:center;border:1px solid var(--line-soft);background:var(--white);padding:18%}
+  .ill--lt{background:var(--lt)}
+  .ill--dk{background:var(--dk)}
+  .ill--charcoal{background:var(--charcoal)}
+  .ill svg{width:100%;height:100%}
+  .ill__row-label{text-align:center;font-size:11px;font-weight:500;letter-spacing:.08em;color:var(--mute);margin-top:10px;text-transform:uppercase}
+
+  /* ---------- Construction panel ---------- */
+  .panel{background:var(--white);border:1px solid var(--line-soft);padding:32px 24px;text-align:center}
+  .sec--dark .panel{background:var(--charcoal-2);border-color:#333}
+  .panel__title{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:16px}
+  .sec--dark .panel__title{color:var(--med)}
+  .panel__note{font-size:11px;color:var(--mute);margin-top:14px;line-height:1.6}
+  .sec--dark .panel__note{color:#999}
+  .panel svg{margin:0 auto}
+
+  /* ---------- Shape composition ---------- */
+  .shape{text-align:center}
+  .shape__preview{aspect-ratio:1;border:1px solid var(--line-soft);display:flex;align-items:center;justify-content:center;background:var(--white);padding:20%}
+  .shape__name{font-size:12px;font-weight:600;color:var(--black);margin-top:14px;letter-spacing:.04em}
+  .shape__note{font-size:11px;color:var(--mute);margin-top:4px}
+
+  /* ---------- Progression (Section 04) ---------- */
+  .prog{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;align-items:center;margin-top:32px}
+  .prog__step{text-align:center}
+  .prog__box{aspect-ratio:1;border:1px solid var(--line-soft);display:flex;align-items:center;justify-content:center;background:var(--white);padding:15%}
+  .prog__box svg{width:100%;height:100%}
+  .prog__label{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-top:12px}
+
+  /* ---------- Swatches ---------- */
+  .sw{display:flex;flex-direction:column}
+  .sw__chip{height:110px;border:1px solid var(--line-soft)}
+  .sw__body{padding:12px 14px;background:var(--white);border:1px solid var(--line-soft);border-top:none;flex:1}
+  .sw__name{font-size:12px;font-weight:600;color:var(--black);margin-bottom:2px}
+  .sw__sub{font-size:9px;color:var(--mute);letter-spacing:.04em;margin-bottom:6px;text-transform:uppercase}
+  .sw__code{font-size:10px;color:var(--text);line-height:1.6}
+  .sw--placeholder .sw__name::after{content:" · editable";font-size:9px;color:var(--c-warning);font-weight:400}
+
+  /* ---------- Background combination demo ---------- */
+  .bgdemo{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .bgdemo__tile{aspect-ratio:1;display:flex;align-items:center;justify-content:center;padding:22%}
+  .bgdemo__tile svg{width:100%;height:100%}
+  .bgdemo__label{text-align:center;font-size:11px;font-weight:500;color:var(--mute);margin-top:10px;text-transform:uppercase;letter-spacing:.06em}
+
+  /* ---------- Dark gallery ---------- */
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+  .gallery__item{background:var(--charcoal-2);border:1px solid #333;overflow:hidden}
+  .gallery__media{aspect-ratio:1;display:flex;align-items:center;justify-content:center;padding:18%}
+  .gallery__media--wide{aspect-ratio:16/9}
+  .gallery__media--tall{aspect-ratio:3/4}
+  .gallery__media svg{width:100%;height:100%}
+  .gallery__cap{padding:14px 16px;font-size:11px;color:var(--med);letter-spacing:.04em;text-transform:uppercase}
+
+  /* ---------- UI icons ---------- */
+  .uiicons{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
+  .uiicon{text-align:center}
+  .uiicon__tile{aspect-ratio:1;display:flex;align-items:center;justify-content:center;background:var(--white);border:1px solid var(--line-soft);padding:22%}
+  .uiicon__tile svg{width:100%;height:100%}
+  .uiicon__label{font-size:11px;font-weight:500;color:var(--text);margin-top:12px;letter-spacing:.02em}
+
+  /* ---------- Mobile mockup ---------- */
+  .mockups{display:grid;grid-template-columns:repeat(2,1fr);gap:40px;margin-top:32px;justify-items:center}
+  .mockup{width:300px;max-width:100%}
+  .mockup__frame{background:var(--charcoal);border-radius:28px;padding:10px;box-shadow:0 4px 24px rgba(0,0,0,.12)}
+  .mockup__screen{background:var(--white);border-radius:20px;overflow:hidden;aspect-ratio:9/16;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px 24px;text-align:center}
+  .mockup__icon{width:72px;height:72px;margin-bottom:20px}
+  .mockup__title{font-size:17px;font-weight:600;color:var(--black);margin-bottom:10px}
+  .mockup__msg{font-size:12px;color:var(--mute);line-height:1.6;margin-bottom:24px;max-width:200px}
+  .mockup__btn{font-size:12px;font-weight:600;padding:11px 24px;border-radius:6px;width:100%;max-width:180px}
+  .mockup__btn--primary{background:var(--black);color:var(--white)}
+  .mockup__btn--success{background:var(--c-success);color:var(--white)}
+  .mockup__cap{font-size:11px;color:var(--mute);text-align:center;margin-top:16px;text-transform:uppercase;letter-spacing:.08em}
+  .mockup__ref{font-size:10px;color:var(--med);margin-top:6px}
+
+  /* ---------- DO / DON'T ---------- */
+  .dd{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:32px}
+  .dd__col{padding:32px;border:1px solid var(--line-soft)}
+  .dd__col--do{border-left:3px solid var(--black)}
+  .dd__col--dont{border-left:3px solid var(--med)}
+  .dd__title{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:20px}
+  .dd__title--do{color:var(--black)}
+  .dd__title--dont{color:var(--med)}
+  .dd__list{display:grid;gap:12px}
+  .dd__list li{display:flex;align-items:flex-start;gap:10px;font-size:13px;line-height:1.6;color:var(--text)}
+  .dd__list li::before{content:'';width:6px;height:6px;margin-top:8px;flex:0 0 6px}
+  .dd__col--do .dd__list li::before{background:var(--black)}
+  .dd__col--dont .dd__list li::before{background:var(--med)}
+
+  /* ---------- Doc footer ---------- */
+  .docfoot{padding:48px 0 64px;border-top:1px solid var(--line);text-align:center;background:var(--white)}
+  .docfoot__rule{width:32px;height:1px;background:var(--black);margin:0 auto 20px}
+  .docfoot__brand{font-size:14px;font-weight:700;letter-spacing:.2em;color:var(--black);margin-bottom:8px}
+  .docfoot__text{font-size:10px;color:var(--mute);letter-spacing:.12em;text-transform:uppercase}
+
+  /* ---------- Back link ---------- */
+  .back{position:fixed;bottom:24px;left:24px;z-index:50;font-size:11px;font-weight:500;letter-spacing:.06em;color:var(--mute);background:var(--white);border:1px solid var(--line);padding:8px 14px;text-decoration:none;transition:color .2s,border-color .2s}
+  .back:hover{color:var(--black);border-color:var(--black)}
+
+  /* ---------- Lightbox ---------- */
+  .lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;padding:48px;cursor:zoom-out}
+  .lb.open{display:flex}
+  .lb svg{max-width:100%;max-height:90vh}
+
+  /* ---------- Responsive ---------- */
+  @media(max-width:900px){
+    :root{--pad:28px}
+    .sec{padding:52px 0}
+    .sec__title{font-size:18px}
+    .principles,.grid-5,.grid-4{grid-template-columns:repeat(2,1fr)}
+    .grid-3{grid-template-columns:1fr}
+    .prog{grid-template-columns:repeat(2,1fr);gap:20px}
+    .bgdemo,.uiicons{grid-template-columns:repeat(2,1fr)}
+    .gallery{grid-template-columns:repeat(2,1fr)}
+    .mockups{grid-template-columns:1fr;gap:32px}
+    .dd{grid-template-columns:1fr}
+  }
+  @media(max-width:520px){
+    :root{--pad:18px}
+    .principles,.grid-5,.grid-4,.grid-3,.grid-2,.bgdemo,.uiicons,.gallery{grid-template-columns:1fr}
+    .prog{grid-template-columns:1fr}
+    .hd__left span{display:none}
+  }
+  
+  /* ---------- Project header (consistent across all pages) ---------- */
+  .ph{position:sticky;top:0;z-index:100;background:#FFFFFF;border-bottom:1px solid #E5E5E5;}
+  .ph__inner{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:64px;max-width:1440px;margin:0 auto;padding:0 40px;}
+  .ph__brand{font-family:'Poppins',Helvetica,Arial,sans-serif;font-size:18px;font-weight:700;color:#171717;letter-spacing:.02em;justify-self:start;}
+  .ph__center{font-family:'Poppins',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-align:center;white-space:nowrap;}
+  .ph__center b{font-weight:600;color:#171717;}
+  .ph__sep{color:#CCC;margin:0 4px;}
+  .ph__grey{font-weight:400;color:#A0A0A0;}
+  .ph__back{justify-self:end;font-family:'Poppins',Helvetica,Arial,sans-serif;font-size:13px;font-weight:500;color:#171717;padding:8px 16px;border:1px solid #171717;border-radius:2px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:background .2s,color .2s;white-space:nowrap;}
+  .ph__back:hover{background:#171717;color:#fff;}
+  .ph__arrow{font-size:14px;}
+  @media(max-width:768px){
+    .ph__inner{grid-template-columns:auto auto;padding:0 20px;height:56px;}
+    .ph__center{display:none;}
+    .ph__back{font-size:12px;padding:6px 12px;}
+  }
+</style>
+</head>
+<body>
+  <!-- ============ PROJECT HEADER ============ -->
+  <header class="ph">
+    <div class="ph__inner">
+      <div class="ph__brand">VARAHI</div>
+      <div class="ph__center"><b>ILLUSTRATION GUIDELINES</b><span class="ph__sep">/</span><span class="ph__grey">BRAND IDENTITY</span></div>
+      <a class="ph__back" href="../index.html#competencies"><span class="ph__arrow">&larr;</span> Back to Portfolio</a>
+    </div>
+  </header>
+
+
+  <!-- ===== Illustration SVG symbols (reusable) ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <!-- Kuthuvilakku (traditional South Indian oil lamp) -->
+      <symbol id="v-lamp" viewBox="0 0 100 100">
+        <path d="M50 12 C46 12 44 16 44 20 C44 24 47 27 50 27 C53 27 56 24 56 20 C56 16 54 12 50 12 Z" fill="currentColor"/>
+        <path d="M50 27 L50 34" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M38 40 L62 40 L58 48 L42 48 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M42 48 L42 54 L58 54 L58 48" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M34 58 L66 58 L62 66 L38 66 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M38 66 L38 72 L62 72 L62 66" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M30 76 L70 76 L64 84 L36 84 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <line x1="50" y1="34" x2="50" y2="40" stroke="currentColor" stroke-width="1"/>
+      </symbol>
+      <!-- Lotus -->
+      <symbol id="v-lotus" viewBox="0 0 100 100">
+        <path d="M50 30 C44 30 40 38 40 48 C40 58 46 66 50 66 C54 66 60 58 60 48 C60 38 56 30 50 30 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M30 44 C26 48 26 56 30 62 C36 68 44 66 48 60 C42 56 36 52 30 44 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M70 44 C74 48 74 56 70 62 C64 68 56 66 52 60 C58 56 64 52 70 44 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M50 66 L50 72" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M38 70 L62 70 L60 74 L40 74 Z" fill="none" stroke="currentColor" stroke-width="1.2"/>
+      </symbol>
+      <!-- Peacock (stylised) -->
+      <symbol id="v-peacock" viewBox="0 0 100 100">
+        <ellipse cx="50" cy="30" rx="8" ry="10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M50 40 L50 58" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M50 58 C40 58 34 64 34 72 C34 80 42 84 50 84" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M50 58 C60 58 66 64 66 72 C66 80 58 84 50 84" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M35 70 Q25 60 22 45 Q30 50 38 58" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M65 70 Q75 60 78 45 Q70 50 62 58" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="47" cy="28" r="1.5" fill="currentColor"/>
+      </symbol>
+      <!-- Wooden figure / sculpture -->
+      <symbol id="v-figure" viewBox="0 0 100 100">
+        <circle cx="50" cy="28" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M50 38 L50 58" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M38 46 L62 46" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M38 46 C32 52 30 62 32 72" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M62 46 C68 52 70 62 68 72" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M42 58 L42 82 M50 58 L50 82 M58 58 L58 82" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M40 82 L60 82" stroke="currentColor" stroke-width="1.5"/>
+      </symbol>
+      <!-- Lampshade -->
+      <symbol id="v-shade" viewBox="0 0 100 100">
+        <path d="M30 20 L70 20 L64 50 L36 50 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M36 50 L32 80 L68 80 L64 50" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <line x1="50" y1="10" x2="50" y2="20" stroke="currentColor" stroke-width="1"/>
+        <line x1="44" y1="30" x2="56" y2="30" stroke="currentColor" stroke-width="0.8" opacity="0.5"/>
+        <line x1="42" y1="40" x2="58" y2="40" stroke="currentColor" stroke-width="0.8" opacity="0.5"/>
+      </symbol>
+      <!-- Leaf -->
+      <symbol id="v-leaf" viewBox="0 0 100 100">
+        <path d="M80 20 C80 20 30 20 22 50 C16 72 30 82 30 82" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M80 20 C60 50 40 62 22 78" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M60 30 L48 42 M70 40 L58 52 M50 50 L40 60" stroke="currentColor" stroke-width="0.8" opacity="0.5"/>
+      </symbol>
+      <!-- Bell -->
+      <symbol id="v-bell" viewBox="0 0 100 100">
+        <path d="M50 18 C46 18 44 22 44 26 C40 28 36 34 36 44 L36 60 L30 66 L70 66 L64 60 L64 44 C64 34 60 28 56 26 C56 22 54 18 50 18 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M46 66 C46 70 54 70 54 66" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="30" y1="66" x2="70" y2="66" stroke="currentColor" stroke-width="1.5"/>
+      </symbol>
+      <!-- Kolam geometric pattern -->
+      <symbol id="v-kolam" viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="20" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="50" cy="50" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M50 20 L50 80 M20 50 L80 50" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M29 29 L71 71 M71 29 L29 71" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="50" cy="50" r="3" fill="currentColor"/>
+      </symbol>
+
+      <!-- UI status icons -->
+      <symbol id="u-fail" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l16 16M32 16L16 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="u-success" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 24l6 6L33 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="u-timeout" viewBox="0 0 48 48"><path d="M8 20a16 16 0 0 1 32 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M8 28a16 16 0 0 0 32 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.4"/><line x1="24" y1="12" x2="24" y2="36" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="u-404" viewBox="0 0 48 48"><rect x="6" y="14" width="36" height="20" fill="none" stroke="currentColor" stroke-width="2" rx="2"/><path d="M14 24h6M24 18v12M28 24h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="18" y1="38" x2="30" y2="10" stroke="currentColor" stroke-width="1.5"/></symbol>
+      <symbol id="u-reg" viewBox="0 0 48 48"><circle cx="24" cy="18" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 38c2-8 8-12 14-12s12 4 14 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M30 14l3 3 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="u-reset" viewBox="0 0 48 48"><rect x="14" y="22" width="20" height="16" fill="none" stroke="currentColor" stroke-width="2" rx="2"/><path d="M18 22v-4a6 6 0 0 1 12 0v4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="30" r="2" fill="currentColor"/></symbol>
+      <symbol id="u-track" viewBox="0 0 48 48"><rect x="6" y="22" width="22" height="14" fill="none" stroke="currentColor" stroke-width="2" rx="1"/><path d="M28 26h8l6 6v4h-14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="14" cy="38" r="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="34" cy="38" r="3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+      <symbol id="u-search" viewBox="0 0 48 48"><circle cx="20" cy="20" r="14" fill="none" stroke="currentColor" stroke-width="2"/><line x1="30" y1="30" x2="42" y2="42" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    </defs>
+  </svg>
+  <!-- ============ HEADER ============ -->
+  <article>
+
+    <!-- ============ 01 ILLUSTRATION PRINCIPLES ============ -->
+    <section class="sec">
+      <div class="doc">
+        <div class="sec__head">
+          <span class="sec__num">01</span>
+          <h2 class="sec__title">Illustration Principles</h2>
+        </div>
+        <p class="sec__desc">Varahi's illustration language draws inspiration from the cultural heritage, traditional craftsmanship and sculptural artistry of South India. It translates these influences into a refined visual system that balances heritage with contemporary simplicity.</p>
+        <p class="sec__desc">Illustrations should communicate the character of the brand while maintaining consistency, clarity and visual sophistication across different applications.</p>
+
+        <div class="principles">
+          <div class="principle">
+            <div class="principle__num">01</div>
+            <div class="principle__title">Heritage-led</div>
+            <p class="principle__desc">Draw inspiration from traditional South Indian craftsmanship, cultural motifs, sculptures and artistic forms. Preserve cultural identity and essential character.</p>
+          </div>
+          <div class="principle">
+            <div class="principle__num">02</div>
+            <div class="principle__title">Simplicity</div>
+            <p class="principle__desc">Reduce complex forms into recognisable, purposeful visual elements. Eliminate unnecessary detail while retaining defining characteristics.</p>
+          </div>
+          <div class="principle">
+            <div class="principle__num">03</div>
+            <div class="principle__title">Visual Consistency</div>
+            <p class="principle__desc">Maintain consistent proportions, detailing, stroke weight, geometry and composition across all illustrations.</p>
+          </div>
+          <div class="principle">
+            <div class="principle__num">04</div>
+            <div class="principle__title">Purposeful Communication</div>
+            <p class="principle__desc">Every illustration should serve a clear purpose — brand storytelling, product recognition, cultural communication or user understanding.</p>
+          </div>
+        </div>
+
+        <p class="sec__sub">Visual Examples</p>
+        <div class="grid grid-4">
+          <div><div class="ill" style="color:var(--black)" data-lb="v-figure"><svg viewBox="0 0 100 100"><use href="#v-figure"/></svg></div><p class="ill__row-label">Traditional Sculpture</p></div>
+          <div><div class="ill" style="color:var(--black)" data-lb="v-kolam"><svg viewBox="0 0 100 100"><use href="#v-kolam"/></svg></div><p class="ill__row-label">Cultural Motif</p></div>
+          <div><div class="ill" style="color:var(--black)" data-lb="v-lamp"><svg viewBox="0 0 100 100"><use href="#v-lamp"/></svg></div><p class="ill__row-label">Product-inspired</p></div>
+          <div><div class="ill ill--dk" style="color:var(--white)" data-lb="v-lotus"><svg viewBox="0 0 100 100"><use href="#v-lotus"/></svg></div><p class="ill__row-label">Brand Application</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 ILLUSTRATION GRIDS & GEOMETRY ============ -->
+    <section class="sec">
+      <div class="doc">
+        <div class="sec__head">
+          <span class="sec__num">02</span>
+          <h2 class="sec__title">Illustration Grids &amp; Geometry</h2>
+        </div>
+        <p class="sec__desc">All illustrations are constructed using a consistent grid system to maintain proportion, alignment and visual balance across every composition.</p>
+
+        <div class="grid grid-4">
+          <div class="panel">
+            <p class="panel__title">Grid System</p>
+            <svg width="120" height="120" viewBox="0 0 120 120">
+              <rect x="10" y="10" width="100" height="100" fill="none" stroke="#D0D0D0" stroke-width="0.6"/>
+              <g stroke="#E8E8E8" stroke-width="0.5">
+                <line x1="30" y1="10" x2="30" y2="110"/><line x1="50" y1="10" x2="50" y2="110"/><line x1="70" y1="10" x2="70" y2="110"/><line x1="90" y1="10" x2="90" y2="110"/>
+                <line x1="10" y1="30" x2="110" y2="30"/><line x1="10" y1="50" x2="110" y2="50"/><line x1="10" y1="70" x2="110" y2="70"/><line x1="10" y1="90" x2="110" y2="90"/>
+              </g>
+              <g color="#000" transform="translate(10,10) scale(0.833)"><use href="#v-lotus"/></g>
+            </svg>
+            <p class="panel__note">Construction grid aligns all elements</p>
+          </div>
+          <div class="panel">
+            <p class="panel__title">Safe Area</p>
+            <svg width="120" height="120" viewBox="0 0 120 120">
+              <rect x="10" y="10" width="100" height="100" fill="none" stroke="#000" stroke-width="0.6" stroke-dasharray="3,2"/>
+              <rect x="24" y="24" width="72" height="72" fill="none" stroke="#A0A0A0" stroke-width="0.5"/>
+              <g color="#000" transform="translate(24,24) scale(0.6)"><use href="#v-lamp"/></g>
+              <text x="60" y="8" font-family="Poppins,sans-serif" font-size="6" fill="#555" text-anchor="middle">SAFE AREA</text>
+            </svg>
+            <p class="panel__note">Minimum clear space on all sides</p>
+          </div>
+          <div class="panel">
+            <p class="panel__title">Maximum Size</p>
+            <svg width="120" height="120" viewBox="0 0 120 120">
+              <rect x="10" y="10" width="100" height="100" fill="none" stroke="#000" stroke-width="0.6"/>
+              <g color="#000" transform="translate(10,10) scale(0.833)"><use href="#v-peacock"/></g>
+              <line x1="10" y1="115" x2="110" y2="115" stroke="#000" stroke-width="0.5"/>
+              <text x="60" y="119" font-family="Poppins,sans-serif" font-size="6" fill="#555" text-anchor="middle">MAX</text>
+            </svg>
+            <p class="panel__note">Maximum container dimensions</p>
+          </div>
+          <div class="panel">
+            <p class="panel__title">Minimum Size</p>
+            <svg width="120" height="120" viewBox="0 0 120 120">
+              <rect x="45" y="45" width="30" height="30" fill="none" stroke="#000" stroke-width="0.6"/>
+              <g color="#000" transform="translate(45,45) scale(0.25)"><use href="#v-leaf"/></g>
+              <text x="60" y="42" font-family="Poppins,sans-serif" font-size="6" fill="#555" text-anchor="middle">MIN</text>
+              <line x1="42" y1="45" x2="42" y2="75" stroke="#A0A0A0" stroke-width="0.4"/>
+            </svg>
+            <p class="panel__note">Minimum legible reproduction size</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 ILLUSTRATION SHAPES & COMPOSITION ============ -->
+    <section class="sec">
+      <div class="doc">
+        <div class="sec__head">
+          <span class="sec__num">03</span>
+          <h2 class="sec__title">Illustration Shapes &amp; Composition</h2>
+        </div>
+        <p class="sec__desc">Compositions should adapt to the subject without distorting its proportions. Maintain consistent visual balance and adequate negative space across all permitted formats.</p>
+
+        <div class="grid grid-5">
+          <div class="shape"><div class="shape__preview" style="color:var(--black)"><svg viewBox="0 0 100 100"><use href="#v-figure"/></svg></div><p class="shape__name">Square</p><p class="shape__note">1 : 1</p></div>
+          <div class="shape"><div class="shape__preview" style="color:var(--black)"><svg viewBox="0 0 100 100"><use href="#v-kolam"/></svg></div><p class="shape__name">Circle</p><p class="shape__note">1 : 1 radial</p></div>
+          <div class="shape"><div class="shape__preview" style="color:var(--black)"><svg viewBox="0 0 100 100"><use href="#v-lamp"/></svg></div><p class="shape__name">Vertical</p><p class="shape__note">3 : 4</p></div>
+          <div class="shape"><div class="shape__preview" style="color:var(--black)"><svg viewBox="0 0 100 100"><use href="#v-peacock"/></svg></div><p class="shape__name">Horizontal</p><p class="shape__note">4 : 3</p></div>
+          <div class="shape"><div class="shape__preview" style="color:var(--black)"><svg viewBox="0 0 100 100"><use href="#v-lotus"/></svg></div><p class="shape__name">Complex</p><p class="shape__note">Adaptive</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 ILLUSTRATION STYLE & CONSTRUCTION ============ -->
+    <section class="sec">
+      <div class="doc">
+        <div class="sec__head">
+          <span class="sec__num">04</span>
+          <h2 class="sec__title">Illustration Style &amp; Construction</h2>
+        </div>
+        <p class="sec__desc">Illustrations are built through a structured reductive process — moving from original subject to simplified structure, reduced form and final application.</p>
+
+        <p class="sec__sub">Construction Progression</p>
+        <div class="prog">
+          <div class="prog__step">
+            <div class="prog__box" style="color:var(--black)"><svg viewBox="0 0 100 100"><use href="#v-lamp"/></svg></div>
+            <p class="prog__label">Original Subject</p>
+          </div>
+          <div class="prog__step">
+            <div class="prog__box" style="color:var(--med)"><svg viewBox="0 0 100 100"><path d="M50 12 C46 12 44 16 44 20 C44 24 47 27 50 27 C53 27 56 24 56 20 C56 16 54 12 50 12 Z M50 27 L50 34 M38 40 L62 40 M42 48 L42 54 L58 54 L58 48 M34 58 L66 58 M38 66 L38 72 L62 72 L62 66 M30 76 L70 76" fill="none" stroke="currentColor" stroke-width="0.8"/><circle cx="50" cy="50" r="30" fill="none" stroke="currentColor" stroke-width="0.5" stroke-dasharray="2,2"/></svg></div>
+            <p class="prog__label">Simplified Structure</p>
+          </div>
+          <div class="prog__step">
+            <div class="prog__box" style="color:var(--black)"><svg viewBox="0 0 100 100"><use href="#v-lamp"/></svg></div>
+            <p class="prog__label">Reduced Illustration</p>
+          </div>
+          <div class="prog__step">
+            <div class="prog__box ill--dk" style="color:var(--white)"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="currentColor" stroke-width="1"/><use href="#v-lamp" transform="scale(0.6) translate(33,33)"/></svg></div>
+            <p class="prog__label">Final Application</p>
+          </div>
+        </div>
+
+        <div class="principles" style="grid-template-columns:repeat(3,1fr);margin-top:48px">
+          <div class="principle"><div class="principle__num">01</div><div class="principle__title">Reductive Approach</div><p class="principle__desc">Simplify the original subject into essential visual forms while retaining recognisable identity.</p></div>
+          <div class="principle"><div class="principle__num">02</div><div class="principle__title">Silhouette Construction</div><p class="principle__desc">Use distinctive outer shapes to establish immediate recognition.</p></div>
+          <div class="principle"><div class="principle__num">03</div><div class="principle__title">Geometric Reduction</div><p class="principle__desc">Use simple geometric forms to organise complex subjects without appearing mechanical.</p></div>
+          <div class="principle"><div class="principle__num">04</div><div class="principle__title">Detail Control</div><p class="principle__desc">Retain only meaningful details. Avoid excessive textures, lines and decorative elements.</p></div>
+          <div class="principle"><div class="principle__num">05</div><div class="principle__title">Positive &amp; Negative Space</div><p class="principle__desc">Use surrounding space intentionally to improve readability and visual balance.</p></div>
+          <div class="principle"><div class="principle__num">06</div><div class="principle__title">Consistent Visual Weight</div><p class="principle__desc">Maintain consistent relationship between shapes, strokes, filled areas and details.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 COLOURS & TONAL VARIATIONS ============ -->
+    <section class="sec">
+      <div class="doc">
+        <div class="sec__head">
+          <span class="sec__num">05</span>
+          <h2 class="sec__title">Colours &amp; Tonal Variations</h2>
+        </div>
+        <p class="sec__desc">A systematic colour application guideline distinguishing decorative brand colours from functional interface colours.</p>
+
+        <p class="sec__sub">01 — Primary Brand Colours</p>
+        <div class="grid grid-4">
+          <div class="sw"><div class="sw__chip" style="background:#000000"></div><div class="sw__body"><div class="sw__name">Black</div><div class="sw__sub">Krishna</div><div class="sw__code">#000000<br>RGB 0,0,0</div></div></div>
+          <div class="sw"><div class="sw__chip" style="background:#555555"></div><div class="sw__body"><div class="sw__name">Dark Grey</div><div class="sw__sub">—</div><div class="sw__code">#555555<br>RGB 85,85,85</div></div></div>
+          <div class="sw"><div class="sw__chip" style="background:#A0A0A0"></div><div class="sw__body"><div class="sw__name">Medium Grey</div><div class="sw__sub">—</div><div class="sw__code">#A0A0A0<br>RGB 160,160,160</div></div></div>
+          <div class="sw"><div class="sw__chip" style="background:#FFFFFF;border:1px solid #D0D0D0"></div><div class="sw__body"><div class="sw__name">White</div><div class="sw__sub">Shweta</div><div class="sw__code">#FFFFFF<br>RGB 255,255,255</div></div></div>
+        </div>
+
+        <p class="sec__sub">02 — Secondary Colours</p>
+        <div class="grid grid-4">
+          <div class="sw sw--placeholder"><div class="sw__chip" style="background:#B5634A"></div><div class="sw__body"><div class="sw__name">Terracotta</div><div class="sw__sub">Secondary 01</div><div class="sw__code">#B5634A<br>RGB 181,99,74</div></div></div>
+          <div class="sw sw--placeholder"><div class="sw__chip" style="background:#D4B896"></div><div class="sw__body"><div class="sw__name">Sand</div><div class="sw__sub">Secondary 02</div><div class="sw__code">#D4B896<br>RGB 212,184,150</div></div></div>
+          <div class="sw sw--placeholder"><div class="sw__chip" style="background:#2E5E5C"></div><div class="sw__body"><div class="sw__name">Deep Teal</div><div class="sw__sub">Secondary 03</div><div class="sw__code">#2E5E5C<br>RGB 46,94,92</div></div></div>
+          <div class="sw sw--placeholder"><div class="sw__chip" style="background:#A67C3A"></div><div class="sw__body"><div class="sw__name">Brass</div><div class="sw__sub">Secondary 04</div><div class="sw__code">#A67C3A<br>RGB 166,124,58</div></div></div>
+        </div>
+
+        <p class="sec__sub">03 — Tonal Variations</p>
+        <div class="grid grid-5">
+          <div class="sw"><div class="sw__chip" style="background:#000000"></div><div class="sw__body"><div class="sw__name">100%</div><div class="sw__code">#000000</div></div></div>
+          <div class="sw"><div class="sw__chip" style="background:#333333"></div><div class="sw__body"><div class="sw__name">80%</div><div class="sw__code">#333333</div></div></div>
+          <div class="sw"><div class="sw__chip" style="background:#555555"></div><div class="sw__body"><div class="sw__name">60%</div><div class="sw__code">#555555</div></div></div>
+          <div class="sw"><div class="sw__chip" style="background:#A0A0A0"></div><div class="sw__body"><div class="sw__name">40%</div><div class="sw__code">#A0A0A0</div></div></div>
+          <div class="sw"><div class="sw__chip" style="background:#EEEEEE;border:1px solid #D0D0D0"></div><div class="sw__body"><div class="sw__name">10%</div><div class="sw__code">#EEEEEE</div></div></div>
+        </div>
+
+        <p class="sec__sub">04 — Background Combinations</p>
+        <div class="bgdemo">
+          <div><div class="bgdemo__tile" style="background:#FFFFFF;color:#000"><svg viewBox="0 0 100 100"><use href="#v-lamp"/></svg></div><p class="bgdemo__label">White</p></div>
+          <div><div class="bgdemo__tile" style="background:#EEEEEE;color:#000"><svg viewBox="0 0 100 100"><use href="#v-lamp"/></svg></div><p class="bgdemo__label">Light</p></div>
+          <div><div class="bgdemo__tile" style="background:#555555;color:#FFF"><svg viewBox="0 0 100 100"><use href="#v-lamp"/></svg></div><p class="bgdemo__label">Dark</p></div>
+          <div><div class="bgdemo__tile" style="background:#1A1A1A;color:#FFF"><svg viewBox="0 0 100 100"><use href="#v-lamp"/></svg></div><p class="bgdemo__label">Charcoal</p></div>
+        </div>
+
+        <p class="sec__sub">05 — Functional Colours</p>
+        <div class="grid grid-4">
+          <div class="sw"><div class="sw__chip" style="background:#2E7D32"></div><div class="sw__body"><div class="sw__name">Success</div><div class="sw__sub">Green</div><div class="sw__code">#2E7D32<br>RGB 46,125,50</div></div></div>
+          <div class="sw"><div class="sw__chip" style="background:#C62828"></div><div class="sw__body"><div class="sw__name">Error</div><div class="sw__sub">Red</div><div class="sw__code">#C62828<br>RGB 198,40,40</div></div></div>
+          <div class="sw"><div class="sw__chip" style="background:#F9A825"></div><div class="sw__body"><div class="sw__name">Warning</div><div class="sw__sub">Amber</div><div class="sw__code">#F9A825<br>RGB 249,168,37</div></div></div>
+          <div class="sw"><div class="sw__chip" style="background:#1565C0"></div><div class="sw__body"><div class="sw__name">Information</div><div class="sw__sub">Blue</div><div class="sw__code">#1565C0<br>RGB 21,101,192</div></div></div>
+        </div>
+        <p class="sec__desc" style="margin-top:24px;font-size:12px;color:var(--mute)">Functional colours are reserved for digital interface communication only and are clearly distinguished from decorative brand colours.</p>
+      </div>
+    </section>
+
+    <!-- ============ 06 BRAND & CAMPAIGN APPLICATIONS (DARK GALLERY) ============ -->
+    <section class="sec sec--dark">
+      <div class="doc--wide-inner">
+        <div class="sec__head">
+          <span class="sec__num">06</span>
+          <h2 class="sec__title">Brand &amp; Campaign Applications</h2>
+        </div>
+        <p class="sec__desc">The illustration system across festive communication, cultural motifs, product-inspired work, promotional campaigns and brand storytelling.</p>
+
+        <div class="gallery">
+          <div class="gallery__item"><div class="gallery__media" style="color:#FFF"><svg viewBox="0 0 100 100"><use href="#v-lamp"/></svg></div><div class="gallery__cap">Festive · Onam</div></div>
+          <div class="gallery__item"><div class="gallery__media" style="color:#FFF"><svg viewBox="0 0 100 100"><use href="#v-lotus"/></svg></div><div class="gallery__cap">Festive · Vishu</div></div>
+          <div class="gallery__item"><div class="gallery__media" style="color:#FFF"><svg viewBox="0 0 100 100"><use href="#v-kolam"/></svg></div><div class="gallery__cap">Cultural Motif</div></div>
+          <div class="gallery__item"><div class="gallery__media gallery__media--wide" style="color:#FFF"><svg viewBox="0 0 100 100"><use href="#v-peacock"/></svg></div><div class="gallery__cap">Cultural · Banner</div></div>
+          <div class="gallery__item"><div class="gallery__media" style="color:#FFF"><svg viewBox="0 0 100 100"><use href="#v-figure"/></svg></div><div class="gallery__cap">Product · Sculpture</div></div>
+          <div class="gallery__item"><div class="gallery__media gallery__media--tall" style="color:#FFF"><svg viewBox="0 0 100 100"><use href="#v-shade"/></svg></div><div class="gallery__cap">Product · Lampshade</div></div>
+          <div class="gallery__item"><div class="gallery__media" style="color:#FFF"><svg viewBox="0 0 100 100"><use href="#v-leaf"/></svg></div><div class="gallery__cap">Campaign · Seasonal</div></div>
+          <div class="gallery__item"><div class="gallery__media gallery__media--wide" style="color:#FFF"><svg viewBox="0 0 100 100"><use href="#v-bell"/></svg></div><div class="gallery__cap">Brand Storytelling</div></div>
+          <div class="gallery__item"><div class="gallery__media" style="color:#FFF"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="1"/><use href="#v-lamp" transform="scale(0.55) translate(40,40)"/></svg></div><div class="gallery__cap">Brand Communication</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 07 UI ICONOGRAPHY & STATUS INDICATORS ============ -->
+    <section class="sec sec--dark">
+      <div class="doc--wide-inner">
+        <div class="sec__head">
+          <span class="sec__num">07</span>
+          <h2 class="sec__title">UI Iconography &amp; Status Indicators</h2>
+        </div>
+        <p class="sec__desc">Functional icons used in digital interfaces — clearly distinguished from decorative brand illustrations. Simple, instantly recognisable, consistent visual weight and accessible contrast.</p>
+
+        <div class="uiicons">
+          <div class="uiicon"><div class="uiicon__tile" style="color:var(--c-error)"><svg viewBox="0 0 48 48"><use href="#u-fail"/></svg></div><p class="uiicon__label">Payment Failed</p></div>
+          <div class="uiicon"><div class="uiicon__tile" style="color:var(--c-success)"><svg viewBox="0 0 48 48"><use href="#u-success"/></svg></div><p class="uiicon__label">Payment Successful</p></div>
+          <div class="uiicon"><div class="uiicon__tile" style="color:var(--c-warning)"><svg viewBox="0 0 48 48"><use href="#u-timeout"/></svg></div><p class="uiicon__label">Network Timeout</p></div>
+          <div class="uiicon"><div class="uiicon__tile" style="color:var(--c-info)"><svg viewBox="0 0 48 48"><use href="#u-404"/></svg></div><p class="uiicon__label">404 Not Found</p></div>
+          <div class="uiicon"><div class="uiicon__tile" style="color:var(--c-success)"><svg viewBox="0 0 48 48"><use href="#u-reg"/></svg></div><p class="uiicon__label">Registration Successful</p></div>
+          <div class="uiicon"><div class="uiicon__tile" style="color:var(--c-info)"><svg viewBox="0 0 48 48"><use href="#u-reset"/></svg></div><p class="uiicon__label">Password Reset</p></div>
+          <div class="uiicon"><div class="uiicon__tile" style="color:var(--white);background:var(--charcoal-2)"><svg viewBox="0 0 48 48"><use href="#u-track"/></svg></div><p class="uiicon__label">Order Tracking</p></div>
+          <div class="uiicon"><div class="uiicon__tile" style="color:var(--white);background:var(--charcoal-2)"><svg viewBox="0 0 48 48"><use href="#u-search"/></svg></div><p class="uiicon__label">Search</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 UI ILLUSTRATION APPLICATIONS ============ -->
+    <section class="sec">
+      <div class="doc">
+        <div class="sec__head">
+          <span class="sec__num">08</span>
+          <h2 class="sec__title">UI Illustration Applications</h2>
+        </div>
+        <p class="sec__desc">Functional illustrations and status icons within actual digital interfaces. The illustrations support the interface rather than overpower the information.</p>
+
+        <div class="mockups">
+          <div class="mockup">
+            <div class="mockup__frame">
+              <div class="mockup__screen">
+                <div class="mockup__icon" style="color:var(--c-error)"><svg viewBox="0 0 48 48"><use href="#u-fail"/></svg></div>
+                <h3 class="mockup__title">Payment Failed</h3>
+                <p class="mockup__msg">Your payment could not be processed. Please check your details and try again.</p>
+                <button class="mockup__btn mockup__btn--primary">Retry Payment</button>
+              </div>
+            </div>
+            <p class="mockup__cap">01 — Payment Failure</p>
+          </div>
+          <div class="mockup">
+            <div class="mockup__frame">
+              <div class="mockup__screen">
+                <div class="mockup__icon" style="color:var(--c-success)"><svg viewBox="0 0 48 48"><use href="#u-success"/></svg></div>
+                <h3 class="mockup__title">Payment Successful</h3>
+                <p class="mockup__msg">Your order has been confirmed. A receipt has been sent to your email.</p>
+                <button class="mockup__btn mockup__btn--success">View Order</button>
+                <p class="mockup__ref">Ref: VRH-2025-08412</p>
+              </div>
+            </div>
+            <p class="mockup__cap">02 — Payment Success</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DO'S & DON'TS ============ -->
+    <section class="sec">
+      <div class="doc">
+        <div class="sec__head">
+          <span class="sec__num">—</span>
+          <h2 class="sec__title">Illustration Do's &amp; Don'ts</h2>
+        </div>
+        <div class="dd">
+          <div class="dd__col dd__col--do">
+            <p class="dd__title dd__title--do">Do</p>
+            <ul class="dd__list">
+              <li>Preserve the identity of traditional subjects.</li>
+              <li>Follow the approved illustration grid.</li>
+              <li>Maintain consistent proportions and visual weight.</li>
+              <li>Use approved brand colours.</li>
+              <li>Maintain sufficient negative space.</li>
+              <li>Prioritise clarity and recognisability.</li>
+            </ul>
+          </div>
+          <div class="dd__col dd__col--dont">
+            <p class="dd__title dd__title--dont">Don't</p>
+            <ul class="dd__list">
+              <li>Distort original subject proportions.</li>
+              <li>Add unnecessary decorative details.</li>
+              <li>Mix unrelated illustration styles.</li>
+              <li>Use inconsistent stroke weights.</li>
+              <li>Apply unapproved gradients or shadows.</li>
+              <li>Use illustrations without considering their context and purpose.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </article>
+
+  <!-- Document footer -->
+  
+    <!-- ============ PROJECT NAVIGATION ============ -->
+    <nav class="pnav" style="background:transparent;">
+      <div class="pnav__inner">
+        <a class="pnav__link pnav__prev" href="project-04.html">
+          <span class="pnav__dir">&larr; Previous</span>
+          <span class="pnav__name">Icon Guidelines</span>
+        </a>
+        <a class="pnav__back" href="../index.html#competencies">Back to Portfolio</a>
+        <a class="pnav__link pnav__next" href="project-06.html">
+          <span class="pnav__dir">Next &rarr;</span>
+          <span class="pnav__name">Marketing Campaigns</span>
+        </a>
+      </div>
+    </nav>
+    <style>
+    .pnav{padding:48px 0;border-top:1px solid #E5E5E5;}
+    .pnav__inner{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;max-width:1200px;margin:0 auto;padding:0 56px;}
+    .pnav__link{display:flex;flex-direction:column;gap:4px;text-decoration:none;}
+    .pnav__prev{text-align:left;}
+    .pnav__next{text-align:right;align-items:flex-end;}
+    .pnav__dir{font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:#888888;}
+    .pnav__name{font-size:16px;font-weight:600;color:#171717;transition:color .2s;}
+    .pnav__link:hover .pnav__name{color:#555555;}
+    .pnav__back{font-size:13px;font-weight:500;color:#171717;text-decoration:none;padding:6px 0;transition:color .2s;}
+    .pnav__back:hover{color:#555555;}
+    @media(max-width:768px){
+      .pnav__inner{grid-template-columns:1fr;gap:20px;text-align:center;}
+      .pnav__prev,.pnav__next{text-align:center;align-items:center;}
+    }
+    </style>
+
+  <footer class="docfoot">
+    <div class="doc">
+      <div class="docfoot__rule"></div>
+      <p class="docfoot__brand">VARAHI</p>
+      <p class="docfoot__text">Illustration Guidelines · Brand Standards</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lb" id="lb" aria-hidden="true"><svg viewBox="0 0 100 100"><use href=""/></svg></div>
+
+  <script>
+  (function(){
+    'use strict';
+    // Lightbox — click any [data-lb] illustration to preview enlarged
+    var lb=document.getElementById('lb');
+    var lbSvg=lb.querySelector('use');
+    if(lb){
+      document.querySelectorAll('[data-lb]').forEach(function(el){
+        el.style.cursor='zoom-in';
+        el.addEventListener('click',function(){
+          var id=el.getAttribute('data-lb');
+          lbSvg.setAttribute('href','#'+id);
+          lb.style.color = el.style.color || getComputedStyle(el).color;
+          lb.classList.add('open');
+        });
+      });
+      lb.addEventListener('click',function(){lb.classList.remove('open');});
+      document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open');});
+    }
+  })();
+  </script>
+</body>
+</html>

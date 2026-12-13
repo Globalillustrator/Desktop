@@ -1,0 +1,71 @@
+{
+  "projects": [
+    {
+      "id": "mora",
+      "title": "MORA",
+      "subtitle": "UX Case Study",
+      "category": "Product & UX Design",
+      "cover": "assets/projects/mora/cover.webp",
+      "page": "mora.html",
+      "template": "custom",
+      "description": "Designing e-commerce around customer trust, not infrastructure — a cost-efficient commerce experience using GitHub Pages, WhatsApp and Cash on Delivery.",
+      "summary": "UX case study for MORA Heritage Handicrafts: a lightweight digital storefront combined with conversational commerce to bring handcrafted products online without paid hosting or payment gateways.",
+      "tags": [
+        "UX Strategy",
+        "E-Commerce UX",
+        "Conversational Commerce",
+        "Customer Trust"
+      ]
+    },
+    {
+      "id": "fego",
+      "title": "FEGO",
+      "subtitle": "UX Case Study",
+      "category": "Product & UX Design",
+      "cover": "assets/projects/fego/cover.webp",
+      "page": "fego.html",
+      "template": "custom",
+      "description": "Designing an integrated manufacturing ecosystem — connecting product ideas, components, manufacturers, resources and business opportunities through one intelligent digital platform.",
+      "summary": "UX case study for FEGO, an AI-enabled B2B marketplace spanning product discovery, supplier sourcing, manufacturing, workforce and industrial real estate.",
+      "tags": [
+        "Product Strategy",
+        "UX Design",
+        "B2B Marketplace",
+        "AI Experiences"
+      ]
+    },
+    {
+      "id": "varahi-brand",
+      "title": "Varahi",
+      "subtitle": "Visual Identity & Brand Applications",
+      "category": "Brand & Creative Direction",
+      "cover": "assets/projects/project-03/cover.webp",
+      "page": "varahi-brand-showcase.html",
+      "template": "custom",
+      "description": "A consolidated showcase spanning logo derivation, iconography, illustration language, mobile interface design and marketing campaign applications — presenting the complete breadth of Varahi's brand identity work as one unified visual narrative.",
+      "summary": "Five connected sections: Logo Guidelines, Iconography System, Illustration System, Mobile UI Design and Marketing Campaigns — one continuous Varahi brand showcase.",
+      "tags": [
+        "Branding",
+        "Identity",
+        "UI Design",
+        "Marketing"
+      ]
+    },
+    {
+      "id": "project-08",
+      "title": "Selected Creative Works",
+      "subtitle": "Advertising & Illustration",
+      "category": "Brand & Creative Direction",
+      "cover": "assets/projects/project-08/cover.webp",
+      "page": "project-08.html",
+      "template": "custom",
+      "description": "A curated visual advertising portfolio — campaign creatives, advertising formats, product advertisements and illustrative visual storytelling.",
+      "summary": "Selected creative works spanning advertising and illustration — campaign creatives, product ads and visual storytelling.",
+      "tags": [
+        "Advertising",
+        "Illustration",
+        "Creative Works"
+      ]
+    }
+  ]
+}

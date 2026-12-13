@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<rect width="600" height="600" fill="#171717"/>
+<g color="#FFFFFF" stroke="currentColor" fill="none" stroke-width="6.0" stroke-linejoin="round">
+      <path d="M300 240 C286 240 278 254 278 264 C278 274 290 282 300 282 C310 282 322 274 322 264 C322 254 314 240 300 240 Z" fill="currentColor"/>
+      <path d="M300 282 L300 294 M264 306 L336 306 L324 324 L276 324 Z M276 324 L276 338 L324 338 L324 324 M252 350 L348 350 L334 366 L266 366 Z"/>
+    </g>
+<text x="300" y="560" font-family="Cormorant Garamond,Georgia,serif" font-size="18" font-weight="500" fill="#FFFFFF" text-anchor="middle">Lampshade · No. 07</text>
+<text x="300" y="582" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" letter-spacing="3" fill="#A0A0A0" text-anchor="middle">ARTISTIC</text>
+</svg>

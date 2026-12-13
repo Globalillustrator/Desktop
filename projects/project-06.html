@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Varahi — Marketing Campaigns. Brand guidelines for Varahi's marketing campaigns across out-of-home, social media, print & editorial, and digital advertising.">
+  <title>Varahi — Marketing Campaigns</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+  /* ============================================================
+     VARAHI — MARKETING CAMPAIGNS
+     B&W minimalist: White #FFF · Black #171717 · Charcoal #555 · Lt #E5E5
+     Luxury editorial brand guidelines. 4 sections. No cards/shadows.
+     ============================================================ */
+  :root{
+    --white:#FFFFFF; --black:#171717; --charcoal:#555555; --lt:#E5E5E5;
+    --line:#E5E5E5; --mute:#888888;
+    --maxw:1200px; --pad:56px;
+    --font:'Poppins',Helvetica,Arial,sans-serif;
+    --serif:'Poppins',Helvetica,Arial,sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{font-family:var(--font);font-size:14px;line-height:1.7;color:var(--charcoal);background:var(--white);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+  img,svg{max-width:100%;display:block}
+  .doc{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}
+  .doc--full{max-width:1440px;margin:0 auto;padding:0 var(--pad)}
+
+  /* ---------- Header ---------- */
+  .hd{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+  .hd__inner{display:flex;justify-content:space-between;align-items:center;height:68px}
+  .hd__left{line-height:1.15}
+  .hd__left b{display:block;font-size:16px;font-weight:700;color:var(--black);letter-spacing:.01em}
+  .hd__left span{display:block;font-size:12px;font-weight:400;color:var(--charcoal);margin-top:1px}
+  .hd__right{font-family:var(--serif);font-size:22px;font-weight:600;letter-spacing:.16em;color:var(--black)}
+
+  /* ---------- Section ---------- */
+  .sec{padding:80px 0;border-bottom:1px solid var(--line)}
+  .sec:last-of-type{border-bottom:none}
+  .sec__head{text-align:center;margin-bottom:48px}
+  .sec__num{display:block;font-size:11px;font-weight:500;letter-spacing:.2em;color:var(--mute);margin-bottom:14px}
+  .sec__title{font-size:22px;font-weight:400;letter-spacing:.02em;color:var(--black);line-height:1.3}
+
+  /* ---------- Campaign images ---------- */
+  .campaign{margin-bottom:32px}
+  .campaign:last-child{margin-bottom:0}
+  .campaign img{width:100%;height:auto;display:block}
+  .campaign--landscape img{width:100%}
+  .campaign--portrait{max-width:560px;margin:0 auto 32px}
+  .campaign--portrait img{margin:0 auto}
+  .campaign__cap{font-size:11px;color:var(--mute);letter-spacing:.08em;text-transform:uppercase;margin-top:14px;text-align:center}
+
+  /* ---------- Social row (3 phones) ---------- */
+  .social-row{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:880px;margin:0 auto}
+  .social-row .campaign{margin-bottom:0}
+  .social-row .campaign img{margin:0 auto;max-width:300px}
+
+  /* ---------- Print 2-col ---------- */
+  .print-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+  .print-grid .campaign{margin-bottom:0}
+
+  /* ---------- Digital stack ---------- */
+  .digital-stack{display:flex;flex-direction:column;gap:40px}
+
+  /* ---------- Doc footer ---------- */
+  .docfoot{padding:56px 0 64px;border-top:1px solid var(--line);text-align:center}
+  .docfoot__rule{width:32px;height:1px;background:var(--black);margin:0 auto 20px}
+  .docfoot__brand{font-family:var(--serif);font-size:18px;font-weight:600;letter-spacing:.18em;color:var(--black);margin-bottom:8px}
+  .docfoot__text{font-size:10px;color:var(--mute);letter-spacing:.14em;text-transform:uppercase}
+
+  /* ---------- Back link ---------- */
+  .back{position:fixed;bottom:24px;left:24px;z-index:50;font-size:11px;font-weight:500;letter-spacing:.06em;color:var(--mute);background:var(--white);border:1px solid var(--line);padding:8px 14px;text-decoration:none;transition:color .2s,border-color .2s}
+  .back:hover{color:var(--black);border-color:var(--black)}
+
+  /* ---------- Responsive ---------- */
+  @media(max-width:900px){
+    :root{--pad:28px}
+    .sec{padding:52px 0}
+    .sec__title{font-size:18px}
+    .print-grid{grid-template-columns:1fr;gap:32px}
+    .social-row{grid-template-columns:1fr;gap:32px;max-width:340px}
+    .campaign--portrait{max-width:340px}
+  }
+  @media(max-width:520px){
+    :root{--pad:18px}
+    .hd__left b{font-size:14px}
+    .hd__right{font-size:18px}
+  }
+  
+  /* ---------- Project header (consistent across all pages) ---------- */
+  .ph{position:sticky;top:0;z-index:100;background:#FFFFFF;border-bottom:1px solid #E5E5E5;}
+  .ph__inner{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:64px;max-width:1440px;margin:0 auto;padding:0 40px;}
+  .ph__brand{font-family:'Poppins',Helvetica,Arial,sans-serif;font-size:18px;font-weight:700;color:#171717;letter-spacing:.02em;justify-self:start;}
+  .ph__center{font-family:'Poppins',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-align:center;white-space:nowrap;}
+  .ph__center b{font-weight:600;color:#171717;}
+  .ph__sep{color:#CCC;margin:0 4px;}
+  .ph__grey{font-weight:400;color:#A0A0A0;}
+  .ph__back{justify-self:end;font-family:'Poppins',Helvetica,Arial,sans-serif;font-size:13px;font-weight:500;color:#171717;padding:8px 16px;border:1px solid #171717;border-radius:2px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:background .2s,color .2s;white-space:nowrap;}
+  .ph__back:hover{background:#171717;color:#fff;}
+  .ph__arrow{font-size:14px;}
+  @media(max-width:768px){
+    .ph__inner{grid-template-columns:auto auto;padding:0 20px;height:56px;}
+    .ph__center{display:none;}
+    .ph__back{font-size:12px;padding:6px 12px;}
+  }
+</style>
+</head>
+<body>
+  <!-- ============ PROJECT HEADER ============ -->
+  <header class="ph">
+    <div class="ph__inner">
+      <div class="ph__brand">VARAHI</div>
+      <div class="ph__center"><b>MARKETING CAMPAIGNS</b><span class="ph__sep">/</span><span class="ph__grey">BRAND GUIDELINES</span></div>
+      <a class="ph__back" href="../index.html#competencies"><span class="ph__arrow">&larr;</span> Back to Portfolio</a>
+    </div>
+  </header>
+
+  <!-- ============ HEADER ============ -->
+  <article>
+
+    <!-- ============ 01 OUT-OF-HOME ADVERTISING ============ -->
+    <section class="sec">
+      <div class="doc--full">
+        <div class="sec__head">
+          <span class="sec__num">01</span>
+          <h2 class="sec__title">Out-of-Home Advertising</h2>
+        </div>
+
+        <div class="campaign campaign--landscape">
+          <img src="../assets/projects/project-06/ooh-1-airport.svg" alt="Varahi airport advertising display — large-format wall panel" loading="lazy">
+        </div>
+        <div class="campaign campaign--portrait">
+          <img src="../assets/projects/project-06/ooh-2-pillar.svg" alt="Varahi airport pillar advertising — vertical wrap" loading="lazy">
+        </div>
+        <div class="campaign campaign--landscape">
+          <img src="../assets/projects/project-06/ooh-3-billboard.svg" alt="Varahi large-format digital billboard — outdoor structure" loading="lazy">
+        </div>
+        <div class="campaign campaign--landscape">
+          <img src="../assets/projects/project-06/ooh-4-mall.svg" alt="Varahi commercial building and mall display — indoor panel" loading="lazy">
+        </div>
+        <div class="campaign campaign--portrait">
+          <img src="../assets/projects/project-06/ooh-5-installation.svg" alt="Varahi outdoor brand installation — freestanding totem" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 SOCIAL MEDIA CAMPAIGNS ============ -->
+    <section class="sec">
+      <div class="doc">
+        <div class="sec__head">
+          <span class="sec__num">02</span>
+          <h2 class="sec__title">Social Media Campaigns</h2>
+        </div>
+
+        <div class="social-row">
+          <div class="campaign"><img src="../assets/projects/project-06/social-1.svg" alt="Varahi Instagram product post — kuthuvilakku lamp" loading="lazy"></div>
+          <div class="campaign"><img src="../assets/projects/project-06/social-2.svg" alt="Varahi product carousel post — lotus motif" loading="lazy"></div>
+          <div class="campaign"><img src="../assets/projects/project-06/social-3.svg" alt="Varahi campaign creative — heritage kolam pattern" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 PRINT & EDITORIAL MEDIA ============ -->
+    <section class="sec">
+      <div class="doc--full">
+        <div class="sec__head">
+          <span class="sec__num">03</span>
+          <h2 class="sec__title">Print &amp; Editorial Media</h2>
+        </div>
+
+        <div class="print-grid">
+          <div class="campaign campaign--landscape">
+            <img src="../assets/projects/project-06/print-1-catalogue.svg" alt="Varahi heritage publication — catalogue spread" loading="lazy">
+          </div>
+          <div class="campaign campaign--portrait">
+            <img src="../assets/projects/project-06/print-2-brochure.svg" alt="Varahi printed brochure — The Craft" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 DIGITAL ADVERTISING & SCREEN MEDIA ============ -->
+    <section class="sec">
+      <div class="doc--full">
+        <div class="sec__head">
+          <span class="sec__num">04</span>
+          <h2 class="sec__title">Digital Advertising &amp; Screen Media</h2>
+        </div>
+
+        <div class="digital-stack">
+          <div class="campaign campaign--landscape">
+            <img src="../assets/projects/project-06/digital-1-laptop.svg" alt="Varahi laptop and desktop digital campaign — website" loading="lazy">
+          </div>
+          <div class="campaign campaign--landscape">
+            <img src="../assets/projects/project-06/digital-2-inflight.svg" alt="Varahi in-flight entertainment advertising" loading="lazy">
+          </div>
+          <div class="campaign campaign--landscape">
+            <img src="../assets/projects/project-06/digital-3-brandfilm.svg" alt="Varahi brand film and promotional video — player frame" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </article>
+
+  
+    <!-- ============ PROJECT NAVIGATION ============ -->
+    <nav class="pnav" style="background:transparent;">
+      <div class="pnav__inner">
+        <a class="pnav__link pnav__prev" href="project-05.html">
+          <span class="pnav__dir">&larr; Previous</span>
+          <span class="pnav__name">Illustration Guidelines</span>
+        </a>
+        <a class="pnav__back" href="../index.html#competencies">Back to Portfolio</a>
+        <a class="pnav__link pnav__next" href="project-08.html">
+          <span class="pnav__dir">Next &rarr;</span>
+          <span class="pnav__name">Ads & Illustration</span>
+        </a>
+      </div>
+    </nav>
+    <style>
+    .pnav{padding:48px 0;border-top:1px solid #E5E5E5;}
+    .pnav__inner{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;max-width:1200px;margin:0 auto;padding:0 56px;}
+    .pnav__link{display:flex;flex-direction:column;gap:4px;text-decoration:none;}
+    .pnav__prev{text-align:left;}
+    .pnav__next{text-align:right;align-items:flex-end;}
+    .pnav__dir{font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:#888888;}
+    .pnav__name{font-size:16px;font-weight:600;color:#171717;transition:color .2s;}
+    .pnav__link:hover .pnav__name{color:#555555;}
+    .pnav__back{font-size:13px;font-weight:500;color:#171717;text-decoration:none;padding:6px 0;transition:color .2s;}
+    .pnav__back:hover{color:#555555;}
+    @media(max-width:768px){
+      .pnav__inner{grid-template-columns:1fr;gap:20px;text-align:center;}
+      .pnav__prev,.pnav__next{text-align:center;align-items:center;}
+    }
+    </style>
+
+  <footer class="docfoot">
+    <div class="doc">
+      <div class="docfoot__rule"></div>
+      <p class="docfoot__brand">VARAHI</p>
+      <p class="docfoot__text">Marketing Campaigns · Brand Guidelines</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,1408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Varahi — Heritage Handcrafted. Preserving tradition, evolving through generations. A consolidated showcase of the Varahi brand identity, logo guidelines, iconography, illustration language, mobile UI screens and marketing campaigns.">
+  <title>Varahi — Heritage Handcrafted</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#171717; --white:#FFFFFF;
+  --g1:#F8F8F8; --g2:#F0F0F0; --g3:#E5E5E5; --g4:#A0A0A0; --g5:#555555;
+  --maxw:1320px; --pad:48px;
+  --font:'Poppins',Helvetica,Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:var(--font);font-size:15px;line-height:1.7;color:var(--g5);background:var(--white);-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}
+
+/* ---------- Project header ---------- */
+.ph{position:sticky;top:0;z-index:100;background:var(--white);border-bottom:1px solid var(--g3)}
+.ph__inner{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:64px;max-width:1440px;margin:0 auto;padding:0 40px}
+.ph__brand{font-size:18px;font-weight:700;color:var(--black);justify-self:start}
+.ph__center{font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-align:center;white-space:nowrap}
+.ph__center b{font-weight:600;color:var(--black)}
+.ph__sep{color:#CCC;margin:0 4px}
+.ph__grey{font-weight:400;color:var(--g4)}
+.ph__back{justify-self:end;font-size:13px;font-weight:500;color:var(--black);padding:8px 16px;border:1px solid var(--black);border-radius:2px;display:inline-flex;align-items:center;gap:8px;transition:background .2s,color .2s;white-space:nowrap}
+.ph__back:hover{background:var(--black);color:var(--white)}
+@media(max-width:768px){.ph__inner{grid-template-columns:auto auto;padding:0 20px;height:56px}.ph__center{display:none}.ph__back{font-size:12px;padding:6px 12px}}
+
+/* ---------- Hero ---------- */
+.hero{padding:96px 0 64px;border-bottom:1px solid var(--g3)}
+.hero__logo{margin-bottom:48px}
+.hero__logo img{height:56px;width:auto}
+.hero__title{font-size:28px;font-weight:500;color:var(--g5);line-height:1.3;margin-bottom:24px}
+.hero__desc{font-size:16px;line-height:1.8;color:var(--g5);margin-bottom:0}
+
+/* ---------- Heritage hero (replaces Visual Identity hero) ---------- */
+.heritage{padding:96px 0 88px;border-bottom:1px solid var(--g3)}
+.heritage__logo{margin-bottom:48px}
+.heritage__logo img{height:56px;width:auto}
+.heritage__title{font-size:52px;font-weight:700;color:var(--black);line-height:1.05;letter-spacing:-0.015em;margin-bottom:18px;text-transform:uppercase}
+.heritage__subtitle{font-size:18px;font-style:italic;color:var(--g5);line-height:1.6;margin-bottom:64px;max-width:680px}
+.heritage__grid{display:grid;grid-template-columns:1.5fr 1fr;gap:72px;align-items:start}
+.heritage__story h3,.heritage__side h3{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--g4);margin-bottom:20px;padding-bottom:12px;border-bottom:1px solid var(--g3)}
+.heritage__story p{font-size:16px;line-height:1.85;color:var(--g5);margin-bottom:18px}
+.heritage__story p:last-child{margin-bottom:0}
+.heritage__positioning{margin-bottom:48px}
+.heritage__positioning__name{font-size:24px;font-weight:700;color:var(--black);margin-bottom:12px;letter-spacing:-0.005em;display:block}
+.heritage__positioning__text{font-size:14px;line-height:1.7;color:var(--g5)}
+.heritage__distinction ul{list-style:none;padding:0;margin:0}
+.heritage__distinction li{font-size:14px;line-height:1.7;color:var(--g5);padding:14px 0;border-bottom:1px solid var(--g2)}
+.heritage__distinction li:last-child{border-bottom:none;padding-bottom:0}
+.heritage__distinction li strong{color:var(--black);font-weight:600;margin-right:4px}
+@media(max-width:900px){.heritage__grid{grid-template-columns:1fr;gap:48px}.heritage__title{font-size:36px}}
+@media(max-width:520px){.heritage__title{font-size:30px}.heritage{padding:64px 0 56px}}
+.heritage__toc{margin:48px 0 56px;padding:28px 0;border-top:1px solid var(--g3);border-bottom:1px solid var(--g3)}
+.heritage__toc .chapters__label{margin-bottom:20px}
+.heritage__side{max-width:680px}
+.heritage__side .heritage__positioning{margin-bottom:40px}
+/* When heritage blocks appear inside standard .sec chapters (ch02, ch04) */
+.sec .heritage__distinction,.sec .heritage__positioning{max-width:680px}
+.sec .heritage__distinction h3,.sec .heritage__positioning h3{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--g4);margin-bottom:20px;padding-bottom:12px;border-bottom:1px solid var(--g3)}
+
+/* ---------- Brand Identity & Personality section ---------- */
+.brand-identity{padding:96px 0;border-bottom:1px solid var(--g3);background:var(--g1)}
+.brand-identity__num{font-size:13px;font-weight:600;letter-spacing:.16em;color:var(--g4);text-transform:uppercase;margin-bottom:48px;padding-bottom:16px;border-bottom:1px solid var(--g3)}
+.brand-identity__grid{display:grid;grid-template-columns:1.3fr 1fr;gap:72px;align-items:start}
+.brand-identity__col-left{display:flex;flex-direction:column;gap:56px}
+.brand-identity__block h3{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--g4);margin-bottom:18px}
+.brand-identity__headline{font-size:24px;font-weight:700;color:var(--black);display:block;margin-bottom:12px;letter-spacing:-0.005em;line-height:1.3}
+.brand-identity__block p{font-size:16px;line-height:1.8;color:var(--g5)}
+.brand-identity__character-intro{font-size:16px;line-height:1.8;color:var(--g5);margin-bottom:24px}
+.brand-identity__character-list{list-style:none;padding:0;margin:0}
+.brand-identity__character-list li{font-size:15px;line-height:1.7;color:var(--g5);padding:16px 0;border-bottom:1px solid var(--g3)}
+.brand-identity__character-list li:first-child{padding-top:0}
+.brand-identity__character-list li:last-child{border-bottom:none;padding-bottom:0}
+.brand-identity__character-list li strong{color:var(--black);font-weight:600;margin-right:6px}
+@media(max-width:900px){.brand-identity__grid{grid-template-columns:1fr;gap:48px}.brand-identity__col-left{gap:40px}}
+
+/* ---------- Brand Strategy & Positioning section ---------- */
+.brand-strategy{padding:96px 0;border-bottom:1px solid var(--g3)}
+.brand-strategy__num{font-size:13px;font-weight:600;letter-spacing:.16em;color:var(--g4);text-transform:uppercase;margin-bottom:48px;padding-bottom:16px;border-bottom:1px solid var(--g3)}
+.brand-strategy__grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.brand-strategy__col-left,.brand-strategy__col-right{display:flex;flex-direction:column;gap:48px}
+.brand-strategy__block h3{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--g4);margin-bottom:18px}
+.brand-strategy__headline{font-size:22px;font-weight:700;color:var(--black);display:block;margin-bottom:12px;letter-spacing:-0.005em;line-height:1.3}
+.brand-strategy__block p{font-size:16px;line-height:1.8;color:var(--g5)}
+.brand-strategy__list{list-style:none;padding:0;margin:0}
+.brand-strategy__list li{font-size:15px;line-height:1.7;color:var(--g5);padding:14px 0;border-bottom:1px solid var(--g2)}
+.brand-strategy__list li:first-child{padding-top:0}
+.brand-strategy__list li:last-child{border-bottom:none;padding-bottom:0}
+.brand-strategy__list li strong{color:var(--black);font-weight:600;margin-right:6px}
+.brand-strategy__personality-tags{font-size:20px;font-weight:700;color:var(--black);display:block;margin-bottom:14px;letter-spacing:-0.005em;line-height:1.4}
+@media(max-width:900px){.brand-strategy__grid{grid-template-columns:1fr;gap:48px}.brand-strategy__col-left,.brand-strategy__col-right{gap:40px}}
+
+/* ---------- Section ---------- */
+.sec{padding:96px 0;border-bottom:1px solid var(--g3)}
+.sec--grey{background:var(--g1)}
+.sec__num{font-size:13px;font-weight:600;letter-spacing:.16em;color:var(--g4);text-transform:uppercase;margin-bottom:12px}
+.sec__title{font-size:22px;font-weight:500;color:var(--g5);line-height:1.4;margin-bottom:16px}
+.sec__lead{font-size:16px;line-height:1.8;color:var(--g5);margin-bottom:40px}
+
+/* Story chapter sub-blocks (ch01, ch02, ch03) */
+.story-block h2{font-size:24px;font-weight:700;color:var(--black);line-height:1.3;margin-bottom:20px;margin-top:48px}
+.story-block h2:first-child{margin-top:0}
+.story-block h2 + h3{margin-top:0}
+.story-block h3{font-size:20px;font-weight:600;color:var(--black);line-height:1.3;margin-bottom:16px;margin-top:40px}
+.story-block h3:first-child{margin-top:0}
+.story-block p{font-size:16px;line-height:1.8;color:var(--g5);margin-bottom:18px}
+.story-block p:last-child{margin-bottom:0}
+.story-block ul{list-style:none;padding:0;margin:16px 0 0}
+.story-block ul li{font-size:15px;line-height:1.7;color:var(--g5);padding:14px 0;border-bottom:1px solid var(--g2)}
+.story-block ul li:first-child{padding-top:0}
+.story-block ul li:last-child{border-bottom:none;padding-bottom:0}
+.story-block ul li strong{color:var(--black);font-weight:600;margin-right:6px}
+.story-block p strong{color:var(--black);font-weight:600}
+
+/* ===== Chapter 01 — Vintage Luxury Editorial ===== */
+.ch01-editorial{background:#0A0A0A;color:#E8E4DC;padding:120px 0;border-bottom:1px solid #1A1A1A}
+.ch01-container{max-width:920px;margin:0 auto;padding:0 48px}
+.ch01-header{display:flex;align-items:baseline;gap:28px;margin-bottom:28px}
+.ch01-header__num{font-family:'Playfair Display',Georgia,serif;font-size:64px;font-weight:400;color:#E8E4DC;line-height:1;letter-spacing:-0.02em}
+.ch01-header__label{font-family:'Poppins',sans-serif;font-size:13px;font-weight:500;color:#777;text-transform:uppercase;letter-spacing:0.26em}
+.ch01-divider{height:1px;background:#1C1C1C}
+.ch01-section{padding:64px 0}
+.ch01-section:last-of-type{padding-bottom:0}
+.ch01-h2{font-family:'Playfair Display',Georgia,serif;font-size:36px;font-weight:400;color:#E8E4DC;line-height:1.2;letter-spacing:-0.01em;margin-bottom:48px}
+.ch01-year-grid{display:grid;grid-template-columns:240px 1fr;gap:56px;align-items:start}
+.ch01-year{font-family:'Playfair Display',Georgia,serif;font-size:96px;font-weight:400;color:#E8E4DC;line-height:0.9;letter-spacing:-0.04em}
+.ch01-year-text p{font-family:'Poppins',sans-serif;font-size:16px;font-weight:400;line-height:1.85;color:#AAA;margin-bottom:20px}
+.ch01-year-text p:last-child{margin-bottom:0}
+.ch01-h3{font-family:'Poppins',sans-serif;font-size:12px;font-weight:600;color:#777;text-transform:uppercase;letter-spacing:0.24em;margin-bottom:32px;padding-bottom:16px;border-bottom:1px solid #1A1A1A}
+.ch01-section > p{font-family:'Poppins',sans-serif;font-size:16px;font-weight:400;line-height:1.85;color:#AAA;margin-bottom:20px}
+.ch01-section > p:last-child{margin-bottom:0}
+@media(max-width:768px){.ch01-editorial{padding:80px 0}.ch01-container{padding:0 24px}.ch01-header__num{font-size:48px}.ch01-h2{font-size:28px;margin-bottom:36px}.ch01-year-grid{grid-template-columns:1fr;gap:24px}.ch01-year{font-size:72px}.ch01-section{padding:48px 0}}
+@media(max-width:480px){.ch01-editorial{padding:64px 0}.ch01-container{padding:0 20px}.ch01-header{flex-direction:column;gap:8px}.ch01-header__num{font-size:40px}.ch01-h2{font-size:24px}.ch01-year{font-size:56px}}
+
+/* ===== Chapter 02 — Vintage Luxury Editorial (Light Edition) ===== */
+.ch02-editorial{background:#F5F3EF;color:#111;padding:120px 0;border-bottom:1px solid #D5D2CC}
+.ch02-container{max-width:1100px;margin:0 auto;padding:0 48px}
+.ch02-header{display:flex;align-items:baseline;gap:28px;margin-bottom:28px}
+.ch02-header__num{font-family:'Playfair Display',Georgia,serif;font-size:64px;font-weight:400;color:#111;line-height:1;letter-spacing:-0.02em}
+.ch02-header__label{font-family:'Poppins',sans-serif;font-size:13px;font-weight:500;color:#888;text-transform:uppercase;letter-spacing:0.26em}
+.ch02-divider{height:1px;background:#D5D2CC}
+.ch02-main{padding:64px 0}
+.ch02-h2{font-family:'Playfair Display',Georgia,serif;font-size:36px;font-weight:400;color:#111;line-height:1.2;letter-spacing:-0.01em;margin-bottom:24px}
+.ch02-intro{font-family:'Poppins',sans-serif;font-size:16px;font-weight:400;line-height:1.85;color:#555;max-width:680px}
+.ch02-pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;padding:64px 0}
+.ch02-pillar__num{font-family:'Playfair Display',Georgia,serif;font-size:32px;font-weight:400;color:#111;line-height:1;letter-spacing:-0.02em;display:block;margin-bottom:20px}
+.ch02-pillar__rule{height:1px;background:#D5D2CC;margin-bottom:24px}
+.ch02-pillar__heading{font-family:'Poppins',sans-serif;font-size:13px;font-weight:600;color:#555;text-transform:uppercase;letter-spacing:0.24em;margin-bottom:20px}
+.ch02-pillar__desc{font-family:'Poppins',sans-serif;font-size:16px;font-weight:400;line-height:1.85;color:#555}
+@media(max-width:900px){.ch02-pillars{grid-template-columns:1fr;gap:0}.ch02-pillar{padding:40px 0;border-top:1px solid #D5D2CC}.ch02-pillar:first-child{border-top:none;padding-top:0}.ch02-pillar:last-child{padding-bottom:0}}
+@media(max-width:768px){.ch02-editorial{padding:80px 0}.ch02-container{padding:0 24px}.ch02-header__num{font-size:48px}.ch02-h2{font-size:28px}.ch02-pillar__num{font-size:28px}}
+@media(max-width:480px){.ch02-editorial{padding:64px 0}.ch02-container{padding:0 20px}.ch02-header{flex-direction:column;gap:8px}.ch02-header__num{font-size:40px}.ch02-h2{font-size:24px}.ch02-pillar__num{font-size:24px}}
+
+/* ===== Chapter 03 — Dark Editorial × Sculptural × Expressive (Micro-Refined) ===== */
+.ch03-editorial{background:#0A0A0A;color:#F5F3EF;padding:120px 0;border-bottom:1px solid #1A1A1A}
+.ch03-container{max-width:1000px;margin:0 auto;padding:0 48px}
+.ch03-header{display:flex;align-items:baseline;gap:28px;margin-bottom:28px}
+.ch03-header__num{font-family:'Playfair Display',Georgia,serif;font-size:64px;font-weight:400;color:#F5F3EF;line-height:1;letter-spacing:-0.02em}
+.ch03-header__label{font-family:'Poppins',sans-serif;font-size:13px;font-weight:500;color:#777;text-transform:uppercase;letter-spacing:0.26em}
+.ch03-divider{height:1px;background:#333}
+.ch03-label{font-family:'Poppins',sans-serif;font-size:12px;font-weight:600;color:#777;text-transform:uppercase;letter-spacing:0.24em;display:block;margin-bottom:28px}
+.ch03-label--center{text-align:center}
+/* Section 1: Brand Essence — asymmetrical 2-column */
+.ch03-essence{padding:80px 0;display:grid;grid-template-columns:1.4fr 1fr;gap:72px;align-items:start}
+.ch03-essence__title{font-family:'Playfair Display',Georgia,serif;font-size:56px;font-weight:400;color:#F5F3EF;line-height:1.15;letter-spacing:-0.02em}
+.ch03-essence__right{padding-top:6px}
+.ch03-essence__right p{font-family:'Poppins',sans-serif;font-size:16px;font-weight:400;line-height:1.85;color:#AAA}
+/* Section 2: Brand Archetype — centered statement */
+.ch03-archetype{padding:88px 0;text-align:center}
+.ch03-archetype__title{font-family:'Playfair Display',Georgia,serif;font-size:68px;font-weight:400;color:#F5F3EF;line-height:1;letter-spacing:-0.03em;margin-bottom:56px}
+.ch03-archetype__desc{font-family:'Poppins',sans-serif;font-size:16px;font-weight:400;line-height:1.85;color:#AAA;max-width:540px;margin:0 auto}
+/* Section 3: Brand Experience — offset layout */
+.ch03-experience{padding:80px 0}
+.ch03-experience__title{font-family:'Playfair Display',Georgia,serif;font-size:44px;font-weight:400;color:#F5F3EF;line-height:1.15;letter-spacing:-0.02em;margin-bottom:40px;max-width:480px}
+.ch03-experience__desc{font-family:'Poppins',sans-serif;font-size:16px;font-weight:400;line-height:1.85;color:#AAA;max-width:420px;margin-left:auto}
+/* Section 4: Brand Character — typographic index */
+.ch03-character{padding:80px 0}
+.ch03-character__header{margin-bottom:56px}
+.ch03-character__title{font-family:'Playfair Display',Georgia,serif;font-size:36px;font-weight:400;color:#F5F3EF;line-height:1.2;letter-spacing:-0.01em;margin-bottom:20px}
+.ch03-character__intro{font-family:'Poppins',sans-serif;font-size:16px;font-weight:400;line-height:1.85;color:#AAA}
+.ch03-attr{display:grid;grid-template-columns:48px 220px 1fr;gap:36px;align-items:baseline;padding:34px 0;border-top:1px solid #1C1C1C}
+.ch03-attr:last-child{border-bottom:1px solid #1C1C1C}
+.ch03-attr__num{font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:400;color:#555;line-height:1}
+.ch03-attr__name{font-family:'Playfair Display',Georgia,serif;font-size:24px;font-weight:400;color:#F5F3EF;line-height:1.2;letter-spacing:-0.01em}
+.ch03-attr__desc{font-family:'Poppins',sans-serif;font-size:16px;font-weight:400;line-height:1.85;color:#AAA}
+@media(max-width:768px){.ch03-editorial{padding:80px 0}.ch03-container{padding:0 24px}.ch03-header__num{font-size:48px}.ch03-essence{grid-template-columns:1fr;gap:36px;padding:56px 0}.ch03-essence__title{font-size:38px}.ch03-essence__right{padding-top:0}.ch03-archetype{padding:64px 0}.ch03-archetype__title{font-size:48px;margin-bottom:40px}.ch03-archetype__desc{max-width:100%}.ch03-experience{padding:56px 0}.ch03-experience__title{font-size:32px;max-width:100%}.ch03-experience__desc{margin-left:0;max-width:100%}.ch03-character{padding:56px 0}.ch03-character__title{font-size:28px}.ch03-attr{grid-template-columns:36px 1fr;gap:20px;padding:26px 0}.ch03-attr__num{font-size:18px}.ch03-attr__name{font-size:20px}.ch03-attr__desc{grid-column:1 / -1;padding-left:56px;font-size:15px}}
+@media(max-width:480px){.ch03-editorial{padding:64px 0}.ch03-container{padding:0 20px}.ch03-header{flex-direction:column;gap:8px}.ch03-header__num{font-size:40px}.ch03-essence__title{font-size:30px}.ch03-archetype__title{font-size:36px}.ch03-experience__title{font-size:26px}.ch03-character__title{font-size:24px}.ch03-attr{grid-template-columns:1fr;gap:10px;padding:24px 0}.ch03-attr__desc{grid-column:1;padding-left:0}}
+
+/* ===== Chapter 04 — Vintage Luxury Editorial (Light) ===== */
+.ch04-editorial{background:#F5F3EF;color:#111;padding:120px 0;border-bottom:1px solid #D5D2CC}
+.ch04-container{max-width:920px;margin:0 auto;padding:0 48px}
+.ch04-header{display:flex;align-items:baseline;gap:28px;margin-bottom:28px}
+.ch04-header__num{font-family:'Playfair Display',Georgia,serif;font-size:64px;font-weight:400;color:#111;line-height:1;letter-spacing:-0.02em}
+.ch04-header__label{font-family:'Poppins',sans-serif;font-size:13px;font-weight:500;color:#888;text-transform:uppercase;letter-spacing:0.26em}
+.ch04-divider{height:1px;background:#D5D2CC}
+.ch04-main{padding:80px 0}
+.ch04-h2{font-family:'Playfair Display',Georgia,serif;font-size:36px;font-weight:400;color:#111;line-height:1.2;letter-spacing:-0.01em;margin-bottom:12px}
+.ch04-sub{font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:400;color:#555;line-height:1.3;font-style:italic;margin-bottom:40px}
+.ch04-body p{font-family:'Poppins',sans-serif;font-size:16px;font-weight:400;line-height:1.85;color:#555;margin-bottom:20px}
+.ch04-body p:last-child{margin-bottom:0}
+.ch04-emphasis{font-family:'Playfair Display',Georgia,serif;font-size:28px;font-weight:400;color:#111;line-height:1.35;letter-spacing:-0.01em;border-top:1px solid #D5D2CC;padding-top:48px;margin-top:56px}
+@media(max-width:768px){.ch04-editorial{padding:80px 0}.ch04-container{padding:0 24px}.ch04-header__num{font-size:48px}.ch04-h2{font-size:28px}.ch04-sub{font-size:18px}.ch04-emphasis{font-size:22px;padding-top:36px;margin-top:40px}}
+@media(max-width:480px){.ch04-editorial{padding:64px 0}.ch04-container{padding:0 20px}.ch04-header{flex-direction:column;gap:8px}.ch04-header__num{font-size:40px}.ch04-h2{font-size:24px}.ch04-sub{font-size:16px}.ch04-emphasis{font-size:20px}}
+
+/* ===== Chapter 05 — Logo Derivation (Dark Editorial) ===== */
+.ch05-editorial{background:#0A0A0A;color:#F5F3EF;padding:120px 0;border-bottom:1px solid #1A1A1A}
+.ch05-container{max-width:1100px;margin:0 auto;padding:0 48px}
+.ch05-header{display:flex;align-items:baseline;gap:28px;margin-bottom:28px}
+.ch05-header__num{font-family:'Playfair Display',Georgia,serif;font-size:64px;font-weight:400;color:#F5F3EF;line-height:1;letter-spacing:-0.02em}
+.ch05-header__label{font-family:'Poppins',sans-serif;font-size:13px;font-weight:500;color:#777;text-transform:uppercase;letter-spacing:0.26em}
+.ch05-divider{height:1px;background:#333}
+.ch05-intro{font-family:'Poppins',sans-serif;font-size:16px;font-weight:400;line-height:1.85;color:#AAA;margin-bottom:48px;max-width:680px;padding-top:64px}
+/* Scoped overrides for dark theme */
+.ch05-editorial .sec__num{font-family:'Poppins',sans-serif;font-size:12px;font-weight:600;color:#777;text-transform:uppercase;letter-spacing:0.24em}
+.ch05-editorial .lc-block__img{border:1px solid #1C1C1C;background:#111}
+.ch05-editorial .lc-block__title{font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:400;color:#F5F3EF;margin-bottom:10px}
+.ch05-editorial .lc-block__text{font-family:'Poppins',sans-serif;font-size:16px;font-weight:400;line-height:1.85;color:#AAA}
+.ch05-editorial .shade__chip{border-color:#1C1C1C}
+.ch05-editorial .shade__name{color:#F5F3EF}
+.ch05-editorial .shade__hex{color:#777}
+.ch05-editorial .isolate{background:#111;border-color:#1C1C1C}
+.ch05-editorial .usage-box{border-color:#1C1C1C;background:#111}
+.ch05-editorial .usage-label{color:#F5F3EF}
+.ch05-editorial .isolate-pair__label{font-family:'Poppins',sans-serif;font-size:12px;font-weight:600;color:#777;text-transform:uppercase;letter-spacing:0.24em;margin-bottom:12px}
+.ch05-editorial .isolate-pair__desc{font-family:'Poppins',sans-serif;font-size:16px;font-weight:400;line-height:1.85;color:#AAA;margin-bottom:24px}
+.ch05-sub-divider{height:1px;background:#333;margin-top:64px;margin-bottom:24px}
+@media(max-width:768px){.ch05-editorial{padding:80px 0}.ch05-container{padding:0 24px}.ch05-header__num{font-size:48px}.ch05-intro{padding-top:48px}}
+@media(max-width:480px){.ch05-editorial{padding:64px 0}.ch05-container{padding:0 20px}.ch05-header{flex-direction:column;gap:8px}.ch05-header__num{font-size:40px}}
+
+/* ===== Chapter 06 — Visual Language & Brand Applications (Light Editorial) ===== */
+.ch06-editorial{background:#F5F3EF;color:#111;padding:120px 0;border-bottom:1px solid #D5D2CC}
+.ch06-container{max-width:1100px;margin:0 auto;padding:0 48px}
+.ch06-header{display:flex;align-items:baseline;gap:28px;margin-bottom:28px}
+.ch06-header__num{font-family:'Playfair Display',Georgia,serif;font-size:64px;font-weight:400;color:#111;line-height:1;letter-spacing:-0.02em}
+.ch06-header__label{font-family:'Poppins',sans-serif;font-size:13px;font-weight:500;color:#888;text-transform:uppercase;letter-spacing:0.26em}
+.ch06-divider{height:1px;background:#D5D2CC}
+.ch06-intro{font-family:'Poppins',sans-serif;font-size:16px;font-weight:400;line-height:1.85;color:#555;margin-bottom:48px;max-width:680px;padding-top:64px}
+.ch06-sub-divider{height:1px;background:#D5D2CC;margin-top:64px;margin-bottom:24px}
+/* Sub-section headings (after a sub-divider) — Playfair Display */
+.ch06-editorial .ch06-sub-divider + .sec__num{font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:400;color:#111;line-height:1.3;letter-spacing:-0.01em;text-transform:none;margin-bottom:16px}
+/* Sub-sub-section labels (Grid & Construction, Icon Library, etc.) — small uppercase */
+.ch06-editorial .sec__num{font-family:'Poppins',sans-serif;font-size:12px;font-weight:600;color:#888;text-transform:uppercase;letter-spacing:0.24em}
+.ch06-editorial .sec__lead{font-family:'Poppins',sans-serif;font-size:16px;font-weight:400;line-height:1.85;color:#555;margin-bottom:40px}
+.ch06-editorial .icon-panel{background:#fff;border:1px solid #D5D2CC}
+.ch06-editorial .icon-panel__title{color:#888}
+.ch06-editorial .icon-panel__note{color:#555}
+.ch06-editorial .reductive__box{background:#fff;border:1px solid #D5D2CC}
+.ch06-editorial .reductive__label{color:#888}
+.ch06-editorial .shade__chip{border-color:#D5D2CC}
+.ch06-editorial .shade__name{color:#111}
+.ch06-editorial .shade__hex{color:#888}
+.ch06-editorial .colour-row__label{color:#111}
+.ch06-editorial .colour-shade__name{color:#111}
+.ch06-editorial .colour-shade__hex{color:#888}
+.ch06-editorial .gallery-item{background:#fff;border:1px solid #D5D2CC}
+.ch06-editorial .gallery-item__media{background:#FAFAFA}
+.ch06-editorial .usage-box{border-color:#D5D2CC;background:#fff}
+.ch06-editorial .usage-label{color:#111}
+.ch06-editorial .full-img--border{border-color:#D5D2CC}
+@media(max-width:768px){.ch06-editorial{padding:80px 0}.ch06-container{padding:0 24px}.ch06-header__num{font-size:48px}.ch06-intro{padding-top:48px}}
+@media(max-width:480px){.ch06-editorial{padding:64px 0}.ch06-container{padding:0 20px}.ch06-header{flex-direction:column;gap:8px}.ch06-header__num{font-size:40px}}
+
+/* ===== Chapter 07 — Brand Photography & Art Direction (Dark Editorial) ===== */
+.ch07-editorial{background:#0A0A0A;color:#F5F3EF;padding:120px 0;border-bottom:1px solid #1A1A1A}
+.ch07-container{max-width:1100px;margin:0 auto;padding:0 48px}
+.ch07-header{display:flex;align-items:baseline;gap:28px;margin-bottom:28px}
+.ch07-header__num{font-family:'Playfair Display',Georgia,serif;font-size:64px;font-weight:400;color:#F5F3EF;line-height:1;letter-spacing:-0.02em}
+.ch07-header__label{font-family:'Poppins',sans-serif;font-size:13px;font-weight:500;color:#777;text-transform:uppercase;letter-spacing:0.26em}
+.ch07-divider{height:1px;background:#333}
+.ch07-intro{font-family:'Poppins',sans-serif;font-size:16px;font-weight:400;line-height:1.85;color:#AAA;margin-bottom:48px;max-width:680px;padding-top:64px}
+.ch07-editorial .usage-box{border:1px solid #1C1C1C;background:#111}
+.ch07-editorial .usage-label{color:#F5F3EF;font-family:'Poppins',sans-serif;font-size:13px;font-weight:600;text-align:center}
+@media(max-width:768px){.ch07-editorial{padding:80px 0}.ch07-container{padding:0 24px}.ch07-header__num{font-size:48px}.ch07-intro{padding-top:48px}}
+@media(max-width:480px){.ch07-editorial{padding:64px 0}.ch07-container{padding:0 20px}.ch07-header{flex-direction:column;gap:8px}.ch07-header__num{font-size:40px}}
+
+/* ===== Chapter 08 — Mobile Website Experience (Light Editorial) ===== */
+.ch08-editorial{background:#F5F3EF;color:#111;padding:120px 0;border-bottom:1px solid #D5D2CC}
+.ch08-container{max-width:1100px;margin:0 auto;padding:0 48px}
+.ch08-header{display:flex;align-items:baseline;gap:28px;margin-bottom:28px}
+.ch08-header__num{font-family:'Playfair Display',Georgia,serif;font-size:64px;font-weight:400;color:#111;line-height:1;letter-spacing:-0.02em}
+.ch08-header__label{font-family:'Poppins',sans-serif;font-size:13px;font-weight:500;color:#888;text-transform:uppercase;letter-spacing:0.26em}
+.ch08-divider{height:1px;background:#D5D2CC}
+.ch08-intro{font-family:'Poppins',sans-serif;font-size:16px;font-weight:400;line-height:1.85;color:#555;margin-bottom:48px;max-width:680px;padding-top:64px}
+.ch08-sub-divider{height:1px;background:#D5D2CC;margin-top:64px;margin-bottom:24px}
+.ch08-editorial .ch08-sub-divider + .sec__num{font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:400;color:#111;line-height:1.3;letter-spacing:-0.01em;text-transform:none;margin-bottom:16px}
+.ch08-editorial .sec__lead{font-family:'Poppins',sans-serif;font-size:16px;font-weight:400;line-height:1.85;color:#555}
+.ch08-editorial .screen-item img{border:1px solid #D5D2CC;background:#fff}
+.ch08-editorial .screen-item figcaption{color:#111}
+.ch08-editorial .full-img--border{border-color:#D5D2CC}
+@media(max-width:768px){.ch08-editorial{padding:80px 0}.ch08-container{padding:0 24px}.ch08-header__num{font-size:48px}.ch08-intro{padding-top:48px}}
+@media(max-width:480px){.ch08-editorial{padding:64px 0}.ch08-container{padding:0 20px}.ch08-header{flex-direction:column;gap:8px}.ch08-header__num{font-size:40px}}
+
+/* ===== Chapter 09 — Marketing Campaigns (Dark Editorial) ===== */
+.ch09-editorial{background:#0A0A0A;color:#F5F3EF;padding:120px 0;border-bottom:1px solid #1A1A1A}
+.ch09-container{max-width:1100px;margin:0 auto;padding:0 48px}
+.ch09-header{display:flex;align-items:baseline;gap:28px;margin-bottom:28px}
+.ch09-header__num{font-family:'Playfair Display',Georgia,serif;font-size:64px;font-weight:400;color:#F5F3EF;line-height:1;letter-spacing:-0.02em}
+.ch09-header__label{font-family:'Poppins',sans-serif;font-size:13px;font-weight:500;color:#777;text-transform:uppercase;letter-spacing:0.26em}
+.ch09-divider{height:1px;background:#333}
+.ch09-intro{font-family:'Poppins',sans-serif;font-size:16px;font-weight:400;line-height:1.85;color:#AAA;margin-bottom:48px;max-width:680px;padding-top:64px}
+.ch09-sub-divider{height:1px;background:#333;margin-top:64px;margin-bottom:24px}
+.ch09-editorial .ch09-sub-divider + .sec__num{font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:400;color:#F5F3EF;line-height:1.3;letter-spacing:-0.01em;text-transform:none;margin-bottom:16px}
+.ch09-editorial .sec__lead{font-family:'Poppins',sans-serif;font-size:16px;font-weight:400;line-height:1.85;color:#AAA}
+.ch09-editorial .full-img--border{border-color:#1C1C1C}
+@media(max-width:768px){.ch09-editorial{padding:80px 0}.ch09-container{padding:0 24px}.ch09-header__num{font-size:48px}.ch09-intro{padding-top:48px}}
+@media(max-width:480px){.ch09-editorial{padding:64px 0}.ch09-container{padding:0 20px}.ch09-header{flex-direction:column;gap:8px}.ch09-header__num{font-size:40px}}
+
+/* ---------- Image utilities ---------- */
+.full-img{width:100%;height:auto;border-radius:4px;display:block}
+.full-img--border{border:1px solid var(--g3)}
+.mb32{margin-bottom:32px}
+.mb48{margin-bottom:48px}
+
+/* ---------- Grid utilities ---------- */
+.grid{display:grid;gap:16px}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.grid-5{grid-template-columns:repeat(5,1fr)}
+.grid-6{grid-template-columns:repeat(6,1fr)}
+
+/* ---------- Logo Construction blocks ---------- */
+.lc-block{display:grid;grid-template-columns:240px 1fr;gap:32px;align-items:center;margin-bottom:32px}
+.lc-block--reverse{grid-template-columns:1fr 240px}
+.lc-block__img{aspect-ratio:1/1;border:1px solid var(--g3);overflow:hidden;border-radius:4px}
+.lc-block__img img{width:100%;height:100%;object-fit:cover}
+.lc-block__title{font-size:16px;font-weight:600;color:var(--black);margin-bottom:10px}
+.lc-block__text{font-size:14px;line-height:1.7;color:var(--g5)}
+
+/* ---------- Shades ---------- */
+.shades{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.shade{text-align:center}
+.shade__chip{width:100%;aspect-ratio:1/1;border:1px solid var(--g3);margin-bottom:8px}
+.shade__name{font-size:14px;font-weight:600;color:var(--black)}
+.shade__hex{font-size:12px;color:var(--g4);letter-spacing:.04em;text-transform:uppercase}
+
+/* ---------- Isolated figures ---------- */
+.isolate{background:var(--g1);border:1px solid var(--g3);border-radius:4px;display:flex;align-items:center;justify-content:center;min-height:300px;padding:48px}
+.isolate img{max-height:200px;width:auto}
+.isolate--pair{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.isolate--pair .isolate{min-height:398px}
+
+/* ---------- Usage grid ---------- */
+.usage-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;row-gap:40px}
+.usage-item{display:flex;flex-direction:column;gap:12px}
+.usage-box{width:100%;aspect-ratio:1/1;border:1px solid var(--g3);overflow:hidden}
+.usage-box img{width:100%;height:100%;object-fit:cover}
+.usage-label{font-size:13px;font-weight:600;color:var(--black);text-align:center}
+
+/* ---------- Icon construction ---------- */
+.icon-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.icon-panel{background:var(--white);border:1px solid var(--g3);padding:24px;text-align:center}
+.icon-panel img{max-width:180px;margin:0 auto;border:1px solid var(--g3);border-radius:2px}
+.icon-panel__title{font-size:12px;font-weight:600;text-transform:uppercase;color:var(--g4);margin-bottom:12px}
+.icon-panel__note{font-size:12px;color:var(--g4);margin-top:12px;line-height:1.5}
+
+/* ---------- Geometric tiles ---------- */
+.geo-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.geo-tile{background:var(--white);border:1px solid var(--g3);aspect-ratio:1/1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0;overflow:hidden;position:relative}
+.geo-tile img{width:75%;height:75%;object-fit:contain;margin-top:auto}
+.geo-tile__label{font-size:12px;color:var(--g4);line-height:1.5;text-align:center;padding:12px;width:100%;margin-top:auto}
+
+/* ---------- Reductive ---------- */
+.reductive{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;align-items:center}
+.reductive__box{background:var(--white);border:1px solid var(--g3);aspect-ratio:1/1;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.reductive__box img{width:75%;height:75%;object-fit:contain}
+.reductive__label{font-size:12px;color:var(--g4);line-height:1.5;margin-top:12px;text-align:center}
+
+/* ---------- Colour swatches ---------- */
+.swatches{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.swatch{display:flex;flex-direction:column}
+.swatch__chip{height:80px;border:1px solid var(--g3)}
+.swatch__body{padding:10px;border:1px solid var(--g3);border-top:none;background:var(--white)}
+.swatch__name{font-size:12px;font-weight:600;color:var(--black)}
+.swatch__hex{font-size:10px;color:var(--g4);margin-top:2px}
+
+/* ---------- Colours (brand palette) ---------- */
+.colour-rows{display:flex;flex-direction:column;gap:32px;margin-top:24px}
+.colour-row{display:flex;flex-direction:column;gap:12px}
+.colour-row__label{font-size:14px;font-weight:600;color:var(--black);letter-spacing:.01em}
+.colour-row__grid{display:grid;grid-template-columns:repeat(10,1fr);gap:8px}
+.colour-shade{text-align:center}
+.colour-shade__chip{width:100%;aspect-ratio:1/1;border:1px solid var(--g3);margin-bottom:6px}
+.colour-shade__name{font-size:11px;font-weight:600;color:var(--black)}
+.colour-shade__hex{font-size:9px;color:var(--g4);letter-spacing:.02em;text-transform:uppercase}
+@media(max-width:900px){.colour-row__grid{grid-template-columns:repeat(5,1fr);gap:12px}}
+@media(max-width:520px){.colour-row__grid{grid-template-columns:repeat(5,1fr);gap:8px}}
+
+/* ---------- Gallery (dark) ---------- */
+.gallery-dark{background:#1A1A1A;padding:64px 0}
+.gallery-dark .wrap{max-width:var(--maxw)}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gallery-item{background:var(--white);border:1px solid var(--g3);overflow:hidden;border-radius:4px}
+.gallery-item__media{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;padding:18%;background:var(--g1)}
+.gallery-item__media img{width:240px;height:240px;object-fit:contain}
+.gallery-item__cap{padding:12px 16px;font-size:11px;color:var(--g4);letter-spacing:.04em;text-transform:uppercase}
+
+/* ---------- Phone grid ---------- */
+.phone-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;row-gap:48px}
+.phone-item{text-align:center}
+.phone-item img{max-width:260px;margin:0 auto}
+.phone-item__title{font-size:12px;font-weight:500;color:var(--black);margin-top:12px}
+.phone-item__desc{font-size:10px;color:var(--g4)}
+
+/* ---------- Screen row (4-in-a-row wireframes / UI screens) ---------- */
+.screen-row{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;align-items:start}
+.screen-item{margin:0}
+.screen-item img{width:100%;height:auto;border:1px solid var(--g3);border-radius:4px;display:block;background:var(--white)}
+.screen-item figcaption{font-size:12px;font-weight:600;color:var(--black);text-align:center;margin-top:14px;letter-spacing:.02em;line-height:1.5}
+
+/* ---------- Row label ---------- */
+.row-label{text-align:center;margin:48px 0 24px}
+.row-label__text{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.16em;color:var(--g4);text-transform:uppercase;border:1px solid var(--g3);padding:4px 14px;border-radius:2px}
+
+/* ---------- Bottom nav ---------- */
+.pnav{padding:48px 0;border-top:1px solid var(--g3)}
+.pnav__inner{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;max-width:1200px;margin:0 auto;padding:0 40px}
+.pnav__link{display:flex;flex-direction:column;gap:4px;text-decoration:none}
+.pnav__prev{text-align:left}
+.pnav__next{text-align:right;align-items:flex-end}
+.pnav__dir{font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:#888}
+.pnav__name{font-size:16px;font-weight:600;color:#171717;transition:color .2s}
+.pnav__link:hover .pnav__name{color:#555}
+.pnav__back{font-size:13px;font-weight:500;color:#171717;text-decoration:none;padding:6px 0;transition:color .2s}
+.pnav__back:hover{color:#555}
+@media(max-width:768px){.pnav__inner{grid-template-columns:1fr;gap:20px;text-align:center}.pnav__prev,.pnav__next{text-align:center;align-items:center}}
+
+/* ---------- Chapters / Table of Contents ---------- */
+.chapters{padding:48px 0;border-bottom:1px solid var(--g3)}
+.chapters__label{font-size:13px;font-weight:600;letter-spacing:.16em;color:var(--g4);text-transform:uppercase;margin-bottom:20px}
+.chapters__list{display:grid;grid-template-columns:1fr;gap:0}
+.chapters__item{padding:16px 0;border-bottom:1px solid var(--g2);display:flex;align-items:flex-start;gap:12px;text-decoration:none}
+.chapters__item:last-child{border-bottom:none}
+.chapters__num{font-size:13px;font-weight:700;color:var(--black);letter-spacing:.04em;flex:0 0 24px}
+.chapters__title{font-size:14px;font-weight:600;color:var(--black);line-height:1.3}
+.chapters__desc{font-size:12px;color:var(--g4);line-height:1.5;margin-top:4px}
+@media(max-width:520px){.chapters__list{grid-template-columns:1fr}}
+
+
+/* ---------- Responsive ---------- */
+@media(max-width:900px){
+  :root{--pad:28px}
+  .sec{padding:64px 0}
+  .lc-block,.lc-block--reverse{grid-template-columns:1fr;gap:20px}
+  .lc-block__img{max-width:280px;margin:0 auto}
+  .grid-4,.grid-5,.grid-6{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .shades{grid-template-columns:repeat(5,1fr);gap:8px}
+  .phone-grid{grid-template-columns:1fr;gap:32px}
+  .phone-item img{max-width:280px}
+  .gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .isolate--pair{grid-template-columns:1fr}
+  .screen-row{grid-template-columns:repeat(2,1fr);gap:32px}
+}
+@media(max-width:520px){
+  .grid-4,.grid-5,.grid-6,.grid-3,.grid-2{grid-template-columns:1fr}
+  .shades{grid-template-columns:repeat(5,1fr);gap:6px}
+  .screen-row{grid-template-columns:1fr;gap:32px}
+}
+
+/* ===== Varahi Hero Banner ===== */
+.varahi-hero{width:100%;height:400px;background:#0A0A0A;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}
+.varahi-hero__brand{font-family:'Playfair Display',Georgia,serif;font-size:96px;font-weight:400;color:#F5F3EF;letter-spacing:-0.04em;line-height:1;text-align:center;margin:0}
+.varahi-hero__tagline{font-family:'Poppins',sans-serif;font-size:14px;font-weight:500;color:#777;text-transform:uppercase;letter-spacing:0.28em;margin-top:16px;text-align:center}
+@media(max-width:768px){.varahi-hero{height:320px}.varahi-hero__brand{font-size:64px}}
+@media(max-width:480px){.varahi-hero{height:280px}.varahi-hero__brand{font-size:48px}.varahi-hero__tagline{font-size:12px}}
+
+/* ===== Varahi Contents — Editorial Grid ===== */
+.varahi-contents{background:#F5F3EF;padding:96px 0;border-bottom:1px solid #D5D2CC}
+.varahi-contents__container{max-width:1100px;margin:0 auto;padding:0 48px}
+.varahi-contents__label{font-family:'Poppins',sans-serif;font-size:13px;font-weight:500;color:#888;text-transform:uppercase;letter-spacing:0.26em;margin:0 0 48px;text-align:center}
+.varahi-contents__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid #D5D2CC}
+.varahi-contents__item{text-decoration:none;padding:36px 24px;border-bottom:1px solid #D5D2CC;border-right:1px solid #D5D2CC;display:flex;flex-direction:column;gap:12px;transition:background .2s ease}
+.varahi-contents__item:hover{background:#EFEDE8}
+.varahi-contents__item:nth-child(3n){border-right:none}
+.varahi-contents__item:nth-last-child(-n+3){border-bottom:none}
+.varahi-contents__num{font-family:'Playfair Display',Georgia,serif;font-size:48px;font-weight:400;color:#111;line-height:1;letter-spacing:-0.02em}
+.varahi-contents__title{font-family:'Poppins',sans-serif;font-size:14px;font-weight:600;color:#111;line-height:1.3}
+@media(max-width:768px){.varahi-contents{padding:64px 0}.varahi-contents__container{padding:0 24px}.varahi-contents__grid{grid-template-columns:repeat(2,1fr)}.varahi-contents__item:nth-child(3n){border-right:1px solid #D5D2CC}.varahi-contents__item:nth-child(2n){border-right:none}.varahi-contents__item:nth-last-child(-n+3){border-bottom:1px solid #D5D2CC}.varahi-contents__item:last-child{border-bottom:none}.varahi-contents__num{font-size:36px}}
+@media(max-width:480px){.varahi-contents__grid{grid-template-columns:1fr}.varahi-contents__item{border-right:none!important}.varahi-contents__item:nth-last-child(-n+3){border-bottom:1px solid #D5D2CC}.varahi-contents__item:last-child{border-bottom:none}.varahi-contents__num{font-size:32px}}
+</style>
+</head>
+<body>
+
+  <!-- ============ PROJECT HEADER ============ -->
+  <header class="ph">
+    <div class="ph__inner">
+      <div class="ph__brand">VARAHI</div>
+      <div class="ph__center"><b>VISUAL IDENTITY</b><span class="ph__sep">/</span><span class="ph__grey">BRAND APPLICATIONS</span></div>
+      <a class="ph__back" href="../index.html#competencies"><span>&larr;</span> Back to Portfolio</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ VARAHI HERO BANNER ============ -->
+    <section class="varahi-hero">
+      <div>
+        <h1 class="varahi-hero__brand">VARAHI</h1>
+        <p class="varahi-hero__tagline">Heritage Handcrafted</p>
+      </div>
+    </section>
+
+    <!-- ============ CONTENTS — EDITORIAL GRID ============ -->
+    <section class="varahi-contents">
+      <div class="varahi-contents__container">
+        <p class="varahi-contents__label">Contents</p>
+        <div class="varahi-contents__grid">
+          <a class="varahi-contents__item" href="#ch01">
+            <span class="varahi-contents__num">01</span>
+            <span class="varahi-contents__title">The Story Behind Varahi</span>
+          </a>
+          <a class="varahi-contents__item" href="#ch02">
+            <span class="varahi-contents__num">02</span>
+            <span class="varahi-contents__title">Brand Strategy</span>
+          </a>
+          <a class="varahi-contents__item" href="#ch03">
+            <span class="varahi-contents__num">03</span>
+            <span class="varahi-contents__title">Brand Identity &amp; Personality</span>
+          </a>
+          <a class="varahi-contents__item" href="#ch04">
+            <span class="varahi-contents__num">04</span>
+            <span class="varahi-contents__title">Brand Positioning</span>
+          </a>
+          <a class="varahi-contents__item" href="#ch05">
+            <span class="varahi-contents__num">05</span>
+            <span class="varahi-contents__title">Logo Derivation</span>
+          </a>
+          <a class="varahi-contents__item" href="#ch06">
+            <span class="varahi-contents__num">06</span>
+            <span class="varahi-contents__title">Visual Language &amp; Brand Applications</span>
+          </a>
+          <a class="varahi-contents__item" href="#ch07">
+            <span class="varahi-contents__num">07</span>
+            <span class="varahi-contents__title">Brand Photography &amp; Art Direction</span>
+          </a>
+          <a class="varahi-contents__item" href="#ch08">
+            <span class="varahi-contents__num">08</span>
+            <span class="varahi-contents__title">Mobile Website Experience</span>
+          </a>
+          <a class="varahi-contents__item" href="#ch09">
+            <span class="varahi-contents__num">09</span>
+            <span class="varahi-contents__title">Marketing Campaign Applications</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 THE STORY BEHIND VARAHI ============ -->
+    <section class="ch01-editorial" id="ch01">
+      <div class="ch01-container">
+        <div class="ch01-header">
+          <span class="ch01-header__num">01</span>
+          <span class="ch01-header__label">The Story Behind Varahi</span>
+        </div>
+        <div class="ch01-divider"></div>
+        <div class="ch01-section">
+          <h2 class="ch01-h2">Heritage Handcrafted</h2>
+          <div class="ch01-year-grid">
+            <div class="ch01-year">1972</div>
+            <div class="ch01-year-text">
+              <p>Founded in 1972 in Attukal, Trivandrum, Kerala, Varahi began with a vision to preserve India&rsquo;s rich tradition of artistic craftsmanship.</p>
+              <p>Established by M.R. Krishnan, a National and State Award-winning master artisan, the brand grew from a deep-rooted practice of intricate ivory carving.</p>
+            </div>
+          </div>
+        </div>
+        <div class="ch01-divider"></div>
+        <div class="ch01-section">
+          <h3 class="ch01-h3">The Beginning</h3>
+          <p>Varahi&rsquo;s early work was defined by the demanding art of ivory carving &mdash; a discipline requiring exceptional precision, patience and mastery.</p>
+          <p>Following the introduction of wildlife conservation laws, the family moved away from ivory and transitioned to ethically sourced woods, including sandalwood, rosewood and teak.</p>
+        </div>
+        <div class="ch01-divider"></div>
+        <div class="ch01-section">
+          <h3 class="ch01-h3">An Evolving Legacy</h3>
+          <p>This transition marked a defining moment in Varahi&rsquo;s journey. It demonstrated the family&rsquo;s ability to adapt its craft while remaining connected to its artistic roots.</p>
+          <p>Today, four generations later, Varahi continues to carry this knowledge forward through handcrafted sculptures and objects of art.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 BRAND STRATEGY & POSITIONING ============ -->
+    <section class="ch02-editorial" id="ch02">
+      <div class="ch02-container">
+        <div class="ch02-header">
+          <span class="ch02-header__num">02</span>
+          <span class="ch02-header__label">Brand Strategy</span>
+        </div>
+        <div class="ch02-divider"></div>
+        <div class="ch02-main">
+          <h2 class="ch02-h2">The Brand&rsquo;s Distinction</h2>
+          <p class="ch02-intro">Varahi brings traditional Indian sculptural artistry into a contemporary context. Its identity is shaped by three defining principles: Legacy, Adaptability and Authenticity.</p>
+        </div>
+        <div class="ch02-divider"></div>
+        <div class="ch02-pillars">
+          <div class="ch02-pillar">
+            <span class="ch02-pillar__num">01</span>
+            <div class="ch02-pillar__rule"></div>
+            <h3 class="ch02-pillar__heading">Legacy</h3>
+            <p class="ch02-pillar__desc">An artistic tradition carried through generations. Varahi draws upon inherited knowledge, traditional techniques and the discipline of master craftsmanship to create works with lasting cultural value.</p>
+          </div>
+          <div class="ch02-pillar">
+            <span class="ch02-pillar__num">02</span>
+            <div class="ch02-pillar__rule"></div>
+            <h3 class="ch02-pillar__heading">Adaptability</h3>
+            <p class="ch02-pillar__desc">Tradition need not remain confined to the past. Varahi evolves through changing materials, forms and creative expressions while retaining the artistic principles that define its work.</p>
+          </div>
+          <div class="ch02-pillar">
+            <span class="ch02-pillar__num">03</span>
+            <div class="ch02-pillar__rule"></div>
+            <h3 class="ch02-pillar__heading">Authenticity</h3>
+            <p class="ch02-pillar__desc">Every creation reflects the character of genuine craftsmanship. Attention to detail, skilled execution and respect for traditional artistic methods form the foundation of Varahi&rsquo;s identity.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 BRAND IDENTITY & PERSONALITY ============ -->
+    <section class="ch03-editorial" id="ch03">
+      <div class="ch03-container">
+        <div class="ch03-header">
+          <span class="ch03-header__num">03</span>
+          <span class="ch03-header__label">Brand Identity &amp; Personality</span>
+        </div>
+        <div class="ch03-divider"></div>
+
+        <!-- Section 1: Brand Essence — asymmetrical 2-column -->
+        <div class="ch03-essence">
+          <div class="ch03-essence__left">
+            <span class="ch03-label">Brand Essence</span>
+            <h2 class="ch03-essence__title">Timeless Indian Artistry</h2>
+          </div>
+          <div class="ch03-essence__right">
+            <p>Varahi expresses the enduring beauty of Indian sculptural traditions through distinctive forms, intricate details and an appreciation for artistic excellence.</p>
+          </div>
+        </div>
+
+        <div class="ch03-divider"></div>
+
+        <!-- Section 2: Brand Archetype — centered statement -->
+        <div class="ch03-archetype">
+          <span class="ch03-label ch03-label--center">Brand Archetype</span>
+          <h2 class="ch03-archetype__title">The Creator</h2>
+          <p class="ch03-archetype__desc">Driven by imagination, artistic expression and the pursuit of mastery. The Creator archetype reflects Varahi&rsquo;s approach to transforming traditional artistic knowledge into distinctive works of art.</p>
+        </div>
+
+        <div class="ch03-divider"></div>
+
+        <!-- Section 3: Brand Experience — offset layout -->
+        <div class="ch03-experience">
+          <span class="ch03-label">Brand Experience</span>
+          <h2 class="ch03-experience__title">An Encounter with Artistry</h2>
+          <p class="ch03-experience__desc">Every interaction with Varahi is an opportunity to discover the thought, skill and detail behind each creation. From the first impression to the finished piece, the experience should feel considered, personal and enduring.</p>
+        </div>
+
+        <div class="ch03-divider"></div>
+
+        <!-- Section 4: Brand Character — typographic index -->
+        <div class="ch03-character">
+          <div class="ch03-character__header">
+            <span class="ch03-label">Brand Character</span>
+            <h2 class="ch03-character__title">A Distinctive Personality</h2>
+            <p class="ch03-character__intro">Varahi&rsquo;s personality is expressed through five defining attributes:</p>
+          </div>
+          <div class="ch03-character__index">
+            <div class="ch03-attr">
+              <span class="ch03-attr__num">01</span>
+              <span class="ch03-attr__name">Traditional</span>
+              <p class="ch03-attr__desc">Inspired by the depth of Indian artistic traditions.</p>
+            </div>
+            <div class="ch03-attr">
+              <span class="ch03-attr__num">02</span>
+              <span class="ch03-attr__name">Refined</span>
+              <p class="ch03-attr__desc">Defined by precision, proportion and attention to detail.</p>
+            </div>
+            <div class="ch03-attr">
+              <span class="ch03-attr__num">03</span>
+              <span class="ch03-attr__name">Timeless</span>
+              <p class="ch03-attr__desc">Guided by artistic value rather than passing trends.</p>
+            </div>
+            <div class="ch03-attr">
+              <span class="ch03-attr__num">04</span>
+              <span class="ch03-attr__name">Authentic</span>
+              <p class="ch03-attr__desc">Grounded in genuine materials, skilled hands and established techniques.</p>
+            </div>
+            <div class="ch03-attr">
+              <span class="ch03-attr__num">05</span>
+              <span class="ch03-attr__name">Distinctive</span>
+              <p class="ch03-attr__desc">Recognisable through individual forms and expressive craftsmanship.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ 04 BRAND POSITIONING ============ -->
+    <section class="ch04-editorial" id="ch04">
+      <div class="ch04-container">
+        <div class="ch04-header">
+          <span class="ch04-header__num">04</span>
+          <span class="ch04-header__label">Brand Positioning</span>
+        </div>
+        <div class="ch04-divider"></div>
+        <div class="ch04-main">
+          <h2 class="ch04-h2">Heritage Handcrafted</h2>
+          <h3 class="ch04-sub">Artistry Beyond Generations</h3>
+          <div class="ch04-body">
+            <p>Varahi brings the richness of traditional Indian craftsmanship into contemporary living. Each creation reflects a distinctive relationship between artistic heritage, material and form.</p>
+            <p>Rooted in traditional sculptural practices and shaped by skilled hands, Varahi creates handcrafted works that bring cultural expression into modern spaces.</p>
+          </div>
+          <p class="ch04-emphasis">Not merely objects of d&eacute;cor, but expressions of artistry, identity and enduring value.</p>
+        </div>
+      </div>
+    </section>
+    <!-- ============ 05 LOGO GUIDELINES ============ -->
+    <section class="ch05-editorial" id="ch05">
+      <div class="ch05-container">
+        <div class="ch05-header">
+          <span class="ch05-header__num">05</span>
+          <span class="ch05-header__label">Logo Derivation</span>
+        </div>
+        <div class="ch05-divider"></div>
+        <p class="ch05-intro">The Varahi identity draws from the brand&rsquo;s cultural roots, artistic heritage and philosophy of craftsmanship. Its visual mark translates these influences into a distinctive symbol &mdash; balancing traditional symbolism with contemporary simplicity.</p>
+
+        <!-- Logo Construction -->
+        <div class="lc-block">
+          <div class="lc-block__img"><img src="../assets/projects/project-03/varahi-goddess.webp" alt="Varahi goddess statue"></div>
+          <div>
+            <h3 class="lc-block__title">Varahi &mdash; Name Definition</h3>
+            <p class="lc-block__text">Varahi is a Hindu goddess associated with the feminine energy (Shakti) of Varaha, the boar-headed avatar of Vishnu. Traditionally associated with strength, protection and courage, her symbolism provides the cultural foundation for the brand&rsquo;s visual identity.</p>
+          </div>
+        </div>
+        <div class="lc-block lc-block--reverse">
+          <div>
+            <h3 class="lc-block__title">Why V &mdash; Design Rationale</h3>
+            <p class="lc-block__text">The letter V serves as the foundation of the Varahi symbol. Its geometric form creates an inverted triangular silhouette, referencing feminine energy, creation and strength. The resulting mark translates the initial of the brand&rsquo;s name into a simple, recognisable visual expression.</p>
+          </div>
+          <div class="lc-block__img" style="background:#1A1A1A"><img src="../assets/projects/project-03/varahi-why-v.webp" alt="Varahi V symbol"></div>
+        </div>
+        <div class="lc-block">
+          <div class="lc-block__img"><img src="../assets/projects/project-03/varahi-tilak.webp" alt="Tilak symbol"></div>
+          <div>
+            <h3 class="lc-block__title">Tilak &mdash; Symbolism</h3>
+            <p class="lc-block__text">Inspired by the traditional Tilak, the symbol introduces a cultural and spiritual dimension to the identity. Its inverted triangular form draws upon visual associations with Shakti and feminine energy, while its placement evokes the idea of insight, awareness and protection.</p>
+          </div>
+        </div>
+
+        <!-- Brandmark & Wordmark -->
+        <div class="ch05-sub-divider"></div>
+        <p class="sec__num">Brandmark &amp; Wordmark</p>
+        <div class="isolate--pair" style="margin-top:24px">
+          <div>
+            <p class="isolate-pair__label">Logomark</p>
+            <p class="isolate-pair__desc">A standalone symbol designed for compact applications such as app icons, social media avatars, favicons, embossing and other restricted spaces.</p>
+            <div class="isolate">
+              <img src="../assets/projects/project-03/varahi-brandmark.svg" alt="Varahi brandmark" style="max-height:150px">
+            </div>
+          </div>
+          <div>
+            <p class="isolate-pair__label">Logotype</p>
+            <p class="isolate-pair__desc">The complete brand name, designed for applications such as website headers, packaging, stationery and other formats where clear brand recognition is essential.</p>
+            <div class="isolate">
+              <img src="../assets/projects/project-03/varahi-wordmark.svg" alt="Varahi wordmark" style="max-width:300px">
+            </div>
+          </div>
+        </div>
+
+        <!-- Logo Usage -->
+        <div class="ch05-sub-divider"></div>
+        <p class="sec__num">Logo Usage</p>
+        <div class="usage-grid" style="margin-top:24px">
+          <div class="usage-item"><div class="usage-box"><img src="../assets/projects/project-03/usage-minimum-clear-space.webp" alt="Minimum clear space" loading="lazy"></div><span class="usage-label">Minimum Clear Space</span></div>
+          <div class="usage-item"><div class="usage-box"><img src="../assets/projects/project-03/usage-on-dark-background.webp" alt="On dark background" loading="lazy"></div><span class="usage-label">On Dark Background</span></div>
+          <div class="usage-item"><div class="usage-box"><img src="../assets/projects/project-03/usage-on-light-background.webp" alt="On light background" loading="lazy"></div><span class="usage-label">On Light Background</span></div>
+          <div class="usage-item"><div class="usage-box"><img src="../assets/projects/project-03/usage-do-not-stretch.webp" alt="Do not stretch" loading="lazy"></div><span class="usage-label">Do Not Stretch</span></div>
+          <div class="usage-item"><div class="usage-box"><img src="../assets/projects/project-03/usage-do-not-recolour.webp" alt="Do not recolour" loading="lazy"></div><span class="usage-label">Do Not Recolour</span></div>
+          <div class="usage-item"><div class="usage-box"><img src="../assets/projects/project-03/usage-do-not-rotate.webp" alt="Do not rotate" loading="lazy"></div><span class="usage-label">Do Not Rotate</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 VISUAL LANGUAGE & BRAND APPLICATIONS ============ -->
+    <section class="ch06-editorial" id="ch06">
+      <div class="ch06-container">
+        <div class="ch06-header">
+          <span class="ch06-header__num">06</span>
+          <span class="ch06-header__label">Visual Language &amp; Brand Applications</span>
+        </div>
+        <div class="ch06-divider"></div>
+        <p class="ch06-intro">The visual language of Varahi brings together typography, geometric iconography, traditional colour references and expressive illustration. Each element is developed as part of a unified system, translating the brand&rsquo;s heritage and craftsmanship into a distinctive contemporary identity.</p>
+
+        <!-- Section 01: Typography -->
+        <div class="ch06-sub-divider"></div>
+        <p class="sec__num">Typography &mdash; A Contemporary Visual Voice</p>
+        <p class="sec__lead">Poppins was selected for its geometric construction, balanced proportions and distinctive character. Its clean, contemporary forms create a visual counterpoint to Varahi&rsquo;s traditional craftsmanship, allowing the brand to communicate with clarity while retaining a refined aesthetic.</p>
+        <img src="../assets/projects/project-03/typography-specimen.webp" alt="Poppins typography specimen" class="full-img full-img--border" style="margin-top:24px" loading="lazy">
+
+        <!-- Section 02: Iconography & Construction -->
+        <div class="ch06-sub-divider"></div>
+        <p class="sec__num">Iconography &mdash; Simplicity Through Structure</p>
+        <p class="sec__lead">Varahi&rsquo;s icon system translates complex subjects into clear, recognisable visual forms. Built around geometric consistency and a reductive approach, each icon retains its essential character while removing unnecessary detail.<br><br>A shared construction framework maintains visual balance, legibility and consistency across applications.</p>
+        <p class="sec__num" style="margin-top:48px">Grid &amp; Construction</p>
+        <div class="icon-grid" style="margin-top:24px">
+          <div class="icon-panel">
+            <p class="icon-panel__title">Grid &amp; Dimensions</p>
+            <img src="../assets/projects/project-04/icon-construction-1.webp" alt="Icon grid" loading="lazy">
+            <p class="icon-panel__note">24 × 24 px standard construction grid</p>
+          </div>
+          <div class="icon-panel">
+            <p class="icon-panel__title">Safe Area</p>
+            <img src="../assets/projects/project-04/icon-construction-2.webp" alt="Safe area" loading="lazy">
+            <p class="icon-panel__note">20px minimum safe area</p>
+          </div>
+          <div class="icon-panel">
+            <p class="icon-panel__title">Key Shapes</p>
+            <img src="../assets/projects/project-04/icon-construction-3.webp" alt="Key shapes" loading="lazy">
+            <p class="icon-panel__note">Circle · square · triangle</p>
+          </div>
+          <div class="icon-panel">
+            <p class="icon-panel__title">Stroke Weight</p>
+            <img src="../assets/projects/project-04/icon-construction-4.webp" alt="Stroke weight" loading="lazy">
+            <p class="icon-panel__note">2px minimum stroke weight</p>
+          </div>
+        </div>
+
+        <!-- Section 03: The Reductive Approach -->
+        <div class="ch06-sub-divider"></div>
+        <p class="sec__num">Reduction &mdash; From Detail to Essential Form</p>
+        <p class="sec__lead">Complex visual references are simplified into essential shapes without losing their recognisable characteristics. This reductive approach creates icons that are visually consistent, easy to interpret and adaptable across different sizes.</p>
+        <div class="reductive" style="margin-top:24px">
+          <div class="reductive__box"><img src="../assets/projects/project-04/reductive-1.webp" alt="Lamp before" loading="lazy"><span class="reductive__label">Detailed</span></div>
+          <div class="reductive__box"><img src="../assets/projects/project-04/reductive-2.webp" alt="Lamp after" loading="lazy"><span class="reductive__label">Simplified</span></div>
+          <div class="reductive__box"><img src="../assets/projects/project-04/reductive-3.webp" alt="Tool before" loading="lazy"><span class="reductive__label">Detailed</span></div>
+          <div class="reductive__box"><img src="../assets/projects/project-04/reductive-4.webp" alt="Tool after" loading="lazy"><span class="reductive__label">Simplified</span></div>
+        </div>
+
+        <!-- Section 04: Geometric Language + Icon Library -->
+        <div class="ch06-sub-divider"></div>
+        <p class="sec__num">Geometric Language</p>
+        <p class="sec__lead">Circles, squares and triangles form the underlying visual vocabulary of the icon system. Their consistent use creates a unified language that balances simplicity, proportion and recognisability.</p>
+        <p class="sec__num" style="margin-top:48px">Icon Library</p>
+        <div class="reductive" style="margin-top:24px">
+          <div class="reductive__box"><img src="../assets/projects/project-04/icon-seasons.svg" alt="Seasons icon" loading="lazy"><span class="reductive__label">Seasons</span></div>
+          <div class="reductive__box"><img src="../assets/projects/project-04/icon-handicrafts.svg" alt="Handicrafts icon" loading="lazy"><span class="reductive__label">Handicrafts</span></div>
+          <div class="reductive__box"><img src="../assets/projects/project-04/icon-sourcing.svg" alt="Sourcing icon" loading="lazy"><span class="reductive__label">Sourcing</span></div>
+          <div class="reductive__box"><img src="../assets/projects/project-04/icon-decoy.svg" alt="Decoy icon" loading="lazy"><span class="reductive__label">Decoy</span></div>
+        </div>
+
+        <!-- Section 05: Brand Colour System -->
+        <div class="ch06-sub-divider"></div>
+        <p class="sec__num">A Colour System Rooted in Indian Tradition</p>
+        <p class="sec__lead">Varahi&rsquo;s colour system draws inspiration from traditional Indian colour terminology and cultural references. Organised into five colour families &mdash; Krishna, Neela, Rakta, Harita and Pita &mdash; the palette establishes a distinctive visual vocabulary rooted in Indian tradition. Each colour family extends across ten graduated tonal steps, creating flexibility in visual hierarchy, contrast and application while maintaining a cohesive brand language.</p>
+        <div style="margin-top:24px">
+<div class="colour-rows">
+      <div class="colour-row">
+        <p class="colour-row__label">Krishna</p>
+        <div class="colour-row__grid">
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#252525"></div>
+            <div class="colour-shade__name">K0</div>
+            <div class="colour-shade__hex">#252525</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#333333"></div>
+            <div class="colour-shade__name">K1</div>
+            <div class="colour-shade__hex">#333333</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#666666"></div>
+            <div class="colour-shade__name">K2</div>
+            <div class="colour-shade__hex">#666666</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#999999"></div>
+            <div class="colour-shade__name">K3</div>
+            <div class="colour-shade__hex">#999999</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#CCCCCC"></div>
+            <div class="colour-shade__name">K4</div>
+            <div class="colour-shade__hex">#CCCCCC</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#E5E5E5"></div>
+            <div class="colour-shade__name">K5</div>
+            <div class="colour-shade__hex">#E5E5E5</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#EEEEEE;border:1px solid var(--g3)"></div>
+            <div class="colour-shade__name">K6</div>
+            <div class="colour-shade__hex">#EEEEEE</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#F5F5F5;border:1px solid var(--g3)"></div>
+            <div class="colour-shade__name">K7</div>
+            <div class="colour-shade__hex">#F5F5F5</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#FAFAFA;border:1px solid var(--g3)"></div>
+            <div class="colour-shade__name">K8</div>
+            <div class="colour-shade__hex">#FAFAFA</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#FFFFFF;border:1px solid var(--g3)"></div>
+            <div class="colour-shade__name">K9</div>
+            <div class="colour-shade__hex">#FFFFFF</div>
+          </div>
+        </div>
+      </div>
+      <div class="colour-row">
+        <p class="colour-row__label">Neela</p>
+        <div class="colour-row__grid">
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#003998"></div>
+            <div class="colour-shade__name">N0</div>
+            <div class="colour-shade__hex">#003998</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#0049C1"></div>
+            <div class="colour-shade__name">N1</div>
+            <div class="colour-shade__hex">#0049C1</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#0157E6"></div>
+            <div class="colour-shade__name">N2</div>
+            <div class="colour-shade__hex">#0157E6</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#1A68E9"></div>
+            <div class="colour-shade__name">N3</div>
+            <div class="colour-shade__hex">#1A68E9</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#4D89EE"></div>
+            <div class="colour-shade__name">N4</div>
+            <div class="colour-shade__hex">#4D89EE</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#80ABF3"></div>
+            <div class="colour-shade__name">N5</div>
+            <div class="colour-shade__hex">#80ABF3</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#99BCF5"></div>
+            <div class="colour-shade__name">N6</div>
+            <div class="colour-shade__hex">#99BCF5</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#CCDDFA"></div>
+            <div class="colour-shade__name">N7</div>
+            <div class="colour-shade__hex">#CCDDFA</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#E6EEFD"></div>
+            <div class="colour-shade__name">N8</div>
+            <div class="colour-shade__hex">#E6EEFD</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#F2F7FE;border:1px solid var(--g3)"></div>
+            <div class="colour-shade__name">N9</div>
+            <div class="colour-shade__hex">#F2F7FE</div>
+          </div>
+        </div>
+      </div>
+      <div class="colour-row">
+        <p class="colour-row__label">Rakta</p>
+        <div class="colour-row__grid">
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#C00000"></div>
+            <div class="colour-shade__name">R0</div>
+            <div class="colour-shade__hex">#C00000</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#D60000"></div>
+            <div class="colour-shade__name">R1</div>
+            <div class="colour-shade__hex">#D60000</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#EF0303"></div>
+            <div class="colour-shade__name">R2</div>
+            <div class="colour-shade__hex">#EF0303</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#F11C1C"></div>
+            <div class="colour-shade__name">R3</div>
+            <div class="colour-shade__hex">#F11C1C</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#F44E4E"></div>
+            <div class="colour-shade__name">R4</div>
+            <div class="colour-shade__hex">#F44E4E</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#F78181"></div>
+            <div class="colour-shade__name">R5</div>
+            <div class="colour-shade__hex">#F78181</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#F99A9A"></div>
+            <div class="colour-shade__name">R6</div>
+            <div class="colour-shade__hex">#F99A9A</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#FCCDCD"></div>
+            <div class="colour-shade__name">R7</div>
+            <div class="colour-shade__hex">#FCCDCD</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#FDE6E6"></div>
+            <div class="colour-shade__name">R8</div>
+            <div class="colour-shade__hex">#FDE6E6</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#FEF2F2;border:1px solid var(--g3)"></div>
+            <div class="colour-shade__name">R9</div>
+            <div class="colour-shade__hex">#FEF2F2</div>
+          </div>
+        </div>
+      </div>
+      <div class="colour-row">
+        <p class="colour-row__label">Harita</p>
+        <div class="colour-row__grid">
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#009721"></div>
+            <div class="colour-shade__name">H0</div>
+            <div class="colour-shade__hex">#009721</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#00AC25"></div>
+            <div class="colour-shade__name">H1</div>
+            <div class="colour-shade__hex">#00AC25</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#03BF2C"></div>
+            <div class="colour-shade__name">H2</div>
+            <div class="colour-shade__hex">#03BF2C</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#1CC541"></div>
+            <div class="colour-shade__name">H3</div>
+            <div class="colour-shade__hex">#1CC541</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#4FD26B"></div>
+            <div class="colour-shade__name">H4</div>
+            <div class="colour-shade__hex">#4FD26B</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#81DF95"></div>
+            <div class="colour-shade__name">H5</div>
+            <div class="colour-shade__hex">#81DF95</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#9AE5AB"></div>
+            <div class="colour-shade__name">H6</div>
+            <div class="colour-shade__hex">#9AE5AB</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#CDF2D5"></div>
+            <div class="colour-shade__name">H7</div>
+            <div class="colour-shade__hex">#CDF2D5</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#E6F9EA"></div>
+            <div class="colour-shade__name">H8</div>
+            <div class="colour-shade__hex">#E6F9EA</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#F2FCF4;border:1px solid var(--g3)"></div>
+            <div class="colour-shade__name">H9</div>
+            <div class="colour-shade__hex">#F2FCF4</div>
+          </div>
+        </div>
+      </div>
+      <div class="colour-row">
+        <p class="colour-row__label">Pita</p>
+        <div class="colour-row__grid">
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#DB9B1A"></div>
+            <div class="colour-shade__name">P0</div>
+            <div class="colour-shade__hex">#DB9B1A</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#EEA71B"></div>
+            <div class="colour-shade__name">P1</div>
+            <div class="colour-shade__hex">#EEA71B</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#FEB21A"></div>
+            <div class="colour-shade__name">P2</div>
+            <div class="colour-shade__hex">#FEB21A</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#FEBA31"></div>
+            <div class="colour-shade__name">P3</div>
+            <div class="colour-shade__hex">#FEBA31</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#FEC95F"></div>
+            <div class="colour-shade__name">P4</div>
+            <div class="colour-shade__hex">#FEC95F</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#FFD88C"></div>
+            <div class="colour-shade__name">P5</div>
+            <div class="colour-shade__hex">#FFD88C</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#FFE0A3"></div>
+            <div class="colour-shade__name">P6</div>
+            <div class="colour-shade__hex">#FFE0A3</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#FFF0D1"></div>
+            <div class="colour-shade__name">P7</div>
+            <div class="colour-shade__hex">#FFF0D1</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#FFF7E8"></div>
+            <div class="colour-shade__name">P8</div>
+            <div class="colour-shade__hex">#FFF7E8</div>
+          </div>
+          <div class="colour-shade">
+            <div class="colour-shade__chip" style="background:#FFFBF4;border:1px solid var(--g3)"></div>
+            <div class="colour-shade__name">P9</div>
+            <div class="colour-shade__hex">#FFFBF4</div>
+          </div>
+        </div>
+      </div>
+        </div>
+        </div>
+
+        <!-- Section 06: Illustration Language -->
+        <div class="ch06-sub-divider"></div>
+        <p class="sec__num">Illustration &mdash; A Visual Extension of Heritage</p>
+        <p class="sec__lead">Varahi&rsquo;s illustration language draws from traditional Indian art, natural forms and the intricacy of handcrafted objects. These influences are translated into a contemporary visual vocabulary through simplified shapes, expressive details and distinctive motifs.<br><br>The resulting illustration system complements the brand identity without competing with the sculptural character of its products.</p>
+
+        <!-- Section 07: Illustration Motifs -->
+        <div class="ch06-sub-divider"></div>
+        <p class="sec__num">Illustration Motifs &mdash; A Distinctive Visual Vocabulary</p>
+        <p class="sec__lead">The illustration system is supported by a collection of recurring motifs inspired by natural forms, cultural symbolism and decorative traditions. These elements provide a flexible visual vocabulary that can be adapted across brand communication and applications.</p>
+        <div class="reductive" style="margin-top:24px">
+          <div class="reductive__box"><img src="../assets/projects/project-05/flower.svg" alt="Flower motif" loading="lazy"><span class="reductive__label">Flower</span></div>
+          <div class="reductive__box"><img src="../assets/projects/project-05/flower-1.svg" alt="Lotus motif" loading="lazy"><span class="reductive__label">Lotus</span></div>
+          <div class="reductive__box"><img src="../assets/projects/project-05/leaf.svg" alt="Leaf motif" loading="lazy"><span class="reductive__label">Leaf</span></div>
+          <div class="reductive__box"><img src="../assets/projects/project-05/fire.svg" alt="Fire motif" loading="lazy"><span class="reductive__label">Fire</span></div>
+          <div class="reductive__box"><img src="../assets/projects/project-05/badge.svg" alt="Seal motif" loading="lazy"><span class="reductive__label">Seal</span></div>
+          <div class="reductive__box"><img src="../assets/projects/project-05/confetti.svg" alt="Celebration motif" loading="lazy"><span class="reductive__label">Celebration</span></div>
+          <div class="reductive__box"><img src="../assets/projects/project-05/heart.svg" alt="Heart motif" loading="lazy"><span class="reductive__label">Heart</span></div>
+          <div class="reductive__box"><img src="../assets/projects/project-05/noble-fir.svg" alt="Petal motif" loading="lazy"><span class="reductive__label">Petal</span></div>
+        </div>
+
+        <!-- Section 08: Spot Illustrations -->
+        <div class="ch06-sub-divider"></div>
+        <p class="sec__num">Illustration Applications &mdash; Bringing the Visual Language to Life</p>
+        <p class="sec__lead">The established illustration language extends into brand communication through contextual spot illustrations and campaign artwork. These applications demonstrate how the motifs, forms and colour system work together to create expressive visual compositions.</p>
+        <div class="gallery-grid" style="margin-top:24px">
+          <div class="gallery-item"><div class="gallery-item__media"><img src="../assets/projects/project-05/spot-ill-1.svg" alt="Spot illustration 1"></div></div>
+          <div class="gallery-item"><div class="gallery-item__media"><img src="../assets/projects/project-05/spot-ill-2.svg" alt="Spot illustration 2"></div></div>
+          <div class="gallery-item"><div class="gallery-item__media"><img src="../assets/projects/project-05/spot-ill-3.svg" alt="Spot illustration 3"></div></div>
+          <div class="gallery-item"><div class="gallery-item__media"><img src="../assets/projects/project-05/spot-ill-4.svg" alt="Spot illustration 4"></div></div>
+          <div class="gallery-item"><div class="gallery-item__media"><img src="../assets/projects/project-05/spot-ill-5.svg" alt="Spot illustration 5"></div></div>
+          <div class="gallery-item"><div class="gallery-item__media"><img src="../assets/projects/project-05/spot-ill-6.svg" alt="Spot illustration 6"></div></div>
+        </div>
+        <img src="../assets/projects/project-05/illustration-showcase.webp" alt="Varahi illustration — Ugadi festival celebration with Krishna sculpture" width="1400" height="438" loading="lazy" style="width:100%;height:auto;border-radius:4px;margin-top:32px">
+
+        <!-- Section 09: Packaging Applications -->
+        <div class="ch06-sub-divider"></div>
+        <p class="sec__num">Packaging Applications &mdash; Translating Identity into Physical Form</p>
+        <p class="sec__lead">The visual identity extends beyond digital applications into physical brand experiences. The Varahi V seal is translated into packaging through a circular embossed sticker on a magnetic flip-lid gift box and a die-cut application on a structured paper carry bag.<br><br>Together, these applications establish a consistent brand presence while reinforcing the considered presentation of handcrafted products.</p>
+        <div class="grid grid-2" style="margin-top:24px">
+          <div class="usage-item">
+            <div class="usage-box"><img src="../assets/projects/project-03/packaging-box-1.webp" alt="Varahi magnetic flip-lid gift box with V seal sticker" width="700" height="700" loading="lazy"></div>
+            <span class="usage-label">Magnetic Flip-Lid Gift Box</span>
+          </div>
+          <div class="usage-item">
+            <div class="usage-box"><img src="../assets/projects/project-03/packaging-box-2.webp" alt="Varahi paper carry bag with V logo" width="700" height="700" loading="lazy"></div>
+            <span class="usage-label">Paper Carry Bag</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 07 BRAND PHOTOGRAPHY & ART DIRECTION ============ -->
+    <section class="ch07-editorial" id="ch07">
+      <div class="ch07-container">
+        <div class="ch07-header">
+          <span class="ch07-header__num">07</span>
+          <span class="ch07-header__label">Brand Photography &amp; Art Direction</span>
+        </div>
+        <div class="ch07-divider"></div>
+        <p class="ch07-intro"><span style="font-family:'Playfair Display',Georgia,serif;font-size:36px;font-weight:400;color:#F5F3EF;line-height:1.2;letter-spacing:-0.01em;display:block;margin-bottom:24px">Craft &amp; Authenticity</span>Varahi&rsquo;s photography brings its handcrafted creations into carefully composed visual settings. Through considered lighting, framing, material textures and interior styling, each image highlights the form and character of the piece while establishing a distinct mood.<br><br>The visual direction presents each creation as an expression of art, with craftsmanship at the centre of the experience.</p>
+
+        <div class="grid grid-3" style="margin-top:24px;row-gap:40px">
+          <figure class="usage-item">
+            <div class="usage-box"><img src="../assets/projects/project-03/photography-1.webp" alt="Love — you can see, not hear. Lightbox art piece in a modern living interior." width="1080" height="1080" loading="lazy"></div>
+            <figcaption class="usage-label">Love &mdash; You Can See, Not Hear</figcaption>
+          </figure>
+          <figure class="usage-item">
+            <div class="usage-box"><img src="../assets/projects/project-03/photography-2.webp" alt="Heritage Handcrafted — wooden deity sculpture on a carved round table with velvet drapery" width="1080" height="1080" loading="lazy"></div>
+            <figcaption class="usage-label">Heritage Handcrafted</figcaption>
+          </figure>
+          <figure class="usage-item">
+            <div class="usage-box"><img src="../assets/projects/project-03/photography-3.webp" alt="Wild @ Heart — Simhini I leopard-print shade lamp in a dark bedroom" width="1080" height="1080" loading="lazy"></div>
+            <figcaption class="usage-label">Wild @ Heart &mdash; Simhini I</figcaption>
+          </figure>
+          <figure class="usage-item">
+            <div class="usage-box"><img src="../assets/projects/project-03/photography-4.webp" alt="Artful Ambience — Hilma lamp with red base and abstract painted shade in a blue bedroom" width="1080" height="1080" loading="lazy"></div>
+            <figcaption class="usage-label">Artful Ambience &mdash; Hilma</figcaption>
+          </figure>
+          <figure class="usage-item">
+            <div class="usage-box"><img src="../assets/projects/project-03/photography-5.webp" alt="Beyond Decor This Is Distinction — The Western Black Rhino sculptural head in a museum corridor" width="1080" height="1080" loading="lazy"></div>
+            <figcaption class="usage-label">Beyond D&eacute;cor &mdash; The Western Black Rhino</figcaption>
+          </figure>
+          <figure class="usage-item">
+            <div class="usage-box"><img src="../assets/projects/project-03/photography-6.webp" alt="Effortless Elegance — The Syrian Ostrich wall hooks in a marble bathroom vanity" width="1080" height="1080" loading="lazy"></div>
+            <figcaption class="usage-label">Effortless Elegance &mdash; The Syrian Ostrich</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 MOBILE WEBSITE EXPERIENCE ============ -->
+    <section class="ch08-editorial" id="ch08">
+      <div class="ch08-container">
+        <div class="ch08-header">
+          <span class="ch08-header__num">08</span>
+          <span class="ch08-header__label">Mobile Website Experience</span>
+        </div>
+        <div class="ch08-divider"></div>
+        <p class="ch08-intro">From the first spark of discovery to a completed checkout, the Varahi mobile website was designed as one continuous journey. This section presents the end-to-end customer journey map, the UX wireframes that defined structure and interaction, and the final UI screens that brought the experience to life.</p>
+
+        <!-- 4.1 Customer Journey Mapping -->
+        <div class="ch08-sub-divider"></div>
+        <p class="sec__num">Customer Journey Mapping</p>
+        <p class="sec__lead">A single end-to-end view of the customer journey through the Varahi mobile website — from landing and sign-in, through product exploration and add-to-cart, to a successfully placed order.</p>
+        <img src="../assets/projects/project-07/flow.png" alt="Varahi mobile website — end-to-end customer journey flow map" width="1400" height="1380" class="full-img full-img--border" loading="lazy">
+
+        <!-- 4.2 UX Wireframes -->
+        <div class="ch08-sub-divider"></div>
+        <p class="sec__num">UX Wireframes</p>
+        <p class="sec__lead">Low-fidelity wireframes defining layout, hierarchy and interaction patterns across four key stages — brand introduction, catalogue browsing, checkout contact &amp; delivery, and shipping &amp; payment.</p>
+        <div class="screen-row">
+          <figure class="screen-item">
+            <img src="../assets/projects/project-07/wireframe-a.png" alt="Wireframe A — About: Our Legacy" width="341" height="723" loading="lazy">
+            <figcaption>A — About · Our Legacy</figcaption>
+          </figure>
+          <figure class="screen-item">
+            <img src="../assets/projects/project-07/wireframe-b.png" alt="Wireframe B — Catalogue: Decoy" width="340" height="721" loading="lazy">
+            <figcaption>B — Catalogue · Decoy</figcaption>
+          </figure>
+          <figure class="screen-item">
+            <img src="../assets/projects/project-07/wireframe-c.png" alt="Wireframe C — Checkout: Contact &amp; Delivery" width="343" height="727" loading="lazy">
+            <figcaption>C — Checkout · Contact &amp; Delivery</figcaption>
+          </figure>
+          <figure class="screen-item">
+            <img src="../assets/projects/project-07/wireframe-d.png" alt="Wireframe D — Checkout: Shipping &amp; Payment" width="343" height="727" loading="lazy">
+            <figcaption>D — Checkout · Shipping &amp; Payment</figcaption>
+          </figure>
+        </div>
+
+        <!-- 4.3 UI Screens -->
+        <div class="ch08-sub-divider"></div>
+        <p class="sec__num">UI Screens</p>
+        <p class="sec__lead">High-fidelity UI execution showcasing the visual experience across four key screens — the home about page, product detail with pricing and Add to Cart, an immersive product image view with zoom controls, and the product information accordion with service icons.</p>
+        <div class="screen-row">
+          <figure class="screen-item">
+            <img src="../assets/projects/project-07/ui-screen-1.png" alt="UI Screen 1 — Home: About Us" width="340" height="707" loading="lazy">
+            <figcaption>1 — Home · About Us</figcaption>
+          </figure>
+          <figure class="screen-item">
+            <img src="../assets/projects/project-07/ui-screen-2.png" alt="UI Screen 2 — Product: Sri Krishna with Flute" width="340" height="707" loading="lazy">
+            <figcaption>2 — Product · Sri Krishna with Flute</figcaption>
+          </figure>
+          <figure class="screen-item">
+            <img src="../assets/projects/project-07/ui-screen-3.png" alt="UI Screen 3 — Product: Image Zoom" width="340" height="707" loading="lazy">
+            <figcaption>3 — Product · Image Zoom</figcaption>
+          </figure>
+          <figure class="screen-item">
+            <img src="../assets/projects/project-07/ui-screen-4.png" alt="UI Screen 4 — Product: Details &amp; Services" width="340" height="707" loading="lazy">
+            <figcaption>4 — Product · Details &amp; Services</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 09 MARKETING CAMPAIGNS ============ -->
+    <section class="ch09-editorial" id="ch09">
+      <div class="ch09-container">
+        <div class="ch09-header">
+          <span class="ch09-header__num">09</span>
+          <span class="ch09-header__label">Marketing Campaigns</span>
+        </div>
+        <div class="ch09-divider"></div>
+        <p class="ch09-intro"><span style="font-family:'Playfair Display',Georgia,serif;font-size:36px;font-weight:400;color:#F5F3EF;line-height:1.2;letter-spacing:-0.01em;display:block;margin-bottom:24px">Campaign Applications</span>How Varahi&rsquo;s visual identity extends across out-of-home advertising, social media, print &amp; editorial, and digital screen media.</p>
+
+        <!-- Outdoor Advertising -->
+        <div class="ch09-sub-divider"></div>
+        <p class="sec__num">Outdoor Advertising</p>
+        <img src="../assets/projects/project-03/varahi-application-outdoor.webp" alt="Varahi outdoor advertising brand application" class="full-img" style="margin-top:24px" loading="lazy">
+
+        <!-- Airport Advertising -->
+        <div class="ch09-sub-divider"></div>
+        <p class="sec__num">Airport Advertising</p>
+        <img src="../assets/projects/project-06/campaign-2.webp" alt="Varahi airport advertising — Rooted in Heritage, Refined by Hand" class="full-img" style="margin-top:24px" loading="lazy">
+
+        <!-- Print -->
+        <div class="ch09-sub-divider"></div>
+        <p class="sec__num">Print &amp; Editorial</p>
+        <img src="../assets/projects/project-06/campaign-4.webp" alt="Varahi Diwali Special Edition book covers — Crafted once, Owned by one" class="full-img" style="margin-top:24px" loading="lazy">
+
+        <!-- Digital -->
+        <div class="ch09-sub-divider"></div>
+        <p class="sec__num">Digital Advertising</p>
+        <img src="../assets/projects/project-06/campaign-5.webp" alt="Varahi digital video campaign — Heritage Handcrafted on laptop screen" class="full-img" style="margin-top:24px" loading="lazy">
+
+        <!-- Festival & Seasonal Greetings -->
+        <div class="ch09-sub-divider"></div>
+        <p class="sec__num">Festival &amp; Seasonal Greetings</p>
+        <p class="sec__lead">Three seasonal creatives extend Varahi&rsquo;s brand voice into cultural moments — Ramadan, Christmas and the New Year. Each pairs a handcrafted sculpture — a ceremonial headpiece, a zebra bust or a goose head study — with restrained typography, reflecting the brand&rsquo;s understated visual language. Each creative carries the Varahi.com sign-off.<br><br>The wide-format banner runs across the full page, followed by two square META posts displayed side by side.</p>
+        <img src="../assets/projects/project-06/meta-newyear-banner.webp" alt="Varahi Happy New Year 2026 social media banner with goose sculpture" width="1000" height="300" class="full-img full-img--border" style="margin-top:0" loading="lazy">
+        <div class="grid grid-2" style="margin-top:24px">
+          <img src="../assets/projects/project-06/meta-ramadan.webp" alt="Varahi Ramadan Mubarak social media post — Faith, Fasting, Forgiveness" width="450" height="450" class="full-img full-img--border" loading="lazy">
+          <img src="../assets/projects/project-06/meta-christmas.webp" alt="Varahi Merry Christmas social media post with zebra sculpture" width="450" height="450" class="full-img full-img--border" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ BOTTOM NAV ============ -->
+  <nav class="pnav">
+    <div class="pnav__inner">
+      <a class="pnav__link pnav__prev" href="fego.html">
+        <span class="pnav__dir">&larr; Previous</span>
+        <span class="pnav__name">FEGO</span>
+      </a>
+      <a class="pnav__back" href="../index.html#competencies">Back to Portfolio</a>
+      <a class="pnav__link pnav__next" href="project-08.html">
+        <span class="pnav__dir">Next &rarr;</span>
+        <span class="pnav__name">Ads &amp; Illustration</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- Sticky Chapter Navigation -->
+  <div id="chapterNav" style="position:fixed;bottom:24px;right:24px;z-index:1000;display:flex;flex-direction:column;gap:8px">
+    <button id="prevChapter" onclick="navChapter(-1)" style="width:50px;height:50px;background:none;border:none;cursor:pointer;padding:0" onmouseover="this.querySelector('rect:first-child').setAttribute('fill-opacity','0.35')" onmouseout="this.querySelector('rect:first-child').setAttribute('fill-opacity','0.2')">
+      <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="50" height="50" rx="8" fill="white" fill-opacity="0.2"/>
+        <rect x="0.5" y="0.5" width="49" height="49" rx="7.5" stroke="white" stroke-opacity="0.1"/>
+        <path d="M12.4352 29.9142L24.5002 17.8492L36.5652 29.9142L37.9794 28.5L24.5002 15.0208L11.021 28.5L12.4352 29.9142Z" fill="black"/>
+      </svg>
+    </button>
+    <button id="nextChapter" onclick="navChapter(1)" style="width:50px;height:50px;background:none;border:none;cursor:pointer;padding:0" onmouseover="this.querySelector('rect:first-child').setAttribute('fill-opacity','0.35')" onmouseout="this.querySelector('rect:first-child').setAttribute('fill-opacity','0.2')">
+      <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="50" height="50" rx="8" fill="white" fill-opacity="0.2"/>
+        <rect x="0.5" y="0.5" width="49" height="49" rx="7.5" stroke="white" stroke-opacity="0.1"/>
+        <path d="M12.4352 20.0858L24.5002 32.1508L36.5652 20.0858L37.9794 21.5L24.5002 34.9792L11.021 21.5L12.4352 20.0858Z" fill="black"/>
+      </svg>
+    </button>
+  </div>
+
+  <script>
+    var chapters = ['ch01','ch02','ch03','ch04','ch05','ch06','ch07','ch08','ch09'];
+    var currentChapter = 0;
+
+    function navChapter(dir) {
+      var next = currentChapter + dir;
+      if (next < 0) next = 0;
+      if (next > chapters.length - 1) next = chapters.length - 1;
+      var target = document.getElementById(chapters[next]);
+      if (target) {
+        target.scrollIntoView({behavior:'smooth', block:'start'});
+      }
+    }
+
+    window.addEventListener('scroll', function() {
+      var scrollY = window.scrollY + window.innerHeight * 0.3;
+      for (var i = chapters.length - 1; i >= 0; i--) {
+        var el = document.getElementById(chapters[i]);
+        if (el && el.offsetTop <= scrollY) {
+          currentChapter = i;
+          break;
+        }
+      }
+      var prevBtn = document.getElementById('prevChapter');
+      var nextBtn = document.getElementById('nextChapter');
+      prevBtn.style.opacity = currentChapter === 0 ? '0.3' : '1';
+      nextBtn.style.opacity = currentChapter === chapters.length - 1 ? '0.3' : '1';
+      prevBtn.style.cursor = currentChapter === 0 ? 'default' : 'pointer';
+      nextBtn.style.cursor = currentChapter === chapters.length - 1 ? 'default' : 'pointer';
+    });
+  </script>
+</body>
+</html>

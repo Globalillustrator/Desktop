@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480">
+<rect width="1280" height="480" fill="#FFFFFF"/>
+<g stroke="#171717" stroke-width="1" fill="none">
+  <rect x="480" y="80" width="320" height="320"/>
+  <rect x="520" y="120" width="240" height="240"/>
+  <rect x="560" y="160" width="160" height="160"/>
+  <rect x="600" y="200" width="80" height="80"/>
+</g>
+<g color="#171717" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="640" cy="210" r="12"/>
+      <path d="M635 222 L645 222 L648 245 L632 245 Z"/>
+      <path d="M635 222 C625 235 625 250 630 258"/>
+      <path d="M645 222 C655 235 655 250 650 258"/>
+      <path d="M636 245 L636 260 M640 245 L640 260 M644 245 L644 260"/>
+    </g>
+<text x="640" y="440" font-family="Cormorant Garamond,Georgia,serif" font-size="28" font-weight="500" fill="#171717" text-anchor="middle">Precision in form.</text>
+<text x="640" y="468" font-family="Inter,Helvetica,Arial,sans-serif" font-size="10" letter-spacing="4" fill="#A0A0A0" text-anchor="middle">CONSISTENT · GEOMETRIC · TIMELESS</text>
+</svg>

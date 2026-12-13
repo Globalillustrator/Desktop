@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAFAFA"/>
+      <stop offset="100%" stop-color="#E8E8E8"/>
+    </linearGradient>
+    <linearGradient id="bladeGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ECECEC"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D8D8D8"/>
+    </linearGradient>
+    <linearGradient id="housingGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE69A"/>
+      <stop offset="50%" stop-color="#F2B80A"/>
+      <stop offset="100%" stop-color="#C99700"/>
+    </linearGradient>
+    <radialGradient id="motorGrad" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0%" stop-color="#F8F8F8"/>
+      <stop offset="100%" stop-color="#B8B8B8"/>
+    </radialGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="300" height="300" fill="url(#bgGrad)"/>
+  <!-- Ceiling line -->
+  <line x1="0" y1="30" x2="300" y2="30" stroke="#999" stroke-width="0.5" stroke-dasharray="4,3"/>
+  <text x="8" y="22" font-family="Poppins, Arial, sans-serif" font-size="8" fill="#999" letter-spacing="0.1em">CEILING</text>
+
+  <!-- Downrod -->
+  <rect x="146" y="30" width="8" height="80" fill="url(#motorGrad)" stroke="#333" stroke-width="0.8"/>
+  <!-- Mounting bracket -->
+  <rect x="125" y="22" width="50" height="14" fill="#555" stroke="#222" stroke-width="0.8" rx="2"/>
+  <circle cx="135" cy="29" r="2" fill="#222"/>
+  <circle cx="165" cy="29" r="2" fill="#222"/>
+
+  <!-- Motor housing (bell shape) -->
+  <path d="M 110 110 Q 110 95 130 95 L 170 95 Q 190 95 190 110 L 190 145 Q 190 165 170 165 L 130 165 Q 110 165 110 145 Z"
+        fill="url(#housingGrad)" stroke="#5A4500" stroke-width="1"/>
+
+  <!-- Housing details -->
+  <ellipse cx="150" cy="105" rx="38" ry="4" fill="#FFF6D9" opacity="0.6"/>
+  <line x1="115" y1="135" x2="185" y2="135" stroke="#5A4500" stroke-width="0.5" opacity="0.5"/>
+
+  <!-- Three blades (top-down fan silhouette but in 3/4 perspective) -->
+  <!-- Blade 1 - left -->
+  <path d="M 110 130 Q 50 110 30 140 Q 25 152 45 158 Q 70 160 95 150 Q 108 142 110 130 Z"
+        fill="url(#bladeGrad)" stroke="#333" stroke-width="0.8" stroke-linejoin="round"/>
+  <!-- Blade 2 - right -->
+  <path d="M 190 130 Q 250 110 270 140 Q 275 152 255 158 Q 230 160 205 150 Q 192 142 190 130 Z"
+        fill="url(#bladeGrad)" stroke="#333" stroke-width="0.8" stroke-linejoin="round"/>
+  <!-- Blade 3 - front -->
+  <path d="M 150 165 Q 130 220 145 260 Q 155 270 170 268 Q 180 250 175 215 Q 168 180 150 165 Z"
+        fill="url(#bladeGrad)" stroke="#333" stroke-width="0.8" stroke-linejoin="round"/>
+
+  <!-- Blade attachment screws -->
+  <circle cx="115" cy="125" r="1.5" fill="#333"/>
+  <circle cx="185" cy="125" r="1.5" fill="#333"/>
+  <circle cx="150" cy="172" r="1.5" fill="#333"/>
+
+  <!-- Center motor cap -->
+  <circle cx="150" cy="130" r="14" fill="#333" stroke="#111" stroke-width="0.8"/>
+  <circle cx="150" cy="130" r="9" fill="url(#motorGrad)"/>
+  <circle cx="150" cy="130" r="3" fill="#F2B80A"/>
+
+  <!-- FEGO logo mark on housing -->
+  <text x="150" y="155" font-family="Poppins, Arial, sans-serif" font-size="9" font-weight="700" fill="#333" text-anchor="middle" letter-spacing="0.15em">FEGO</text>
+
+  <!-- Dimension markers (subtle technical drawing feel) -->
+  <g stroke="#888" stroke-width="0.4" fill="none">
+    <line x1="30" y1="280" x2="270" y2="280"/>
+    <line x1="30" y1="276" x2="30" y2="284"/>
+    <line x1="270" y1="276" x2="270" y2="284"/>
+  </g>
+  <text x="150" y="293" font-family="Poppins, Arial, sans-serif" font-size="9" fill="#666" text-anchor="middle" letter-spacing="0.05em">1200mm sweep</text>
+</svg>

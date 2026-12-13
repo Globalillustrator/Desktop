@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Varahi — Icon Guidelines. Iconography guidelines for Varahi, a luxury South Indian wooden handicrafts brand.">
+  <title>Varahi — Icon Guidelines</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+  /* ============================================================
+     VARAHI — ICONOGRAPHY GUIDELINES
+     Monochromatic: Black #000 · White #FFF · Lt Grey #EEE · Med #A0A0A0 · Dk #555
+     Minimalist editorial documentation. 12 sections. Centred headings.
+     ============================================================ */
+  :root{
+    --black:#000000; --white:#FFFFFF;
+    --lt:#EEEEEE; --med:#A0A0A0; --dk:#555555;
+    --bg:#EEEEEE; --panel:#FFFFFF;
+    --line:#D0D0D0; --line-soft:#E0E0E0;
+    --ink:#000000; --text:#333333; --mute:#888888;
+    --maxw:1200px; --pad:56px;
+    --font:'Poppins',Helvetica,Arial,sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{font-family:var(--font);font-size:14px;line-height:1.7;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+  img,svg{max-width:100%;display:block}
+  .doc{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}
+
+  /* ---------- Header ---------- */
+  .hd{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+  .hd__inner{display:flex;justify-content:space-between;align-items:center;height:56px}
+  .hd__left{font-size:13px;font-weight:500;letter-spacing:.04em;color:var(--ink)}
+  .hd__right{font-size:14px;font-weight:600;letter-spacing:.18em;color:var(--ink)}
+
+  /* ---------- Section ---------- */
+  .sec{padding:72px 0;border-bottom:1px solid var(--line)}
+  .sec:last-child{border-bottom:none}
+  .sec__head{text-align:center;margin-bottom:48px}
+  .sec__num{display:block;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--mute);margin-bottom:12px}
+  .sec__title{font-size:22px;font-weight:600;letter-spacing:.01em;color:var(--ink);line-height:1.3}
+  .sec__desc{max-width:680px;margin:20px auto 0;font-size:14px;line-height:1.75;color:var(--text);font-weight:400}
+  .sec__sub{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);text-align:center;margin:40px auto 24px}
+
+  /* ---------- Grids ---------- */
+  .grid{display:grid;gap:20px}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .grid-4{grid-template-columns:repeat(4,1fr)}
+  .grid-5{grid-template-columns:repeat(5,1fr)}
+  .grid-6{grid-template-columns:repeat(6,1fr)}
+
+  /* ---------- Diagram panel ---------- */
+  .panel{background:var(--panel);border:1px solid var(--line-soft);padding:32px 24px;text-align:center}
+  .panel__title{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:16px}
+  .panel__note{font-size:11px;color:var(--mute);margin-top:14px;line-height:1.6}
+  .panel svg{margin:0 auto}
+
+  /* ---------- Icon tile ---------- */
+  .tile{aspect-ratio:1;display:flex;align-items:center;justify-content:center;border:1px solid var(--line-soft)}
+  .tile--white{background:var(--white)}
+  .tile--black{background:var(--black)}
+  .tile--lt{background:var(--lt)}
+  .tile--med{background:var(--med)}
+  .tile--dk{background:var(--dk)}
+  .tile .icon{width:40%;height:40%}
+  .tile svg.icon{stroke-width:2}
+
+  /* ---------- Icon row label ---------- */
+  .rowlabel{text-align:center;font-size:11px;font-weight:500;letter-spacing:.08em;color:var(--mute);margin-bottom:14px;text-transform:uppercase}
+  .rowgap{height:32px}
+
+  /* ---------- Swatches ---------- */
+  .sw{display:flex;flex-direction:column}
+  .sw__chip{height:120px;border:1px solid var(--line-soft)}
+  .sw__body{padding:14px 16px;background:var(--panel);border:1px solid var(--line-soft);border-top:none;flex:1}
+  .sw__name{font-size:13px;font-weight:600;color:var(--ink);margin-bottom:2px}
+  .sw__sub{font-size:10px;color:var(--mute);letter-spacing:.04em;margin-bottom:8px}
+  .sw__codes{font-size:10px;color:var(--text);line-height:1.7;font-family:Poppins,monospace}
+
+  /* ---------- Compare (before/after) ---------- */
+  .compare{display:grid;grid-template-columns:1fr auto 1fr;gap:24px;align-items:center}
+  .compare__col{text-align:center}
+  .compare__label{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:16px}
+  .compare__box{background:var(--panel);border:1px solid var(--line-soft);aspect-ratio:1;display:flex;align-items:center;justify-content:center;padding:0;overflow:hidden}
+  .compare__box svg{width:60%;height:60%}
+  .compare__box img{width:75%;height:75%;object-fit:contain}
+  .compare__arrow{font-size:24px;color:var(--med);font-weight:300}
+
+  /* ---------- Size demo ---------- */
+  .sizes{display:flex;align-items:flex-end;justify-content:center;gap:32px;flex-wrap:wrap;padding:32px 0}
+  .size{display:flex;flex-direction:column;align-items:center;gap:12px}
+  .size__icon{display:flex;align-items:center;justify-content:center}
+  .size__label{font-size:11px;font-weight:500;color:var(--mute);letter-spacing:.04em}
+
+  /* ---------- Correct/incorrect ---------- */
+  .ci{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .ci__item{background:var(--panel);border:1px solid var(--line-soft);padding:24px;text-align:center}
+  .ci__bad{border-color:var(--med)}
+  .ci__label{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}
+  .ci__label--bad{color:var(--med)}
+  .ci__label--good{color:var(--ink)}
+  .ci__demo{aspect-ratio:1;display:flex;align-items:center;justify-content:center;padding:18%}
+  .ci__demo svg{width:60%;height:60%}
+  .ci__note{font-size:11px;color:var(--mute);margin-top:12px;line-height:1.5}
+
+  /* ---------- Principles list ---------- */
+  .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:32px}
+  .principle{text-align:center;padding:24px 16px;border:1px solid var(--line-soft);background:var(--panel)}
+  .principle__num{font-size:28px;font-weight:300;color:var(--lt);line-height:1;margin-bottom:12px}
+  .principle__title{font-size:13px;font-weight:600;color:var(--ink);margin-bottom:8px}
+  .principle__desc{font-size:12px;color:var(--mute);line-height:1.6}
+
+  /* ---------- Library list ---------- */
+  .liblist{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 32px;margin-top:32px;max-width:760px;margin-left:auto;margin-right:auto}
+  .liblist li{display:flex;align-items:flex-start;gap:12px;font-size:13px;line-height:1.6;color:var(--text);list-style:none}
+  .liblist li::before{content:'';width:6px;height:6px;background:var(--ink);margin-top:8px;flex:0 0 6px}
+
+  /* ---------- Doc footer ---------- */
+  .docfoot{padding:48px 0 64px;border-top:1px solid var(--line);text-align:center}
+  .docfoot__rule{width:32px;height:1px;background:var(--ink);margin:0 auto 20px}
+  .docfoot__brand{font-size:14px;font-weight:600;letter-spacing:.18em;color:var(--ink);margin-bottom:8px}
+  .docfoot__text{font-size:10px;color:var(--mute);letter-spacing:.12em;text-transform:uppercase}
+
+  /* ---------- Back link ---------- */
+  .back{position:fixed;bottom:24px;left:24px;z-index:50;font-size:11px;font-weight:500;letter-spacing:.06em;color:var(--mute);background:var(--bg);border:1px solid var(--line);padding:8px 14px;text-decoration:none;transition:color .2s,border-color .2s}
+  .back:hover{color:var(--ink);border-color:var(--ink)}
+
+  /* ---------- Responsive ---------- */
+  @media(max-width:900px){
+    :root{--pad:28px}
+    .sec{padding:48px 0}
+    .sec__title{font-size:18px}
+    .grid-5,.grid-6{grid-template-columns:repeat(3,1fr)}
+    .grid-4{grid-template-columns:repeat(2,1fr)}
+    .principles{grid-template-columns:1fr}
+    .compare{grid-template-columns:1fr;gap:16px}
+    .compare__arrow{transform:rotate(90deg)}
+    .ci{grid-template-columns:1fr}
+    .liblist{grid-template-columns:1fr}
+    .sizes{gap:20px}
+  }
+  @media(max-width:520px){
+    :root{--pad:18px}
+    .grid-5,.grid-6,.grid-4,.grid-3,.grid-2{grid-template-columns:1fr}
+    .sizes{flex-direction:column;align-items:center;gap:20px}
+  }
+  
+  /* ---------- Project header (consistent across all pages) ---------- */
+  .ph{position:sticky;top:0;z-index:100;background:#FFFFFF;border-bottom:1px solid #E5E5E5;}
+  .ph__inner{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:64px;max-width:1440px;margin:0 auto;padding:0 40px;}
+  .ph__brand{font-family:'Poppins',Helvetica,Arial,sans-serif;font-size:18px;font-weight:700;color:#171717;letter-spacing:.02em;justify-self:start;}
+  .ph__center{font-family:'Poppins',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-align:center;white-space:nowrap;}
+  .ph__center b{font-weight:600;color:#171717;}
+  .ph__sep{color:#CCC;margin:0 4px;}
+  .ph__grey{font-weight:400;color:#A0A0A0;}
+  .ph__back{justify-self:end;font-family:'Poppins',Helvetica,Arial,sans-serif;font-size:13px;font-weight:500;color:#171717;padding:8px 16px;border:1px solid #171717;border-radius:2px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:background .2s,color .2s;white-space:nowrap;}
+  .ph__back:hover{background:#171717;color:#fff;}
+  .ph__arrow{font-size:14px;}
+  @media(max-width:768px){
+    .ph__inner{grid-template-columns:auto auto;padding:0 20px;height:56px;}
+    .ph__center{display:none;}
+    .ph__back{font-size:12px;padding:6px 12px;}
+  }
+</style>
+</head>
+<body>
+  <!-- ============ PROJECT HEADER ============ -->
+  <header class="ph">
+    <div class="ph__inner">
+      <div class="ph__brand">VARAHI</div>
+      <div class="ph__center"><b>ICON GUIDELINES</b><span class="ph__sep">/</span><span class="ph__grey">BRAND IDENTITY</span></div>
+      <a class="ph__back" href="../index.html#competencies"><span class="ph__arrow">&larr;</span> Back to Portfolio</a>
+    </div>
+  </header>
+
+
+  <!-- ===== Icon symbol definitions (reusable) ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <!-- Checkmark -->
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <!-- Heart -->
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.5-9-9C1.5 7 4 4 7 4c2 0 3 1 5 3 2-2 3-3 5-3 3 0 5.5 3 4 7-2 4.5-9 9-9 9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <!-- Leaf -->
+      <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4S8 4 5 11c-2 5 1 9 1 9M20 4c0 9-5 13-14 16M20 4c-3 0-6 1-8 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <!-- Circular arrows (refresh) -->
+      <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.5 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 4v6h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <!-- Hand tool (hammer) -->
+      <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14 6l4 4M16 4l4 4-2 2-4-4zM10 10l8 8M3 21l5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <!-- Directional arrows (4-way) -->
+      <symbol id="i-arrows" viewBox="0 0 24 24"><path d="M12 3v18M12 3l-3 3M12 3l3 3M12 21l-3-3M12 21l3-3M3 12h18M3 12l3-3M3 12l3 3M21 12l-3-3M21 12l-3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <!-- Star -->
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.5 6 6.5.5-5 4.5 1.5 6.5L12 17l-5.5 3.5L8 14 3 9.5 9.5 9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <!-- Home -->
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 10v9h12v-9M10 19v-5h4v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <!-- Lamp simplified -->
+      <symbol id="i-lamp" viewBox="0 0 24 24"><path d="M8 3h8l3 7H5zM12 10v9M9 21h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <!-- Lamp detailed illustration -->
+      <symbol id="i-lamp-detail" viewBox="0 0 24 24"><path d="M7 2h10l2 8H5zM12 10v3a3 3 0 0 1-3 3M12 13v3a3 3 0 0 0 3 3M9 21h6M12 16v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 5h6" fill="none" stroke="currentColor" stroke-width="1" opacity=".5"/><circle cx="12" cy="7" r="1" fill="currentColor" opacity=".5"/></symbol>
+      <!-- Tool detailed illustration -->
+      <symbol id="i-tool-detail" viewBox="0 0 24 24"><path d="M14 5l5 5-2 2-5-5zM12 7L4 15l3 3 8-8M3 21l3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 9l4 4" fill="none" stroke="currentColor" stroke-width="1" opacity=".5"/><circle cx="16" cy="6" r="1" fill="currentColor" opacity=".4"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- Minimal back link -->
+  <!-- ============ HEADER ============ -->
+  <article class="doc">
+
+    <!-- ============ 01 ICON PRINCIPLES ============ -->
+    <section class="sec">
+      <div class="sec__head">
+        <span class="sec__num">01</span>
+        <h2 class="sec__title">Icon Principles</h2>
+      </div>
+      <p class="sec__desc">Varahi's iconography is built on simplicity, geometric forms and purposeful symbolism. Each icon follows a consistent visual language, ensuring clarity, recognisability and functional consistency across digital and print applications.</p>
+      <p class="sec__desc">The design approach prioritises minimalism, visual balance and intuitive communication while maintaining a distinctive and cohesive brand identity.</p>
+      <div class="principles">
+        <div class="principle">
+          <div class="principle__num">01</div>
+          <div class="principle__title">Simplicity</div>
+          <p class="principle__desc">Minimal forms that communicate intent without excess.</p>
+        </div>
+        <div class="principle">
+          <div class="principle__num">02</div>
+          <div class="principle__title">Geometric Foundation</div>
+          <p class="principle__desc">Constructed from circles, squares and triangles.</p>
+        </div>
+        <div class="principle">
+          <div class="principle__num">03</div>
+          <div class="principle__title">Consistency</div>
+          <p class="principle__desc">Uniform stroke weight, proportions and visual weight.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 ICON GRID & CONSTRUCTION ============ -->
+    <section class="sec">
+      <div class="sec__head">
+        <span class="sec__num">02</span>
+        <h2 class="sec__title">Icon Grid &amp; Construction</h2>
+      </div>
+      <p class="sec__desc">All icons are constructed using a consistent grid system to maintain proportion, alignment and visual balance. Geometric guides and defined safe areas ensure uniformity across different icon shapes and sizes.</p>
+
+      <div class="grid grid-4">
+        <!-- Grid & Dimensions -->
+        <div class="panel">
+          <p class="panel__title">Grid &amp; Dimensions</p>
+          <img src="../assets/projects/project-04/icon-construction-1.webp" alt="Icon construction grid and dimensions diagram" style="width:100%;max-width:200px;height:auto;border:1px solid #E5E5E5;border-radius:2px" loading="lazy">
+          <p class="panel__note">24 × 24 standard construction area</p>
+        </div>
+        <!-- Safe Area -->
+        <div class="panel">
+          <p class="panel__title">Safe Area</p>
+          <img src="../assets/projects/project-04/icon-construction-2.webp" alt="Icon safe area diagram with padding boundary" style="width:100%;max-width:200px;height:auto;border:1px solid #E5E5E5;border-radius:2px" loading="lazy">
+          <p class="panel__note">20px minimum safe area on all sides</p>
+        </div>
+        <!-- Key Shapes -->
+        <div class="panel">
+          <p class="panel__title">Key Shapes</p>
+          <img src="../assets/projects/project-04/icon-construction-3.webp" alt="Icon key shapes — circle, triangle, square" style="width:100%;max-width:200px;height:auto;border:1px solid #E5E5E5;border-radius:2px" loading="lazy">
+          <p class="panel__note">Circle · square · triangle foundations</p>
+        </div>
+        <!-- Stroke Weight -->
+        <div class="panel">
+          <p class="panel__title">Stroke Weight</p>
+          <img src="../assets/projects/project-04/icon-construction-4.webp" alt="Icon stroke weight comparison diagram" style="width:100%;max-width:200px;height:auto;border:1px solid #E5E5E5;border-radius:2px" loading="lazy">
+          <p class="panel__note">2px minimum stroke — standard weight</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 OPTICAL ALIGNMENT & PADDING ============ -->
+    <section class="sec">
+      <div class="sec__head">
+        <span class="sec__num">03</span>
+        <h2 class="sec__title">Optical Alignment &amp; Padding</h2>
+      </div>
+      <p class="sec__desc">Icon padding is optically adjusted according to the shape and visual weight of each icon. Circular, rectangular and complex forms may require different internal spacing to achieve consistent perceived size, balance and alignment.</p>
+
+      <div class="grid grid-5">
+        <div class="panel">
+          <p class="panel__title">Square</p>
+          <svg width="80" height="80" viewBox="0 0 80 80"><rect x="20" y="20" width="40" height="40" fill="none" stroke="#A0A0A0" stroke-width="0.5" stroke-dasharray="2,2"/><rect x="28" y="28" width="24" height="24" fill="#000"/></svg>
+          <p class="panel__note">Equal padding</p>
+        </div>
+        <div class="panel">
+          <p class="panel__title">Circle</p>
+          <svg width="80" height="80" viewBox="0 0 80 80"><rect x="20" y="20" width="40" height="40" fill="none" stroke="#A0A0A0" stroke-width="0.5" stroke-dasharray="2,2"/><circle cx="40" cy="40" r="16" fill="none" stroke="#000" stroke-width="2"/></svg>
+          <p class="panel__note">Reduced optical padding</p>
+        </div>
+        <div class="panel">
+          <p class="panel__title">Vertical Rect</p>
+          <svg width="80" height="80" viewBox="0 0 80 80"><rect x="20" y="20" width="40" height="40" fill="none" stroke="#A0A0A0" stroke-width="0.5" stroke-dasharray="2,2"/><rect x="32" y="24" width="16" height="32" fill="#000"/></svg>
+          <p class="panel__note">Wider side padding</p>
+        </div>
+        <div class="panel">
+          <p class="panel__title">Horizontal Rect</p>
+          <svg width="80" height="80" viewBox="0 0 80 80"><rect x="20" y="20" width="40" height="40" fill="none" stroke="#A0A0A0" stroke-width="0.5" stroke-dasharray="2,2"/><rect x="24" y="32" width="32" height="16" fill="#000"/></svg>
+          <p class="panel__note">Wider top/bottom padding</p>
+        </div>
+        <div class="panel">
+          <p class="panel__title">Complex</p>
+          <svg width="80" height="80" viewBox="0 0 80 80"><rect x="20" y="20" width="40" height="40" fill="none" stroke="#A0A0A0" stroke-width="0.5" stroke-dasharray="2,2"/><path d="M28 50l8-20 8 12 8-16 0 24z" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/></svg>
+          <p class="panel__note">Optical balance</p>
+        </div>
+      </div>
+      <p class="sec__desc" style="margin-top:32px;font-size:13px;color:var(--mute)">Mathematical alignment places elements by measurement; optical alignment adjusts for human perception so that icons of different shapes appear equally sized and balanced.</p>
+    </section>
+
+    <!-- ============ 04 REDUCTIVE APPROACH ============ -->
+    <section class="sec">
+      <div class="sec__head">
+        <span class="sec__num">04</span>
+        <h2 class="sec__title">Design Principles: Reductive Approach</h2>
+      </div>
+      <p class="sec__desc">Varahi icons follow a reductive design approach, transforming detailed illustrations into simplified geometric forms. Unnecessary details are removed while retaining the essential visual characteristics required for immediate recognition.</p>
+      <p class="sec__desc">This creates icons that are clean, functional, scalable and consistent.</p>
+
+      <div class="grid grid-2" style="margin-top:32px;gap:96px">
+        <div>
+          <div class="compare">
+            <div class="compare__col">
+              <p class="compare__label">Before Simplification</p>
+              <div class="compare__box"><img src="../assets/projects/project-04/reductive-1.webp" alt="Table lamp detailed illustration — before simplification" loading="lazy"></div>
+            </div>
+            <span class="compare__arrow">→</span>
+            <div class="compare__col">
+              <p class="compare__label">After Simplification</p>
+              <div class="compare__box"><img src="../assets/projects/project-04/reductive-2.webp" alt="Table lamp simplified icon — after simplification" loading="lazy"></div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="compare">
+            <div class="compare__col">
+              <p class="compare__label">Before Simplification</p>
+              <div class="compare__box"><img src="../assets/projects/project-04/reductive-3.webp" alt="Chisel tool detailed illustration — before simplification" loading="lazy"></div>
+            </div>
+            <span class="compare__arrow">→</span>
+            <div class="compare__col">
+              <p class="compare__label">After Simplification</p>
+              <div class="compare__box"><img src="../assets/projects/project-04/reductive-4.webp" alt="Brush tool simplified icon — after simplification" loading="lazy"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 GEOMETRIC LANGUAGE ============ -->
+    <section class="sec">
+      <div class="sec__head">
+        <span class="sec__num">05</span>
+        <h2 class="sec__title">Design Principles: Geometric Language</h2>
+      </div>
+      <p class="sec__desc">Every icon is developed using fundamental geometric shapes such as circles, squares, rectangles and triangles. These forms establish a consistent visual language, creating recognisable symbols with balanced proportions and simplified silhouettes.</p>
+
+      <div class="grid grid-5" style="margin-top:32px">
+        <div class="tile tile--white" style="padding:15%"><img src="../assets/projects/project-04/geometric-2.webp" alt="Geometric icon — wheel gear" style="width:100%;height:100%;object-fit:contain" loading="lazy"></div>
+        <div class="tile tile--white" style="padding:15%"><img src="../assets/projects/project-04/geometric-3.webp" alt="Geometric icon — flashlight" style="width:100%;height:100%;object-fit:contain" loading="lazy"></div>
+        <div class="tile tile--white" style="padding:15%"><img src="../assets/projects/project-04/geometric-4.webp" alt="Geometric icon — converge center" style="width:100%;height:100%;object-fit:contain" loading="lazy"></div>
+        <div class="tile tile--white" style="padding:15%"><img src="../assets/projects/project-04/geometric-5.webp" alt="Geometric icon — fish" style="width:100%;height:100%;object-fit:contain" loading="lazy"></div>
+        <div class="tile tile--white" style="padding:15%"><img src="../assets/projects/project-04/geometric-6.webp" alt="Geometric icon — refresh cycle" style="width:100%;height:100%;object-fit:contain" loading="lazy"></div>
+      </div>
+      <div class="grid grid-3" style="margin-top:32px">
+        <div class="principle"><div class="principle__num">01</div><div class="principle__title">Prefer basic geometric shapes</div></div>
+        <div class="principle"><div class="principle__num">02</div><div class="principle__title">Maintain consistent visual weight</div></div>
+        <div class="principle"><div class="principle__num">03</div><div class="principle__title">Avoid unnecessary decorative details</div></div>
+      </div>
+    </section>
+
+    <!-- ============ 06 PRIMARY COLOUR PALETTE ============ -->
+    <section class="sec">
+      <div class="sec__head">
+        <span class="sec__num">06</span>
+        <h2 class="sec__title">Primary Colour Palette</h2>
+      </div>
+      <p class="sec__desc">Black (Krishna) and white (Shweta) form Varahi's primary colour palette. Their timeless contrast creates a refined, sophisticated and recognisable visual identity.</p>
+      <p class="sec__desc">The neutral palette ensures versatility across digital and print applications while maintaining visual consistency, clarity and understated elegance.</p>
+
+      <div class="grid grid-5" style="margin-top:32px">
+        <div class="sw">
+          <div class="sw__chip" style="background:#000000"></div>
+          <div class="sw__body"><div class="sw__name">Black</div><div class="sw__sub">Krishna</div><div class="sw__codes">#000000<br>RGB 0, 0, 0<br>CMYK 0, 0, 0, 100</div></div>
+        </div>
+        <div class="sw">
+          <div class="sw__chip" style="background:#555555"></div>
+          <div class="sw__body"><div class="sw__name">Dark Grey</div><div class="sw__sub">—</div><div class="sw__codes">#555555<br>RGB 85, 85, 85<br>CMYK 0, 0, 0, 67</div></div>
+        </div>
+        <div class="sw">
+          <div class="sw__chip" style="background:#A0A0A0"></div>
+          <div class="sw__body"><div class="sw__name">Medium Grey</div><div class="sw__sub">—</div><div class="sw__codes">#A0A0A0<br>RGB 160, 160, 160<br>CMYK 0, 0, 0, 37</div></div>
+        </div>
+        <div class="sw">
+          <div class="sw__chip" style="background:#EEEEEE;border:1px solid #D0D0D0"></div>
+          <div class="sw__body"><div class="sw__name">Light Grey</div><div class="sw__sub">—</div><div class="sw__codes">#EEEEEE<br>RGB 238, 238, 238<br>CMYK 0, 0, 0, 7</div></div>
+        </div>
+        <div class="sw">
+          <div class="sw__chip" style="background:#FFFFFF;border:1px solid #D0D0D0"></div>
+          <div class="sw__body"><div class="sw__name">White</div><div class="sw__sub">Shweta</div><div class="sw__codes">#FFFFFF<br>RGB 255, 255, 255<br>CMYK 0, 0, 0, 0</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 07 PRIMARY ICON APPLICATIONS ============ -->
+    <section class="sec">
+      <div class="sec__head">
+        <span class="sec__num">07</span>
+        <h2 class="sec__title">Primary Icon Applications</h2>
+      </div>
+      <p class="sec__desc">Primary icon applications use high-contrast combinations of black and white to ensure maximum visibility, clarity and recognisability.</p>
+
+      <p class="rowlabel">Black icons on white backgrounds</p>
+      <div class="grid grid-4" style="color:#000">
+        <div class="tile tile--white"><svg class="icon" viewBox="0 0 24 24"><use href="#i-check"/></svg></div>
+        <div class="tile tile--white"><svg class="icon" viewBox="0 0 24 24"><use href="#i-heart"/></svg></div>
+        <div class="tile tile--white"><svg class="icon" viewBox="0 0 24 24"><use href="#i-leaf"/></svg></div>
+        <div class="tile tile--white"><svg class="icon" viewBox="0 0 24 24"><use href="#i-refresh"/></svg></div>
+      </div>
+      <div class="rowgap"></div>
+      <p class="rowlabel">White icons on black backgrounds</p>
+      <div class="grid grid-4" style="color:#FFF">
+        <div class="tile tile--black"><svg class="icon" viewBox="0 0 24 24"><use href="#i-check"/></svg></div>
+        <div class="tile tile--black"><svg class="icon" viewBox="0 0 24 24"><use href="#i-heart"/></svg></div>
+        <div class="tile tile--black"><svg class="icon" viewBox="0 0 24 24"><use href="#i-leaf"/></svg></div>
+        <div class="tile tile--black"><svg class="icon" viewBox="0 0 24 24"><use href="#i-refresh"/></svg></div>
+      </div>
+    </section>
+
+    <!-- ============ 08 SECONDARY ICON APPLICATIONS ============ -->
+    <section class="sec">
+      <div class="sec__head">
+        <span class="sec__num">08</span>
+        <h2 class="sec__title">Secondary Icon Applications</h2>
+      </div>
+      <p class="sec__desc">Secondary icon applications use neutral grey variations to support hierarchy and contextual differentiation. These combinations are intended for secondary information, subtle visual emphasis and supporting interface elements.</p>
+
+      <p class="rowlabel">Grey icons on light-grey backgrounds</p>
+      <div class="grid grid-4" style="color:#A0A0A0">
+        <div class="tile tile--lt"><svg class="icon" viewBox="0 0 24 24"><use href="#i-check"/></svg></div>
+        <div class="tile tile--lt"><svg class="icon" viewBox="0 0 24 24"><use href="#i-heart"/></svg></div>
+        <div class="tile tile--lt"><svg class="icon" viewBox="0 0 24 24"><use href="#i-leaf"/></svg></div>
+        <div class="tile tile--lt"><svg class="icon" viewBox="0 0 24 24"><use href="#i-refresh"/></svg></div>
+      </div>
+      <div class="rowgap"></div>
+      <p class="rowlabel">Dark-grey icons on medium-grey backgrounds</p>
+      <div class="grid grid-4" style="color:#555555">
+        <div class="tile tile--med"><svg class="icon" viewBox="0 0 24 24"><use href="#i-check"/></svg></div>
+        <div class="tile tile--med"><svg class="icon" viewBox="0 0 24 24"><use href="#i-heart"/></svg></div>
+        <div class="tile tile--med"><svg class="icon" viewBox="0 0 24 24"><use href="#i-leaf"/></svg></div>
+        <div class="tile tile--med"><svg class="icon" viewBox="0 0 24 24"><use href="#i-refresh"/></svg></div>
+      </div>
+      <div class="rowgap"></div>
+      <p class="rowlabel">White icons on dark-grey backgrounds</p>
+      <div class="grid grid-4" style="color:#FFFFFF">
+        <div class="tile tile--dk"><svg class="icon" viewBox="0 0 24 24"><use href="#i-check"/></svg></div>
+        <div class="tile tile--dk"><svg class="icon" viewBox="0 0 24 24"><use href="#i-heart"/></svg></div>
+        <div class="tile tile--dk"><svg class="icon" viewBox="0 0 24 24"><use href="#i-leaf"/></svg></div>
+        <div class="tile tile--dk"><svg class="icon" viewBox="0 0 24 24"><use href="#i-refresh"/></svg></div>
+      </div>
+    </section>
+
+    <!-- ============ 09 ICON STYLES & CONSISTENCY ============ -->
+    <section class="sec">
+      <div class="sec__head">
+        <span class="sec__num">09</span>
+        <h2 class="sec__title">Icon Styles &amp; Consistency</h2>
+      </div>
+      <p class="sec__desc">All icons must follow a unified visual style. Consistency in stroke weight, silhouette, proportions and geometric treatment ensures that individual icons function as part of one cohesive iconography system.</p>
+
+      <div class="grid grid-3" style="margin-top:32px">
+        <div class="panel">
+          <p class="panel__title">Filled</p>
+          <svg width="72" height="72" viewBox="0 0 24 24"><path d="M12 20s-7-4.5-9-9C1.5 7 4 4 7 4c2 0 3 1 5 3 2-2 3-3 5-3 3 0 5.5 3 4 7-2 4.5-9 9-9 9z" fill="#000"/></svg>
+          <p class="panel__note">Solid forms for emphasis</p>
+        </div>
+        <div class="panel">
+          <p class="panel__title">Outlined</p>
+          <svg width="72" height="72" viewBox="0 0 24 24" style="color:#000"><use href="#i-heart"/></svg>
+          <p class="panel__note">2px stroke — standard</p>
+        </div>
+        <div class="panel">
+          <p class="panel__title">Consistent Corners</p>
+          <svg width="72" height="72" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round" rx="1"/></svg>
+          <p class="panel__note">Rounded joins throughout</p>
+        </div>
+      </div>
+      <p class="sec__desc" style="margin-top:32px;font-size:13px;color:var(--mute)">Do not introduce an additional icon style unless it is demonstrated and approved within the existing system.</p>
+    </section>
+
+    <!-- ============ 10 ICON SIZES & SCALABILITY ============ -->
+    <section class="sec">
+      <div class="sec__head">
+        <span class="sec__num">10</span>
+        <h2 class="sec__title">Icon Sizes &amp; Scalability</h2>
+      </div>
+      <p class="sec__desc">Icons must remain clear, recognisable and visually balanced across different display sizes. Scaling should preserve the original proportions and visual characteristics.</p>
+
+      <div class="sizes" style="color:#000">
+        <div class="size"><div class="size__icon"><svg width="16" height="16" viewBox="0 0 24 24"><use href="#i-check"/></svg></div><span class="size__label">16px</span></div>
+        <div class="size"><div class="size__icon"><svg width="20" height="20" viewBox="0 0 24 24"><use href="#i-check"/></svg></div><span class="size__label">20px</span></div>
+        <div class="size"><div class="size__icon"><svg width="24" height="24" viewBox="0 0 24 24"><use href="#i-check"/></svg></div><span class="size__label">24px</span></div>
+        <div class="size"><div class="size__icon"><svg width="32" height="32" viewBox="0 0 24 24"><use href="#i-check"/></svg></div><span class="size__label">32px</span></div>
+        <div class="size"><div class="size__icon"><svg width="48" height="48" viewBox="0 0 24 24"><use href="#i-check"/></svg></div><span class="size__label">48px</span></div>
+      </div>
+      <p class="sec__desc" style="margin-top:24px;font-size:13px;color:var(--mute)">Recommended digital display sizes. Where necessary, optical adjustments may be applied to maintain legibility at smaller sizes.</p>
+    </section>
+
+    <!-- ============ 11 INCORRECT ICON USAGE ============ -->
+    <section class="sec">
+      <div class="sec__head">
+        <span class="sec__num">11</span>
+        <h2 class="sec__title">Incorrect Icon Usage</h2>
+      </div>
+      <p class="sec__desc">To preserve the integrity of Varahi's iconography, icons must not be distorted, recoloured outside the approved palette, altered in proportion or modified with unapproved visual effects.</p>
+
+      <div class="grid grid-3" style="margin-top:32px">
+        <!-- Stretched -->
+        <div class="ci"><div class="ci__item ci__bad"><p class="ci__label ci__label--bad">Incorrect</p><div class="ci__demo"><svg viewBox="0 0 24 24" style="color:#000;transform:scaleX(1.6)"><use href="#i-heart"/></svg></div></div><div class="ci__item"><p class="ci__label ci__label--good">Correct</p><div class="ci__demo"><svg viewBox="0 0 24 24" style="color:#000"><use href="#i-heart"/></svg></div></div></div>
+        <!-- Wrong colour -->
+        <div class="ci"><div class="ci__item ci__bad"><p class="ci__label ci__label--bad">Incorrect</p><div class="ci__demo"><svg viewBox="0 0 24 24" style="color:#A0A0A0"><use href="#i-check"/></svg></div><p class="ci__note">Unapproved colour</p></div><div class="ci__item"><p class="ci__label ci__label--good">Correct</p><div class="ci__demo"><svg viewBox="0 0 24 24" style="color:#000"><use href="#i-check"/></svg></div></div></div>
+        <!-- Inconsistent stroke -->
+        <div class="ci"><div class="ci__item ci__bad"><p class="ci__label ci__label--bad">Incorrect</p><div class="ci__demo"><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6" fill="none" stroke="#000" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><p class="ci__note">Inconsistent stroke</p></div><div class="ci__item"><p class="ci__label ci__label--good">Correct</p><div class="ci__demo"><svg viewBox="0 0 24 24" style="color:#000"><use href="#i-check"/></svg></div></div></div>
+        <!-- Rotated -->
+        <div class="ci"><div class="ci__item ci__bad"><p class="ci__label ci__label--bad">Incorrect</p><div class="ci__demo"><svg viewBox="0 0 24 24" style="color:#000;transform:rotate(25deg)"><use href="#i-refresh"/></svg></div><p class="ci__note">Rotated</p></div><div class="ci__item"><p class="ci__label ci__label--good">Correct</p><div class="ci__demo"><svg viewBox="0 0 24 24" style="color:#000"><use href="#i-refresh"/></svg></div></div></div>
+        <!-- Poor contrast -->
+        <div class="ci"><div class="ci__item ci__bad"><p class="ci__label ci__label--bad">Incorrect</p><div class="ci__demo" style="background:#A0A0A0"><svg viewBox="0 0 24 24" style="color:#555"><use href="#i-leaf"/></svg></div><p class="ci__note">Poor contrast</p></div><div class="ci__item"><p class="ci__label ci__label--good">Correct</p><div class="ci__demo"><svg viewBox="0 0 24 24" style="color:#000"><use href="#i-leaf"/></svg></div></div></div>
+        <!-- Decorative -->
+        <div class="ci"><div class="ci__item ci__bad"><p class="ci__label ci__label--bad">Incorrect</p><div class="ci__demo"><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="11" fill="none" stroke="#A0A0A0" stroke-width="1" stroke-dasharray="2,2"/></svg></div><p class="ci__note">Decorative effects</p></div><div class="ci__item"><p class="ci__label ci__label--good">Correct</p><div class="ci__demo"><svg viewBox="0 0 24 24" style="color:#000"><use href="#i-check"/></svg></div></div></div>
+      </div>
+    </section>
+
+    <!-- ============ 12 ICON LIBRARY & APPLICATIONS ============ -->
+    <section class="sec">
+      <div class="sec__head">
+        <span class="sec__num">12</span>
+        <h2 class="sec__title">Icon Library &amp; Applications</h2>
+      </div>
+      <p class="sec__desc">All approved icons should be maintained within a centralised icon library to ensure consistency and ease of implementation. Original master files must remain unaltered, with new icons following the established construction and visual principles.</p>
+
+      <ul class="liblist">
+        <li>Approved master icon library maintained centrally.</li>
+        <li>Consistent naming conventions across all assets.</li>
+        <li>SVG as the preferred scalable digital format.</li>
+        <li>PNG for raster applications where required.</li>
+        <li>Consistent file organisation by category.</li>
+        <li>Usage across website and mobile interfaces.</li>
+        <li>Application in packaging and printed materials.</li>
+        <li>Implementation in brand communication assets.</li>
+      </ul>
+    </section>
+
+  </article>
+
+  <!-- Document footer -->
+  
+    <!-- ============ PROJECT NAVIGATION ============ -->
+    <nav class="pnav" style="background:transparent;">
+      <div class="pnav__inner">
+        <a class="pnav__link pnav__prev" href="project-03.html">
+          <span class="pnav__dir">&larr; Previous</span>
+          <span class="pnav__name">Logo Guidelines</span>
+        </a>
+        <a class="pnav__back" href="../index.html#competencies">Back to Portfolio</a>
+        <a class="pnav__link pnav__next" href="project-05.html">
+          <span class="pnav__dir">Next &rarr;</span>
+          <span class="pnav__name">Illustration Guidelines</span>
+        </a>
+      </div>
+    </nav>
+    <style>
+    .pnav{padding:48px 0;border-top:1px solid #E5E5E5;}
+    .pnav__inner{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;max-width:1200px;margin:0 auto;padding:0 56px;}
+    .pnav__link{display:flex;flex-direction:column;gap:4px;text-decoration:none;}
+    .pnav__prev{text-align:left;}
+    .pnav__next{text-align:right;align-items:flex-end;}
+    .pnav__dir{font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:#888888;}
+    .pnav__name{font-size:16px;font-weight:600;color:#171717;transition:color .2s;}
+    .pnav__link:hover .pnav__name{color:#555555;}
+    .pnav__back{font-size:13px;font-weight:500;color:#171717;text-decoration:none;padding:6px 0;transition:color .2s;}
+    .pnav__back:hover{color:#555555;}
+    @media(max-width:768px){
+      .pnav__inner{grid-template-columns:1fr;gap:20px;text-align:center;}
+      .pnav__prev,.pnav__next{text-align:center;align-items:center;}
+    }
+    </style>
+
+  <footer class="docfoot">
+    <div class="doc">
+      <div class="docfoot__rule"></div>
+      <p class="docfoot__brand">VARAHI</p>
+      <p class="docfoot__text">Icon Guidelines · Iconography Documentation</p>
+    </div>
+  </footer>
+
+</body>
+</html>

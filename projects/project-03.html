@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Varahi — Logo Guidelines. Brand identity guidelines for Varahi, a luxury South Indian wooden handicrafts brand.">
+  <title>Varahi — Logo Guidelines</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+  /* ============================================================
+     VARAHI — LOGO GUIDELINES
+     Strictly black & white minimalist editorial document.
+     No nav, no header, no animations. One continuous scroll.
+     ============================================================ */
+  :root{
+    --ink:#111111;
+    --grey:#555555;
+    --grey-light:#888888;
+    --line:#D8D6D0;
+    --line-soft:#E8E6E0;
+    --paper:#F5F4F0;
+    --white:#FFFFFF;
+    --dark:#1A1A1A;
+    --serif:'Poppins',Helvetica,Arial,sans-serif;
+    --sans:'Poppins',Helvetica,Arial,sans-serif;
+    --maxw:1180px;
+    --pad:64px;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    font-family:var(--sans);
+    font-size:14px;
+    line-height:1.7;
+    color:var(--ink);
+    background:var(--paper);
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+  }
+  img,svg{max-width:100%;display:block}
+  .doc{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}
+
+  /* ---------- Cover ---------- */
+  .cover{
+    padding:120px 0 96px;
+    border-bottom:1px solid var(--line);
+    text-align:center;
+  }
+  .cover__logo{display:inline-block;margin-bottom:80px}
+  .cover__logo img{height:auto;width:auto;max-width:340px;margin:0 auto}
+  .cover__eyebrow{
+    font-family:var(--sans);
+    font-size:12px;
+    font-weight:500;
+    letter-spacing:.4em;
+    color:var(--grey-light);
+    text-transform:uppercase;
+    margin-bottom:16px;
+  }
+  .cover__title{font-size:22px;
+    font-weight:500;
+    letter-spacing:.02em;
+    color:var(--ink);
+    line-height:1.1;
+    margin-bottom:14px;
+  }
+  .cover__sub{
+    font-family:var(--sans);
+    font-size:13px;
+    font-weight:400;
+    letter-spacing:.2em;
+    color:var(--grey);
+    text-transform:uppercase;
+  }
+
+  /* ---------- Section ---------- */
+  .sec{
+    padding:88px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .sec:last-child{border-bottom:none}
+  .sec__head{
+    display:flex;
+    align-items:baseline;
+    gap:24px;
+    margin-bottom:48px;
+  }
+  .sec__num{
+    font-family:var(--sans);
+    font-size:12px;
+    font-weight:600;
+    letter-spacing:.16em;
+    color:var(--grey-light);
+    min-width:32px;
+  }
+  .sec__title{
+    font-family:var(--serif);
+    font-size:30px;
+    font-weight:500;
+    letter-spacing:.01em;
+    color:var(--ink);
+    line-height:1.2;
+  }
+
+  /* ---------- 01 About ---------- */
+  .about__body{
+    width:100%;
+  }
+  .about__body p{
+    font-family:var(--sans);
+    font-size:16px;
+    line-height:1.85;
+    color:var(--ink);
+    margin-bottom:22px;
+    font-weight:400;
+  }
+  .about__body p:last-child{margin-bottom:0}
+
+  /* ---------- 02 Logo Construction (redesigned — 3 alternating blocks) ---------- */
+  .lc-block{
+    display:grid;
+    grid-template-columns:1fr 1.5fr;
+    gap:32px;
+    align-items:stretch;
+    margin-bottom:32px;
+  }
+  .lc-block:last-child{margin-bottom:0}
+  .lc-block--reverse{
+    grid-template-columns:1.5fr 1fr;
+  }
+  .lc-block__image{
+    background:#1A1410;
+    border:1px solid var(--line);
+    aspect-ratio:1/1;
+    max-width:240px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+  }
+  .lc-block__image--black{background:#1A1A1A}
+  .lc-block__image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+  }
+  .lc-block__content{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:8px 0;
+  }
+  .lc-block__title{
+    font-size:18px;
+    font-weight:600;
+    color:var(--ink);
+    margin:0 0 12px;
+    letter-spacing:.01em;
+  }
+  .lc-block__text{
+    font-size:13px;
+    line-height:1.75;
+    color:var(--grey);
+    margin:0;
+  }
+
+  /* ---------- 03 Shades ---------- */
+  .shades__grid{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:12px;
+  }
+  .shade{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+  }
+  .shade__chip{
+    width:100%;
+    aspect-ratio:1/1;
+    border:1px solid var(--line);
+  }
+  .shade__name{
+    font-family:var(--sans);
+    font-size:15px;
+    font-weight:600;
+    color:var(--ink);
+    letter-spacing:.02em;
+  }
+  .shade__hex{
+    font-family:var(--sans);
+    font-size:12px;
+    color:var(--grey);
+    letter-spacing:.04em;
+    text-transform:uppercase;
+  }
+  .shades__note{
+    font-family:var(--sans);
+    font-size:12px;
+    color:var(--grey);
+    margin-top:20px;
+    letter-spacing:.04em;
+  }
+
+  /* ---------- 04 / 05 Brandmark & Wordmark ---------- */
+  .isolate__fig{
+    background:var(--paper);
+    border:1px solid var(--line);
+    text-align:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:48px 32px;
+    min-height:398px;
+  }
+  .isolate__fig img{max-width:100%;height:auto;margin:0 auto}
+  .isolate__meta{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:32px;
+    margin-top:32px;
+    padding-top:24px;
+    border-top:1px solid var(--line-soft);
+  }
+  .isolate__meta dt{
+    font-family:var(--sans);
+    font-size:12px;
+    font-weight:600;
+    letter-spacing:.16em;
+    color:var(--grey-light);
+    text-transform:uppercase;
+    margin-bottom:6px;
+  }
+  .isolate__meta dd{
+    font-family:var(--sans);
+    font-size:13px;
+    color:var(--ink);
+    line-height:1.5;
+  }
+
+  /* ---------- 06 Logo Usage ---------- */
+  .usage__grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:16px 16px;
+    row-gap:40px;
+  }
+  .usage__item{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:12px;
+  }
+  .usage__box{
+    width:100%;
+    aspect-ratio:1/1;
+    border:1px solid var(--line);
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .usage__box img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+  }
+  .usage__label{
+    font-family:var(--sans);
+    font-size:13px;
+    font-weight:600;
+    color:var(--ink);
+    text-align:center;
+    letter-spacing:.02em;
+  }
+
+  /* ---------- 07 Brand application ---------- */
+  .app__fig{
+    width:100%;
+    border:1px solid var(--line);
+  }
+  .app__fig img{width:100%;height:auto;display:block}
+  .app__caption{
+    font-family:var(--sans);
+    font-size:12px;
+    color:var(--grey);
+    margin-top:16px;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+  }
+
+  /* ---------- Document footer (minimal) ---------- */
+  .docfoot{
+    padding:48px 0 64px;
+    border-top:1px solid var(--line);
+    text-align:center;
+  }
+  .docfoot__rule{
+    width:40px;
+    height:1px;
+    background:var(--ink);
+    margin:0 auto 24px;
+  }
+  .docfoot__brand{
+    font-family:var(--serif);
+    font-size:18px;
+    font-weight:500;
+    letter-spacing:.16em;
+    color:var(--ink);
+    margin-bottom:10px;
+  }
+  .docfoot__text{
+    font-family:var(--sans);
+    font-size:12px;
+    color:var(--grey-light);
+    letter-spacing:.12em;
+    text-transform:uppercase;
+  }
+
+  /* ---------- Back to portfolio (minimal utility) ---------- */
+  .back{
+    position:fixed;
+    bottom:24px;
+    left:24px;
+    z-index:50;
+    font-family:var(--sans);
+    font-size:12px;
+    font-weight:500;
+    letter-spacing:.08em;
+    color:var(--grey);
+    background:var(--paper);
+    border:1px solid var(--line);
+    padding:8px 14px;
+    text-decoration:none;
+    transition:color .2s,border-color .2s;
+  }
+  .back:hover{color:var(--ink);border-color:var(--ink)}
+
+  /* ---------- Responsive ---------- */
+  @media(max-width:900px){
+    :root{--pad:32px}
+    .cover{padding:72px 0 56px}
+    .cover__title{font-size:22px}
+    .cover__logo img{max-width:240px}
+    .sec{padding:56px 0}
+    .sec__title{font-size:24px}
+    .about__body p{font-size:15px}
+    .isolate__meta{grid-template-columns:1fr;gap:16px}
+    .constr__fig,.isolate__fig{padding:20px}
+    .lc-block,.lc-block--reverse{grid-template-columns:1fr;gap:20px}
+    .lc-block__image{aspect-ratio:1/1;max-width:280px}
+    .shades__grid{grid-template-columns:repeat(5,1fr);gap:8px}
+  }
+  @media(max-width:520px){
+    :root{--pad:20px}
+    .cover__title{font-size:22px}
+    .shades__grid{grid-template-columns:repeat(5,1fr);gap:6px}
+    .shade__name{font-size:12px}
+    .shade__hex{font-size:10px}
+    .sec__head{flex-direction:column;gap:8px;margin-bottom:32px}
+    .back{bottom:16px;left:16px;font-size:12px;padding:6px 10px}
+  }
+  
+  /* ---------- Project header (consistent across all pages) ---------- */
+  .ph{position:sticky;top:0;z-index:100;background:#FFFFFF;border-bottom:1px solid #E5E5E5;}
+  .ph__inner{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:64px;max-width:1440px;margin:0 auto;padding:0 40px;}
+  .ph__brand{font-family:'Poppins',Helvetica,Arial,sans-serif;font-size:18px;font-weight:700;color:#171717;letter-spacing:.02em;justify-self:start;}
+  .ph__center{font-family:'Poppins',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-align:center;white-space:nowrap;}
+  .ph__center b{font-weight:600;color:#171717;}
+  .ph__sep{color:#CCC;margin:0 4px;}
+  .ph__grey{font-weight:400;color:#A0A0A0;}
+  .ph__back{justify-self:end;font-family:'Poppins',Helvetica,Arial,sans-serif;font-size:13px;font-weight:500;color:#171717;padding:8px 16px;border:1px solid #171717;border-radius:2px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:background .2s,color .2s;white-space:nowrap;}
+  .ph__back:hover{background:#171717;color:#fff;}
+  .ph__arrow{font-size:14px;}
+  @media(max-width:768px){
+    .ph__inner{grid-template-columns:auto auto;padding:0 20px;height:56px;}
+    .ph__center{display:none;}
+    .ph__back{font-size:12px;padding:6px 12px;}
+  }
+</style>
+</head>
+<body>
+  <!-- ============ PROJECT HEADER ============ -->
+  <header class="ph">
+    <div class="ph__inner">
+      <div class="ph__brand">VARAHI</div>
+      <div class="ph__center"><b>LOGO DERIVATION & GUIDELINES</b><span class="ph__sep">/</span><span class="ph__grey">BRAND IDENTITY</span></div>
+      <a class="ph__back" href="../index.html#competencies"><span class="ph__arrow">&larr;</span> Back to Portfolio</a>
+    </div>
+  </header>
+
+
+  <!-- Minimal back link (does not interfere with the guidelines document) -->
+  <article class="doc">
+
+    <!-- ============ COVER ============ -->
+    <header class="cover">
+      <div class="cover__logo">
+        <img src="../assets/projects/project-03/varahi-logo-primary.svg" alt="Varahi primary logo" width="380" height="100">
+      </div>
+      <h1 class="cover__title">Logo Derivation &amp; Guidelines</h1>
+    </header>
+
+    <!-- ============ 01 ABOUT ============ -->
+    <section class="sec">
+      <div class="sec__head">
+        <span class="sec__num">01</span>
+        <h2 class="sec__title">About</h2>
+      </div>
+      <div class="about__body">
+        <p>Varahi is a luxury brand celebrating the rich heritage of South Indian wooden handicrafts. Rooted in a legacy spanning four generations, the brand brings together traditional craftsmanship, cultural significance and contemporary design.</p>
+        <p>Recognized for its exceptional craftsmanship and heritage, Varahi is committed to preserving India's artisanal traditions through thoughtfully handcrafted creations.</p>
+      </div>
+    </section>
+
+    <!-- ============ 02 LOGO CONSTRUCTION ============ -->
+    <section class="sec">
+      <div class="sec__head">
+        <span class="sec__num">02</span>
+        <h2 class="sec__title">Logo Construction</h2>
+      </div>
+
+      <!-- Block 1: Varahi — Name Definition (visual left, text right) -->
+      <div class="lc-block">
+        <div class="lc-block__image">
+          <img src="../assets/projects/project-03/varahi-goddess.svg" alt="Varahi goddess statue — golden bronze divine feminine figure" loading="lazy">
+        </div>
+        <div class="lc-block__content">
+          <h3 class="lc-block__title">Varahi — Name Definition</h3>
+          <p class="lc-block__text">Varahi is the feminine energy (Shakti) of Varaha, the boar avatar of Vishnu. She is often depicted with a boar's head, symbolizing strength, courage, fearlessness, protection, fertility, and the power to overcome obstacles. She is associated with Mars.</p>
+        </div>
+      </div>
+
+      <!-- Block 2: Why V (text left, visual right — reversed) -->
+      <div class="lc-block lc-block--reverse">
+        <div class="lc-block__content">
+          <h3 class="lc-block__title">Why &ldquo;V&rdquo;</h3>
+          <p class="lc-block__text">The &ldquo;V&rdquo; represents the first letter of Varahi's name. It forms an inverted triangle, symbolizing feminine power and creation. &ldquo;V&rdquo; also stands for Victory, embodying strength and divine energy.</p>
+        </div>
+        <div class="lc-block__image lc-block__image--black">
+          <img src="../assets/projects/project-03/varahi-why-v.svg" alt="Varahi V letterform in white on black background" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Block 3: Tilak — Symbolism (visual left, text right) -->
+      <div class="lc-block">
+        <div class="lc-block__image">
+          <img src="../assets/projects/project-03/varahi-tilak.svg" alt="Tilak inverted triangle symbol with V mark" loading="lazy">
+        </div>
+        <div class="lc-block__content">
+          <h3 class="lc-block__title">Tilak — Symbolism</h3>
+          <p class="lc-block__text">The inverted triangle symbolizes divine feminine energy (Shakti), corresponding to the Ajna chakra (third eye). It represents spiritual insight, protection, and creativity &mdash; invoking the energy of goddesses like Varahi. It signifies intuition, inner strength, and the unity of wisdom and action.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 SHADES: PRIMARY ============ -->
+    <section class="sec">
+      <div class="sec__head">
+        <span class="sec__num">03</span>
+        <h2 class="sec__title">Shades: Primary</h2>
+      </div>
+      <div class="shades__grid">
+        <div class="shade">
+          <div class="shade__chip" style="background:#252525"></div>
+          <span class="shade__name">K0</span>
+          <span class="shade__hex">#252525</span>
+        </div>
+        <div class="shade">
+          <div class="shade__chip" style="background:#505050"></div>
+          <span class="shade__name">K1</span>
+          <span class="shade__hex">#505050</span>
+        </div>
+        <div class="shade">
+          <div class="shade__chip" style="background:#696969"></div>
+          <span class="shade__name">K2</span>
+          <span class="shade__hex">#696969</span>
+        </div>
+        <div class="shade">
+          <div class="shade__chip" style="background:#989898"></div>
+          <span class="shade__name">K3</span>
+          <span class="shade__hex">#989898</span>
+        </div>
+        <div class="shade">
+          <div class="shade__chip" style="background:#CCCCCC"></div>
+          <span class="shade__name">K4</span>
+          <span class="shade__hex">#CCCCCC</span>
+        </div>
+        <div class="shade">
+          <div class="shade__chip" style="background:#D6D6D6"></div>
+          <span class="shade__name">K5</span>
+          <span class="shade__hex">#D6D6D6</span>
+        </div>
+        <div class="shade">
+          <div class="shade__chip" style="background:#E2E2E2"></div>
+          <span class="shade__name">K6</span>
+          <span class="shade__hex">#E2E2E2</span>
+        </div>
+        <div class="shade">
+          <div class="shade__chip" style="background:#F0F0F0"></div>
+          <span class="shade__name">K7</span>
+          <span class="shade__hex">#F0F0F0</span>
+        </div>
+        <div class="shade">
+          <div class="shade__chip" style="background:#FAFAFA"></div>
+          <span class="shade__name">K8</span>
+          <span class="shade__hex">#FAFAFA</span>
+        </div>
+        <div class="shade">
+          <div class="shade__chip" style="background:#FFFFFF"></div>
+          <span class="shade__name">K9</span>
+          <span class="shade__hex">#FFFFFF</span>
+        </div>
+      </div>
+      <p class="shades__note">A ten-step monochrome scale from K0 (#252525) to K9 (#FFFFFF) — defining Varahi's complete grey gradient for digital and print applications.</p>
+    </section>
+
+    <!-- ============ 04 LOGO SYMBOL (BRANDMARK) ============ -->
+    <section class="sec">
+      <div class="sec__head">
+        <span class="sec__num">04</span>
+        <h2 class="sec__title">Logo Symbol (Brandmark)</h2>
+      </div>
+      <figure class="isolate__fig">
+        <img src="../assets/projects/project-03/varahi-brandmark.svg" alt="Varahi brandmark — isolated V symbol" width="390" height="500" style="max-height:150px;width:auto">
+      </figure>
+      <dl class="isolate__meta">
+        <div>
+          <dt>Construction</dt>
+          <dd>Concentric circles with a stylised V monogram and directional ray motif.</dd>
+        </div>
+        <div>
+          <dt>Symbolism</dt>
+          <dd>Represents heritage, continuity and the radial tradition of South Indian craft.</dd>
+        </div>
+        <div>
+          <dt>Minimum Size</dt>
+          <dd>24px digital · 8mm print, to preserve stroke legibility.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- ============ 05 LOGOTYPE (WORDMARK) ============ -->
+    <section class="sec">
+      <div class="sec__head">
+        <span class="sec__num">05</span>
+        <h2 class="sec__title">Logotype (Wordmark)</h2>
+      </div>
+      <figure class="isolate__fig">
+        <img src="../assets/projects/project-03/varahi-wordmark.svg" alt="Varahi wordmark — isolated typography" width="570" height="150" style="max-width:300px;width:auto">
+      </figure>
+      <dl class="isolate__meta">
+        <div>
+          <dt>Typeface</dt>
+          <dd>Poppins, Medium weight — a high-contrast classical serif.</dd>
+        </div>
+        <div>
+          <dt>Tracking</dt>
+          <dd>Extended letter-spacing (36 units) to convey editorial luxury.</dd>
+        </div>
+        <div>
+          <dt>Tagline</dt>
+          <dd>Set in Poppins, uppercase, tracked — subordinate to the wordmark.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- ============ 06 TYPOGRAPHY ============ -->
+    <section class="sec">
+      <div class="sec__head">
+        <span class="sec__num">06</span>
+        <h2 class="sec__title">Typography</h2>
+      </div>
+      <figure class="app__fig">
+        <img src="../assets/projects/project-03/typography-specimen.webp" alt="Poppins typeface specimen — weights, alphabet, numerals and symbols" width="1400" height="650" loading="lazy">
+      </figure>
+    </section>
+
+    <!-- ============ 07 LOGO USAGE ============ -->
+    <section class="sec">
+      <div class="sec__head">
+        <span class="sec__num">07</span>
+        <h2 class="sec__title">Logo Usage</h2>
+      </div>
+      <div class="usage__grid">
+        <div class="usage__item">
+          <div class="usage__box">
+            <img src="../assets/projects/project-03/usage-minimum-clear-space.webp" alt="Varahi logo minimum clear space guidelines" loading="lazy">
+          </div>
+          <span class="usage__label">Minimum Clear Space</span>
+        </div>
+        <div class="usage__item">
+          <div class="usage__box">
+            <img src="../assets/projects/project-03/usage-on-dark-background.webp" alt="Varahi logo on dark background" loading="lazy">
+          </div>
+          <span class="usage__label">On Dark Background</span>
+        </div>
+        <div class="usage__item">
+          <div class="usage__box">
+            <img src="../assets/projects/project-03/usage-on-light-background.webp" alt="Varahi logo on light background" loading="lazy">
+          </div>
+          <span class="usage__label">On Light Background</span>
+        </div>
+        <div class="usage__item">
+          <div class="usage__box">
+            <img src="../assets/projects/project-03/usage-do-not-stretch.webp" alt="Varahi logo do not stretch guideline" loading="lazy">
+          </div>
+          <span class="usage__label">Do Not Stretch</span>
+        </div>
+        <div class="usage__item">
+          <div class="usage__box">
+            <img src="../assets/projects/project-03/usage-do-not-recolour.webp" alt="Varahi logo do not recolour guideline" loading="lazy">
+          </div>
+          <span class="usage__label">Do Not Recolour</span>
+        </div>
+        <div class="usage__item">
+          <div class="usage__box">
+            <img src="../assets/projects/project-03/usage-do-not-rotate.webp" alt="Varahi logo do not rotate guideline" loading="lazy">
+          </div>
+          <span class="usage__label">Do Not Rotate</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 BRAND APPLICATION ============ -->
+    <section class="sec">
+      <div class="sec__head">
+        <span class="sec__num">08</span>
+        <h2 class="sec__title">Brand Application</h2>
+      </div>
+      <figure class="app__fig">
+        <img src="../assets/projects/project-03/varahi-application-outdoor.webp" alt="Varahi outdoor advertising — brand application billboard" width="1400" height="935">
+      </figure>
+      <p class="app__caption">Outdoor advertising — brand application</p>
+    </section>
+
+  </article>
+
+  <!-- Minimal document footer -->
+  
+    <!-- ============ PROJECT NAVIGATION ============ -->
+    <nav class="pnav" style="background:transparent;">
+      <div class="pnav__inner">
+        <a class="pnav__link pnav__prev" href="project-07.html">
+          <span class="pnav__dir">&larr; Previous</span>
+          <span class="pnav__name">Mobile UI Screens</span>
+        </a>
+        <a class="pnav__back" href="../index.html#competencies">Back to Portfolio</a>
+        <a class="pnav__link pnav__next" href="project-04.html">
+          <span class="pnav__dir">Next &rarr;</span>
+          <span class="pnav__name">Icon Guidelines</span>
+        </a>
+      </div>
+    </nav>
+    <style>
+    .pnav{padding:48px 0;border-top:1px solid #E5E5E5;}
+    .pnav__inner{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;max-width:1200px;margin:0 auto;padding:0 56px;}
+    .pnav__link{display:flex;flex-direction:column;gap:4px;text-decoration:none;}
+    .pnav__prev{text-align:left;}
+    .pnav__next{text-align:right;align-items:flex-end;}
+    .pnav__dir{font-size:12px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:#888888;}
+    .pnav__name{font-size:16px;font-weight:600;color:#171717;transition:color .2s;}
+    .pnav__link:hover .pnav__name{color:#555555;}
+    .pnav__back{font-size:13px;font-weight:500;color:#171717;text-decoration:none;padding:6px 0;transition:color .2s;}
+    .pnav__back:hover{color:#555555;}
+    @media(max-width:768px){
+      .pnav__inner{grid-template-columns:1fr;gap:20px;text-align:center;}
+      .pnav__prev,.pnav__next{text-align:center;align-items:center;}
+    }
+    </style>
+
+  <footer class="docfoot">
+    <div class="docfoot__rule"></div>
+    <p class="docfoot__brand">VARAHI</p>
+    <p class="docfoot__text">Logo Derivation &amp; Guidelines</p>
+  </footer>
+
+</body>
+</html>

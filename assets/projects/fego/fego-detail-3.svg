@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650">
+  <rect width="1000" height="650" fill="#E6E6E6"/>
+  <rect x="36" y="36" width="26" height="26" fill="none" stroke="#8A8A8A" stroke-width="1.2"/>
+  <line x1="43" y1="43" x2="55" y2="55" stroke="#8A8A8A" stroke-width="1.2"/>
+  <line x1="55" y1="43" x2="43" y2="55" stroke="#8A8A8A" stroke-width="1.2"/>
+  <text x="500" y="325" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="500" fill="#7A7A7A" text-anchor="middle">FEGO — Wireframe & UI</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#EEEEEE"/>
+  <rect width="600" height="600" fill="none" stroke="#D0D0D0" stroke-width="1"/>
+  <rect x="220" y="180" width="160" height="160" fill="#555555"/>
+  <g transform="translate(300,260)" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-30 0l15 15L30 -25"/>
+  </g>
+  <text x="300" y="390" font-family="Inter, Helvetica, sans-serif" font-size="28" font-weight="600" letter-spacing="6" fill="#000000" text-anchor="middle">VARAHI</text>
+  <text x="300" y="415" font-family="Inter, Helvetica, sans-serif" font-size="10" letter-spacing="4" fill="#888888" text-anchor="middle">ICON GUIDELINES</text>
+</svg>

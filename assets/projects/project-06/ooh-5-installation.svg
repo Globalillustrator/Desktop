@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900"><rect width="600" height="900" fill="#E8E8E8"/><rect y="820" width="600" height="80" fill="#CCCCCC"/><rect x="140" y="100" width="320" height="640" fill="#171717"/><rect x="130" y="740" width="340" height="20" fill="#333"/><g>
+      <g transform="translate(300,335.0) scale(1.5)">
+        <path d="M0 -38 C-4 -38 -6 -34 -6 -30 C-6 -26 -3 -23 0 -23 C3 -23 6 -26 6 -30 C6 -34 4 -38 0 -38 Z" fill="#FFFFFF"/>
+        <path d="M0 -23 L0 -16 M-12 -10 L12 -10 L8 -2 L-8 -2 Z M-8 -2 L-8 4 L8 4 L8 -2 M-16 8 L16 8 L12 16 L-12 16 Z M-12 16 L-12 22 L12 22 L12 16 M-20 26 L20 26 L14 34 L-14 34 Z" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round"/>
+      </g>
+      <text x="300" y="410.0" font-family="Cormorant Garamond,Georgia,serif" font-size="42.0" font-weight="500" letter-spacing="18.0" fill="#FFFFFF" text-anchor="middle">VARAHI</text>
+      <text x="300" y="443.0" font-family="Inter,Helvetica,Arial,sans-serif" font-size="10.5" letter-spacing="6.0" fill="#FFFFFF" text-anchor="middle" opacity="0.7">SOUTH INDIAN WOODEN HERITAGE</text>
+    </g><text x="300" y="880" font-family="Inter,Helvetica,Arial,sans-serif" font-size="10" fill="#555555" text-anchor="middle" letter-spacing="2">05 — OUTDOOR BRAND INSTALLATION</text></svg>

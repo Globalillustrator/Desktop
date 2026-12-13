@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480">
+<rect width="1280" height="480" fill="#FFFFFF"/>
+<rect x="0" y="0" width="640" height="480" fill="#E5E5E5"/>
+<g color="#171717" stroke="currentColor" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="320" cy="180" r="25"/>
+      <path d="M310 205 L330 205 L335 250 L305 250 Z"/>
+      <path d="M310 205 C290 230 290 260 300 275"/>
+      <path d="M330 205 C350 230 350 260 340 275"/>
+      <path d="M312 250 L312 280 M320 250 L320 280 M328 250 L328 280"/>
+    </g>
+<text x="720" y="210" font-family="Cormorant Garamond,Georgia,serif" font-size="40" font-weight="500" fill="#171717">Heritage</text>
+<text x="720" y="248" font-family="Cormorant Garamond,Georgia,serif" font-size="40" font-weight="500" fill="#171717">in every grain</text>
+<line x1="720" y1="270" x2="800" y2="270" stroke="#171717" stroke-width="1"/>
+<text x="720" y="300" font-family="Inter,Helvetica,Arial,sans-serif" font-size="12" fill="#555555">Four generations of</text>
+<text x="720" y="318" font-family="Inter,Helvetica,Arial,sans-serif" font-size="12" fill="#555555">handcrafted excellence.</text>
+<text x="720" y="440" font-family="Cormorant Garamond,Georgia,serif" font-size="16" font-weight="600" letter-spacing="8" fill="#171717" text-anchor="middle">VARAHI</text>
+</svg>

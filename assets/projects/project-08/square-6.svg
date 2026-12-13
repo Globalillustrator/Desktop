@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<rect width="600" height="600" fill="#FFFFFF"/>
+<g color="#171717" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(300,280)">
+  <circle cx="0" cy="-60" r="24"/>
+  <path d="M-14 -40 L14 -40 L20 10 L-20 10 Z"/>
+  <path d="M-14 -40 C-36 -10 -36 30 -24 50"/>
+  <path d="M14 -40 C36 -10 36 30 24 50"/>
+  <path d="M-10 10 L-10 60 M0 10 L0 60 M10 10 L10 60"/>
+  <circle cx="0" cy="0" r="50" stroke-dasharray="3,4" stroke-width="0.8"/>
+</g>
+<text x="300" y="560" font-family="Cormorant Garamond,Georgia,serif" font-size="18" font-weight="500" fill="#171717" text-anchor="middle">Form Study</text>
+<text x="300" y="582" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" letter-spacing="3" fill="#A0A0A0" text-anchor="middle">CONCEPTUAL</text>
+</svg>
