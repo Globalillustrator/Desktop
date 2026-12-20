@@ -8,7 +8,7 @@
       "cover": "assets/projects/mora/cover.webp",
       "page": "mora.html",
       "template": "custom",
-      "description": "Designing e-commerce around customer trust, not infrastructure — a cost-efficient commerce experience using GitHub Pages, WhatsApp and Cash on Delivery.",
+      "description": "A lean e-commerce experience built around customer trust, bringing MORA’s handcrafted collections online through a considered shopping journey, direct WhatsApp enquiries and cash-on-delivery purchasing without the overhead of conventional platforms.",
       "summary": "UX case study for MORA Heritage Handicrafts: a lightweight digital storefront combined with conversational commerce to bring handcrafted products online without paid hosting or payment gateways.",
       "tags": [
         "UX Strategy",
@@ -18,15 +18,15 @@
       ]
     },
     {
-      "id": "fego",
-      "title": "FEGO",
+      "id": "setu",
+      "title": "SETU",
       "subtitle": "UX Case Study",
       "category": "Product & UX Design",
-      "cover": "assets/projects/fego/cover.webp",
-      "page": "fego.html",
+      "cover": "assets/projects/setu/cover.webp",
+      "page": "setu.html",
       "template": "custom",
-      "description": "Designing an integrated manufacturing ecosystem — connecting product ideas, components, manufacturers, resources and business opportunities through one intelligent digital platform.",
-      "summary": "UX case study for FEGO, an AI-enabled B2B marketplace spanning product discovery, supplier sourcing, manufacturing, workforce and industrial real estate.",
+      "description": "An interconnected manufacturing discovery platform connecting entrepreneurs, manufacturers and skilled talent through product-led exploration, component-level discovery and contextual workforce matching, supported by an intelligent AI layer for stronger industry connections.",
+      "summary": "UX case study for SETU, an AI-enabled B2B marketplace spanning product discovery, supplier sourcing, manufacturing, workforce and industrial real estate.",
       "tags": [
         "Product Strategy",
         "UX Design",
@@ -42,7 +42,7 @@
       "cover": "assets/projects/project-03/cover.webp",
       "page": "varahi-brand-showcase.html",
       "template": "custom",
-      "description": "A consolidated showcase spanning logo derivation, iconography, illustration language, mobile interface design and marketing campaign applications — presenting the complete breadth of Varahi's brand identity work as one unified visual narrative.",
+      "description": "A unified brand identity system translating Varahi’s heritage craftsmanship into a distinctive visual language across logo, iconography, illustration, digital interfaces and marketing applications, with consistency across brand touchpoints and channels.",
       "summary": "Five connected sections: Logo Guidelines, Iconography System, Illustration System, Mobile UI Design and Marketing Campaigns — one continuous Varahi brand showcase.",
       "tags": [
         "Branding",
@@ -59,7 +59,7 @@
       "cover": "assets/projects/project-08/cover.webp",
       "page": "project-08.html",
       "template": "custom",
-      "description": "A curated visual advertising portfolio — campaign creatives, advertising formats, product advertisements and illustrative visual storytelling.",
+      "description": "A curated collection of advertising and illustration work, showcasing campaign concepts, visual storytelling and art direction across formats, with an emphasis on clarity, originality and craft in diverse brand contexts.",
       "summary": "Selected creative works spanning advertising and illustration — campaign creatives, product ads and visual storytelling.",
       "tags": [
         "Advertising",

@@ -2,9 +2,10 @@
    Rakesh Mohan — Portfolio
    main.js — homepage behaviour
    - mobile navigation toggle
-   - smooth-scroll for in-page nav
+   - accordion (Profile / Expertise / Selected Projects)
+   - smooth-scroll for in-page nav (+ accordion integration)
    - hero carousel (auto + dot navigation)
-   - render Competencies cards from data/projects.json
+   - render project cards from data/projects.json
    ============================================================ */
 (function () {
   'use strict';
@@ -45,7 +46,112 @@
   }
 
   /* ---------------------------------------------------------
+     Accordion — Profile / Expertise / Selected Projects
+     Full-width horizontal rows. Only one section open at a
+     time. The entire header row is clickable. Navigation
+     anchors expand their target section.
+     --------------------------------------------------------- */
+  var accSections = [];
+
+  function accPanel(sec) { return sec.querySelector('.acc__panel'); }
+  function accBtn(sec) { return sec.querySelector('.acc__btn'); }
+
+  function accOpen(sec) {
+    var panel = accPanel(sec), btn = accBtn(sec);
+    if (!panel || !btn || sec.classList.contains('is-open')) return;
+    sec.classList.add('is-open');
+    btn.setAttribute('aria-expanded', 'true');
+    panel.style.maxHeight = panel.scrollHeight + 'px';
+  }
+
+  function accClose(sec) {
+    var panel = accPanel(sec), btn = accBtn(sec);
+    if (!panel || !btn || !sec.classList.contains('is-open')) return;
+    panel.style.maxHeight = panel.scrollHeight + 'px';
+    void panel.offsetHeight; /* pin current height, force reflow */
+    sec.classList.remove('is-open');
+    btn.setAttribute('aria-expanded', 'false');
+    panel.style.maxHeight = '0px';
+  }
+
+  function accOpenExclusively(sec) {
+    accSections.forEach(function (s) { if (s !== sec) accClose(s); });
+    accOpen(sec);
+  }
+
+  function ensureRowVisible(sec) {
+    var btn = accBtn(sec);
+    var header = document.querySelector('.site-header');
+    if (!btn) return;
+    var limit = (header ? header.offsetHeight : 0) + 12;
+    var top = btn.getBoundingClientRect().top;
+    if (top < limit) {
+      window.scrollTo({ top: window.pageYOffset + (top - limit), behavior: 'smooth' });
+    }
+  }
+
+  function initAccordion() {
+    accSections = Array.prototype.slice.call(document.querySelectorAll('.acc'));
+    if (accSections.length === 0) return;
+
+    accSections.forEach(function (sec) {
+      var panel = accPanel(sec);
+      var btn = accBtn(sec);
+      if (!panel || !btn) return;
+
+      btn.addEventListener('click', function () {
+        if (sec.classList.contains('is-open')) accClose(sec);
+        else accOpenExclusively(sec);
+        /* When a tall panel above collapses, this row can slip
+           under the sticky header — bring it back into view. */
+        window.setTimeout(function () { ensureRowVisible(sec); }, 560);
+      });
+
+      /* Once fully open, release the height so content can reflow */
+      panel.addEventListener('transitionend', function (e) {
+        if (e.propertyName === 'max-height' && sec.classList.contains('is-open')) {
+          panel.style.maxHeight = 'none';
+        }
+      });
+    });
+
+    /* Initial state — all sections closed on first load.
+       If the URL hash points at an accordion section (e.g. a
+       "Back to Portfolio" link from a project page), open only
+       that one section instead. */
+    var hashTarget = null;
+    if (location.hash && location.hash.length > 1) {
+      var t = document.querySelector(location.hash);
+      if (t && t.classList && t.classList.contains('acc')) hashTarget = t;
+    }
+
+    accSections.forEach(function (s) {
+      var panel = accPanel(s);
+      var btn = accBtn(s);
+      if (!panel || !btn) return;
+      if (s === hashTarget) {
+        s.classList.add('is-open');
+        btn.setAttribute('aria-expanded', 'true');
+        panel.style.maxHeight = 'none';
+      } else {
+        s.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+        panel.style.maxHeight = '0px';
+      }
+    });
+
+    /* If the hash is set after load (e.g. by a tool or an edited
+       URL), still expand the targeted accordion section. */
+    window.addEventListener('hashchange', function () {
+      if (!location.hash || location.hash.length < 2) return;
+      var t = document.querySelector(location.hash);
+      if (t && t.classList && t.classList.contains('acc')) accOpenExclusively(t);
+    });
+  }
+
+  /* ---------------------------------------------------------
      Smooth scroll for in-page anchors
+     Anchors that target an accordion section expand it first.
      --------------------------------------------------------- */
   function initSmoothScroll() {
     document.querySelectorAll('a[href^="#"]').forEach(function (a) {
@@ -55,6 +161,10 @@
         var target = document.querySelector(id);
         if (!target) return;
         e.preventDefault();
+
+        /* Accordion sections: expand (exclusively) before scrolling */
+        if (target.classList.contains('acc')) accOpenExclusively(target);
+
         var headerH = document.querySelector('.site-header');
         var offset = headerH ? headerH.offsetHeight : 0;
         var top = target.getBoundingClientRect().top + window.pageYOffset - offset + 1;
@@ -104,29 +214,39 @@
   }
 
   /* ---------------------------------------------------------
-     Render Competencies cards from projects.json
+     Render project cards from projects.json
      --------------------------------------------------------- */
   function renderCards(projects) {
     var grid = document.getElementById('cards-grid');
     if (!grid) return;
 
-    var html = projects.map(function (p) {
+    /* Icon-tile glyphs (app-icon style) for the project cards.
+       MORA / SETU / VARAHI use the updated logo files. */
+    var glyphs = {
+      'mora': '<img class="card__glyph-img card__glyph-img--mora" src="assets/logos/mora.svg" alt="" aria-hidden="true" loading="lazy">',
+      'setu': '<img class="card__glyph-img card__glyph-img--setu" src="assets/logos/setu.svg" alt="" aria-hidden="true" loading="lazy">',
+      'varahi-brand': '<img class="card__glyph-img card__glyph-img--varahi" src="assets/logos/varahi.svg" alt="" aria-hidden="true" loading="lazy">',
+      'project-08': '浪人'
+    };
+
+    var html = projects.map(function (p, i) {
+      var num = (i + 1 < 10 ? '0' : '') + (i + 1);
+      var glyph = glyphs[p.id] || p.title.charAt(0);
+      var glyphClass = 'card__glyph';
+      if (p.id === 'project-08') glyphClass += ' card__glyph--kanji';
       return '' +
         '<article class="card" data-id="' + p.id + '">' +
-          '<a class="card__media" href="projects/' + p.page + '" aria-label="' + p.title + ' — view project">' +
-            '<img src="' + p.cover + '" alt="' + p.title + ' cover" loading="lazy">' +
+          '<a class="card__tile" href="projects/' + p.page + '" aria-label="' + p.title + ' — view project">' +
+            '<span class="' + glyphClass + '">' + glyph + '</span>' +
           '</a>' +
-          '<div class="card__body">' +
-            '<p class="card__label">' + p.category + '</p>' +
-            '<h3 class="card__title">' + p.title + '</h3>' +
-            '<p class="card__subtitle">' + p.subtitle + '</p>' +
-            '<p class="card__about-label">About</p>' +
-            '<p class="card__desc">' + p.description + '</p>' +
-            '<a class="card__viewmore" href="projects/' + p.page + '">' +
-              'View More' +
-              '<svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
-            '</a>' +
-          '</div>' +
+          '<h3 class="card__title">' + num + ' &mdash; ' + p.title + '</h3>' +
+          '<p class="card__subtitle">' + p.category + '</p>' +
+          '<p class="card__about-label">About</p>' +
+          '<p class="card__desc">' + p.description + '</p>' +
+          '<a class="card__viewmore" href="projects/' + p.page + '">' +
+            'View More' +
+            '<svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
+          '</a>' +
         '</article>';
     }).join('');
 
@@ -151,6 +271,14 @@
           return;
         }
         renderCards(projects);
+
+        /* The panel height of the Selected Projects accordion is
+           released after the cards render, re-measure if needed */
+        var sec = grid.closest('.acc');
+        if (sec && sec.classList.contains('is-open')) {
+          var panel = accPanel(sec);
+          if (panel) panel.style.maxHeight = 'none';
+        }
       })
       .catch(function (err) {
         console.warn('Could not load projects.json:', err);
@@ -192,59 +320,14 @@
   }
 
   /* ---------------------------------------------------------
-     Competencies dropdown — populated from projects.json
-     --------------------------------------------------------- */
-  function initCompetenciesDropdown(pathPrefix) {
-    pathPrefix = pathPrefix || '';
-    var dropdown = document.getElementById('competencies-dropdown');
-    var panel = document.getElementById('competencies-panel');
-    var trigger = dropdown ? dropdown.querySelector('.nav-dropdown__trigger') : null;
-    if (!dropdown || !panel || !trigger) return;
-
-    // Populate from projects.json
-    fetch(pathPrefix + 'data/projects.json')
-      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-      .then(function (data) {
-        var projects = (data && data.projects) ? data.projects : [];
-        var html = projects.map(function (p) {
-          var label = p.title;
-          var sub = p.subtitle || '';
-          if (p.title === 'Varahi' && p.subtitle) {
-            label = 'Varahi';
-            sub = p.subtitle;
-          }
-          return '<a href="' + pathPrefix + 'projects/' + p.page + '">' +
-                   '<span class="np-name">' + label + '</span>' +
-                   '<span class="np-sub">' + sub + '</span>' +
-                 '</a>';
-        }).join('');
-        panel.innerHTML = html;
-      })
-      .catch(function () {});
-
-    // Toggle on click
-    trigger.addEventListener('click', function (e) {
-      e.preventDefault();
-      dropdown.classList.toggle('is-open');
-    });
-
-    // Close on outside click
-    document.addEventListener('click', function (e) {
-      if (!dropdown.contains(e.target)) {
-        dropdown.classList.remove('is-open');
-      }
-    });
-  }
-
-  /* ---------------------------------------------------------
      Init
      --------------------------------------------------------- */
   document.addEventListener('DOMContentLoaded', function () {
     initNav();
+    initAccordion();
     initSmoothScroll();
     initHero();
     initCards();
     initScrollSpy();
-    initCompetenciesDropdown('');
   });
 })();

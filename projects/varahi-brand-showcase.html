@@ -471,10 +471,12 @@ ul{list-style:none}
 
 /* ===== Varahi Hero Banner ===== */
 .varahi-hero{width:100%;height:400px;background:#0A0A0A;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}
-.varahi-hero__brand{font-family:'Playfair Display',Georgia,serif;font-size:96px;font-weight:400;color:#F5F3EF;letter-spacing:-0.04em;line-height:1;text-align:center;margin:0}
-.varahi-hero__tagline{font-family:'Poppins',sans-serif;font-size:14px;font-weight:500;color:#777;text-transform:uppercase;letter-spacing:0.28em;margin-top:16px;text-align:center}
-@media(max-width:768px){.varahi-hero{height:320px}.varahi-hero__brand{font-size:64px}}
-@media(max-width:480px){.varahi-hero{height:280px}.varahi-hero__brand{font-size:48px}.varahi-hero__tagline{font-size:12px}}
+.varahi-hero__pattern{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;opacity:0.05;z-index:1;pointer-events:none}
+.varahi-hero__content{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.varahi-hero__logo{width:220px;height:auto;display:block;margin-bottom:0;filter:brightness(0) invert(1)}
+
+@media(max-width:768px){.varahi-hero{height:320px}.varahi-hero__logo{width:160px}}
+@media(max-width:480px){.varahi-hero{height:280px}.varahi-hero__logo{width:130px}}
 
 /* ===== Varahi Contents — Editorial Grid ===== */
 .varahi-contents{background:#F5F3EF;padding:96px 0;border-bottom:1px solid #D5D2CC}
@@ -485,10 +487,13 @@ ul{list-style:none}
 .varahi-contents__item:hover{background:#EFEDE8}
 .varahi-contents__item:nth-child(3n){border-right:none}
 .varahi-contents__item:nth-last-child(-n+3){border-bottom:none}
+.varahi-contents__numrow{display:flex;align-items:center;gap:12px}
 .varahi-contents__num{font-family:'Playfair Display',Georgia,serif;font-size:48px;font-weight:400;color:#111;line-height:1;letter-spacing:-0.02em}
+.varahi-contents__icon{height:0.7em;width:auto;display:block;flex-shrink:0;font-size:48px;line-height:1;transition:transform .25s ease}
+.varahi-contents__item:hover .varahi-contents__icon{transform:translate(3px,-3px)}
 .varahi-contents__title{font-family:'Poppins',sans-serif;font-size:14px;font-weight:600;color:#111;line-height:1.3}
-@media(max-width:768px){.varahi-contents{padding:64px 0}.varahi-contents__container{padding:0 24px}.varahi-contents__grid{grid-template-columns:repeat(2,1fr)}.varahi-contents__item:nth-child(3n){border-right:1px solid #D5D2CC}.varahi-contents__item:nth-child(2n){border-right:none}.varahi-contents__item:nth-last-child(-n+3){border-bottom:1px solid #D5D2CC}.varahi-contents__item:last-child{border-bottom:none}.varahi-contents__num{font-size:36px}}
-@media(max-width:480px){.varahi-contents__grid{grid-template-columns:1fr}.varahi-contents__item{border-right:none!important}.varahi-contents__item:nth-last-child(-n+3){border-bottom:1px solid #D5D2CC}.varahi-contents__item:last-child{border-bottom:none}.varahi-contents__num{font-size:32px}}
+@media(max-width:768px){.varahi-contents{padding:64px 0}.varahi-contents__container{padding:0 24px}.varahi-contents__grid{grid-template-columns:repeat(2,1fr)}.varahi-contents__item:nth-child(3n){border-right:1px solid #D5D2CC}.varahi-contents__item:nth-child(2n){border-right:none}.varahi-contents__item:nth-last-child(-n+3){border-bottom:1px solid #D5D2CC}.varahi-contents__item:last-child{border-bottom:none}.varahi-contents__num{font-size:36px}.varahi-contents__icon{font-size:36px}}
+@media(max-width:480px){.varahi-contents__grid{grid-template-columns:1fr}.varahi-contents__item{border-right:none!important}.varahi-contents__item:nth-last-child(-n+3){border-bottom:1px solid #D5D2CC}.varahi-contents__item:last-child{border-bottom:none}.varahi-contents__num{font-size:32px}.varahi-contents__icon{font-size:32px}}
 </style>
 </head>
 <body>
@@ -498,7 +503,7 @@ ul{list-style:none}
     <div class="ph__inner">
       <div class="ph__brand">VARAHI</div>
       <div class="ph__center"><b>VISUAL IDENTITY</b><span class="ph__sep">/</span><span class="ph__grey">BRAND APPLICATIONS</span></div>
-      <a class="ph__back" href="../index.html#competencies"><span>&larr;</span> Back to Portfolio</a>
+      <a class="ph__back" href="../index.html#selected-projects"><span>&larr;</span> Back to Portfolio</a>
     </div>
   </header>
 
@@ -506,9 +511,9 @@ ul{list-style:none}
 
     <!-- ============ VARAHI HERO BANNER ============ -->
     <section class="varahi-hero">
-      <div>
-        <h1 class="varahi-hero__brand">VARAHI</h1>
-        <p class="varahi-hero__tagline">Heritage Handcrafted</p>
+      <img src="../assets/projects/project-03/varahi-hero-pattern.svg" alt="" aria-hidden="true" class="varahi-hero__pattern">
+      <div class="varahi-hero__content">
+        <img src="../assets/projects/project-03/varahi-hero-logo.svg" alt="Varahi logo" class="varahi-hero__logo">
       </div>
     </section>
 
@@ -518,39 +523,66 @@ ul{list-style:none}
         <p class="varahi-contents__label">Contents</p>
         <div class="varahi-contents__grid">
           <a class="varahi-contents__item" href="#ch01">
-            <span class="varahi-contents__num">01</span>
+            <div class="varahi-contents__numrow">
+              <span class="varahi-contents__num">01</span>
+              <img src="../assets/projects/project-03/varahi-contents-icon.svg" alt="" aria-hidden="true" class="varahi-contents__icon">
+            </div>
             <span class="varahi-contents__title">The Story Behind Varahi</span>
           </a>
           <a class="varahi-contents__item" href="#ch02">
-            <span class="varahi-contents__num">02</span>
+            <div class="varahi-contents__numrow">
+              <span class="varahi-contents__num">02</span>
+              <img src="../assets/projects/project-03/varahi-contents-icon.svg" alt="" aria-hidden="true" class="varahi-contents__icon">
+            </div>
             <span class="varahi-contents__title">Brand Strategy</span>
           </a>
           <a class="varahi-contents__item" href="#ch03">
-            <span class="varahi-contents__num">03</span>
+            <div class="varahi-contents__numrow">
+              <span class="varahi-contents__num">03</span>
+              <img src="../assets/projects/project-03/varahi-contents-icon.svg" alt="" aria-hidden="true" class="varahi-contents__icon">
+            </div>
             <span class="varahi-contents__title">Brand Identity &amp; Personality</span>
           </a>
           <a class="varahi-contents__item" href="#ch04">
-            <span class="varahi-contents__num">04</span>
+            <div class="varahi-contents__numrow">
+              <span class="varahi-contents__num">04</span>
+              <img src="../assets/projects/project-03/varahi-contents-icon.svg" alt="" aria-hidden="true" class="varahi-contents__icon">
+            </div>
             <span class="varahi-contents__title">Brand Positioning</span>
           </a>
           <a class="varahi-contents__item" href="#ch05">
-            <span class="varahi-contents__num">05</span>
+            <div class="varahi-contents__numrow">
+              <span class="varahi-contents__num">05</span>
+              <img src="../assets/projects/project-03/varahi-contents-icon.svg" alt="" aria-hidden="true" class="varahi-contents__icon">
+            </div>
             <span class="varahi-contents__title">Logo Derivation</span>
           </a>
           <a class="varahi-contents__item" href="#ch06">
-            <span class="varahi-contents__num">06</span>
+            <div class="varahi-contents__numrow">
+              <span class="varahi-contents__num">06</span>
+              <img src="../assets/projects/project-03/varahi-contents-icon.svg" alt="" aria-hidden="true" class="varahi-contents__icon">
+            </div>
             <span class="varahi-contents__title">Visual Language &amp; Brand Applications</span>
           </a>
           <a class="varahi-contents__item" href="#ch07">
-            <span class="varahi-contents__num">07</span>
+            <div class="varahi-contents__numrow">
+              <span class="varahi-contents__num">07</span>
+              <img src="../assets/projects/project-03/varahi-contents-icon.svg" alt="" aria-hidden="true" class="varahi-contents__icon">
+            </div>
             <span class="varahi-contents__title">Brand Photography &amp; Art Direction</span>
           </a>
           <a class="varahi-contents__item" href="#ch08">
-            <span class="varahi-contents__num">08</span>
+            <div class="varahi-contents__numrow">
+              <span class="varahi-contents__num">08</span>
+              <img src="../assets/projects/project-03/varahi-contents-icon.svg" alt="" aria-hidden="true" class="varahi-contents__icon">
+            </div>
             <span class="varahi-contents__title">Mobile Website Experience</span>
           </a>
           <a class="varahi-contents__item" href="#ch09">
-            <span class="varahi-contents__num">09</span>
+            <div class="varahi-contents__numrow">
+              <span class="varahi-contents__num">09</span>
+              <img src="../assets/projects/project-03/varahi-contents-icon.svg" alt="" aria-hidden="true" class="varahi-contents__icon">
+            </div>
             <span class="varahi-contents__title">Marketing Campaign Applications</span>
           </a>
         </div>
@@ -1343,11 +1375,11 @@ ul{list-style:none}
   <!-- ============ BOTTOM NAV ============ -->
   <nav class="pnav">
     <div class="pnav__inner">
-      <a class="pnav__link pnav__prev" href="fego.html">
+      <a class="pnav__link pnav__prev" href="setu.html">
         <span class="pnav__dir">&larr; Previous</span>
-        <span class="pnav__name">FEGO</span>
+        <span class="pnav__name">SETU</span>
       </a>
-      <a class="pnav__back" href="../index.html#competencies">Back to Portfolio</a>
+      <a class="pnav__back" href="../index.html#selected-projects">Back to Portfolio</a>
       <a class="pnav__link pnav__next" href="project-08.html">
         <span class="pnav__dir">Next &rarr;</span>
         <span class="pnav__name">Ads &amp; Illustration</span>

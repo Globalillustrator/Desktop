@@ -3,13 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Rakesh Mohan — Senior Designer & Creative Strategist. Portfolio of branding, product & UX design, and creative direction work.">
-  <title>Rakesh Mohan — Senior Designer & Creative Strategist</title>
+  <meta name="description" content="Rakesh Mohan — Brand, Creative & Product Design Consultant. Portfolio of brand strategy, product & UX design, and creative direction work.">
+  <title>Rakesh Mohan — Brand, Creative & Product Design Consultant</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" type="image/svg+xml" href="assets/logos/logo.svg">
+  <noscript>
+    <style>
+      /* Without JavaScript: show all accordion panels open */
+      .acc__panel { max-height: none !important; overflow: visible !important; }
+      .acc__content { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
 </head>
 <body>
 
@@ -23,11 +30,9 @@
 
       <nav class="nav" id="primary-nav" aria-label="Primary">
         <a href="#top">Home</a>
-        <a href="#about">About</a>
-        <div class="nav-dropdown" id="competencies-dropdown">
-          <a href="#competencies" class="nav-dropdown__trigger">Competencies <span class="nav-dropdown__arrow">&#9660;</span></a>
-          <div class="nav-dropdown__panel" id="competencies-panel"></div>
-        </div>
+        <a href="#profile">Profile</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#selected-projects">Selected Projects</a>
       </nav>
 
       <div class="header-actions">
@@ -50,41 +55,144 @@
       </div>
     </section>
 
-    <!-- ============ ABOUT ============ -->
-    <section class="about" id="about">
-      <div class="container">
-        <div class="about__grid">
-          <div class="about__body">
-            <h2 class="about__heading">About</h2>
-            <p class="about__subheading">Senior Designer &amp; Creative Strategist</p>
-            <p>Senior Designer &amp; Creative Strategist with 12+ years of cross-industry experience across Finance, Ecommerce, SaaS, Services, and Advertising. A multidisciplinary design leader specializing in Branding &amp; Identity, UX Strategy, Design Systems, UI Design, Interaction Design, Dashboard &amp; Platform UX, and AI Product UX, complemented by expertise in Marketing, Motion Design, and Digital Experiences.</p>
-            <p>Proven ability to bridge strategic thinking and design execution, translating complex business objectives into intuitive, scalable, and high-impact brand and digital experiences. Experienced in building cohesive design languages, establishing scalable visual systems, shaping user-centric product experiences, and aligning design decisions with business goals. Combines creative vision, systems thinking, and emerging AI-driven design practices to deliver purposeful, consistent, and commercially effective solutions across the product lifecycle.</p>
+    <!-- =====================================================
+         PROFILE / EXPERTISE / SELECTED PROJECTS — ACCORDION
+         Full-width horizontal rows. One section open at a time.
+         ===================================================== -->
+    <div class="acc-list">
+
+      <!-- ============ 01 · PROFILE ============ -->
+      <section class="acc" id="profile" data-acc>
+        <h2 class="acc__header">
+          <button class="acc__btn" type="button" id="acc-btn-profile" aria-expanded="false" aria-controls="acc-panel-profile">
+            <span class="acc__row">
+              <span class="acc__titles">
+                <span class="acc__label">Profile</span>
+              </span>
+              <span class="acc__chevron" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" focusable="false"><path d="M6 9.5l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </span>
+          </button>
+        </h2>
+        <div class="acc__panel" id="acc-panel-profile" role="region" aria-labelledby="acc-btn-profile">
+          <div class="acc__content">
+            <div class="container">
+              <div class="profile__body">
+                <p class="profile__subheading">Brand, Creative &amp; Product Design Consultant</p>
+                <p>I bring together brand strategy, creative direction and digital product design to help businesses build distinctive brands and meaningful digital experiences.</p>
+                <p>With 12+ years of cross-industry experience spanning Finance, E-commerce, SaaS, Services and Advertising, I work across the complete design spectrum &mdash; from defining brand positioning and visual identities to conceptualising, designing and shaping digital products, platforms and user experiences.</p>
+                <p>My expertise combines strategic thinking, creative direction and product design across Brand &amp; Identity, UX Strategy, UI/UX Design, Design Systems, Interaction Design, Web &amp; Digital Experiences, AI Product UX, Marketing and Motion Design.</p>
+                <p>I approach design as an interconnected discipline, not a collection of isolated services. Whether establishing a brand from the ground up, evolving an existing identity, or translating a business idea into a digital product, I connect the bigger picture with the details of execution.</p>
+                <p class="profile__statement">From brand foundations to product experiences, I bring the strategic perspective, creative capability and design expertise to take ideas from concept to execution.</p>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- ============ COMPETENCIES / PROJECTS ============ -->
-    <section class="competencies" id="competencies">
-      <div class="container">
-        <div class="competencies__intro">
-          <h2 class="competencies__heading">Competencies</h2>
-          <p class="competencies__desc">Explore active buyer requests, review technical specifications and submit quotations for products, components and manufacturing services.</p>
-          <!-- The description above is placeholder text from the reference. Replace it with the correct portfolio introduction when ready. -->
+      <!-- ============ 02 · EXPERTISE ============ -->
+      <section class="acc" id="expertise" data-acc>
+        <h2 class="acc__header">
+          <button class="acc__btn" type="button" id="acc-btn-expertise" aria-expanded="false" aria-controls="acc-panel-expertise">
+            <span class="acc__row">
+              <span class="acc__titles">
+                <span class="acc__label">Expertise</span>
+              </span>
+              <span class="acc__chevron" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" focusable="false"><path d="M6 9.5l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </span>
+          </button>
+        </h2>
+        <div class="acc__panel" id="acc-panel-expertise" role="region" aria-labelledby="acc-btn-expertise">
+          <div class="acc__content">
+            <div class="container">
+              <div class="exp-grid">
+                <div class="exp-group">
+                  <span class="exp-group__num">01</span>
+                  <h3 class="exp-group__title">Brand Strategy &amp; Creative Direction</h3>
+                  <ul class="exp-group__list">
+                    <li>Brand Strategy &amp; Positioning</li>
+                    <li>Brand Identity &amp; Visual Systems</li>
+                    <li>Art Direction &amp; Creative Direction</li>
+                    <li>Brand Communication &amp; Storytelling</li>
+                    <li>Marketing &amp; Campaign Design</li>
+                  </ul>
+                </div>
+                <div class="exp-group">
+                  <span class="exp-group__num">02</span>
+                  <h3 class="exp-group__title">Product Strategy &amp; UX Design</h3>
+                  <ul class="exp-group__list">
+                    <li>UX Strategy &amp; Research</li>
+                    <li>Information Architecture</li>
+                    <li>User Journey &amp; Experience Design</li>
+                    <li>Interaction Design</li>
+                    <li>AI Product Experiences</li>
+                  </ul>
+                </div>
+                <div class="exp-group">
+                  <span class="exp-group__num">03</span>
+                  <h3 class="exp-group__title">Digital Product &amp; Interface Design</h3>
+                  <ul class="exp-group__list">
+                    <li>UI/UX Design</li>
+                    <li>Web &amp; Mobile Experiences</li>
+                    <li>SaaS &amp; Enterprise Platforms</li>
+                    <li>Dashboard &amp; Data-driven Interfaces</li>
+                    <li>Design Systems &amp; Component Libraries</li>
+                  </ul>
+                </div>
+                <div class="exp-group">
+                  <span class="exp-group__num">04</span>
+                  <h3 class="exp-group__title">Visual &amp; Digital Experiences</h3>
+                  <ul class="exp-group__list">
+                    <li>Visual Communication</li>
+                    <li>Motion Design</li>
+                    <li>Digital Campaigns</li>
+                    <li>Interactive Experiences</li>
+                    <li>Design-led Development</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
+      </section>
 
-        <!-- Cards are rendered from data/projects.json by js/main.js -->
-        <div class="cards" id="cards-grid" aria-live="polite">
-          <noscript>
-            <p class="json-note">JavaScript is required to load the project cards from <code>data/projects.json</code>. Enable JavaScript or open the project pages directly via the <a href="projects/mora.html">MORA</a> and <a href="projects/fego.html">FEGO</a> pages.</p>
-          </noscript>
+      <!-- ============ 03 · SELECTED PROJECTS ============ -->
+      <section class="acc" id="selected-projects" data-acc>
+        <h2 class="acc__header">
+          <button class="acc__btn" type="button" id="acc-btn-projects" aria-expanded="false" aria-controls="acc-panel-projects">
+            <span class="acc__row">
+              <span class="acc__titles">
+                <span class="acc__label">Selected Projects</span>
+              </span>
+              <span class="acc__chevron" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" focusable="false"><path d="M6 9.5l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </span>
+          </button>
+        </h2>
+        <div class="acc__panel" id="acc-panel-projects" role="region" aria-labelledby="acc-btn-projects">
+          <div class="acc__content">
+            <div class="container">
+              <!-- Cards are rendered from data/projects.json by js/main.js -->
+              <div class="cards" id="cards-grid" aria-live="polite">
+                <noscript>
+                  <p class="json-note">JavaScript is required to load the project cards from <code>data/projects.json</code>. Enable JavaScript or open the project pages directly via the <a href="projects/mora.html">MORA</a> and <a href="projects/setu.html">SETU</a> pages.</p>
+                </noscript>
+              </div>
+            </div>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
+
+    </div>
+    <!-- / accordion list -->
 
   </main>
 
-  <!-- ============ FOOTER (redesigned) ============ -->
+  <!-- ============ FOOTER ============ -->
   <footer class="site-footer" id="contact">
     <div class="container">
       <div class="footer__grid">
@@ -114,8 +222,9 @@
 
       <div class="footer__bottom">
         <nav class="footer__links" aria-label="Footer navigation">
-          <a href="index.html#about">About</a>
-          <a href="index.html#competencies">Competencies</a>
+          <a href="#profile">Profile</a>
+          <a href="#expertise">Expertise</a>
+          <a href="#selected-projects">Selected Projects</a>
         </nav>
         <span>&copy; <span id="year">2025</span> Rakesh Mohan. All rights reserved.</span>
       </div>

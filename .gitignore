@@ -1,0 +1,18 @@
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+._*
+.Spotlight-V100
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# No build tooling used — nothing to ignore beyond editor/OS noise

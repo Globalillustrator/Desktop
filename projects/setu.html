@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="FEGO — UX Case Study & Product Strategy. An interconnected entrepreneur ecosystem connecting product discovery, component identification, manufacturer discovery, skilled workforce and agentic AI-assisted discovery.">
-  <title>FEGO — UX Case Study &amp; Product Strategy · Connected Entrepreneur Ecosystem</title>
+  <meta name="description" content="SETU — UX Case Study & Product Strategy. An interconnected entrepreneur ecosystem connecting product discovery, component identification, manufacturer discovery, skilled workforce and agentic AI-assisted discovery.">
+  <title>SETU — UX Case Study &amp; Product Strategy · Connected Entrepreneur Ecosystem</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/svg+xml" href="../assets/projects/fego/fego-logo.svg">
+  <link rel="icon" type="image/svg+xml" href="../assets/projects/setu/setu-logo.svg">
 <style>
 /* ============================================================
-   FEGO — UX CASE STUDY & PRODUCT STRATEGY
-   Brand: Yellow #F2B80A · Black #000 · White #FFF · Greys
+   SETU — UX CASE STUDY & PRODUCT STRATEGY
+   Brand: Terracotta #95524C · Black #000 · White #FFF · Greys
    Swiss editorial design. Premium infographic.
    10 sections. Interactive product breakdown.
    ============================================================ */
 :root{
-  --yellow:#F2B80A; --yellow-soft:#FFF8E1; --yellow-dark:#C99700;
+  --yellow:#95524C; --yellow-soft:#F2EAEA; --yellow-dark:#6B3B37;
   --black:#000000; --white:#FFFFFF;
   --g1:#F8F8F8; --g2:#F0F0F0; --g3:#E5E5E5; --g4:#A0A0A0; --g5:#555555; --g6:#333333;
   --maxw:1200px; --pad:48px;
@@ -56,14 +56,17 @@ ul{list-style:none}
 .sec__note{font-size:13px;line-height:1.7;color:var(--g4);margin-top:32px;font-weight:400}
 
 /* ---------- S01 Hero ---------- */
-.hero{padding:96px 0 64px;border-bottom:1px solid var(--g3)}
+.hero{padding:0 0 64px;border-bottom:1px solid var(--g3)}
+.hero__banner{margin:0;line-height:0;background:var(--black)}
+.hero__banner img{width:100%;height:auto;display:block}
+.hero__kicker{font-size:13px;font-weight:600;letter-spacing:.16em;color:var(--yellow);text-transform:uppercase;margin:56px 0 20px}
 .hero__brand{font-size:24px;font-weight:700;color:var(--black);margin-bottom:64px;line-height:1;letter-spacing:.01em}
 .hero__sub{font-size:26px;font-weight:500;line-height:1.35;color:var(--black);margin-bottom:24px;letter-spacing:-.01em}
 .hero__lead{font-size:18px;font-weight:400;line-height:1.6;color:var(--g5);margin-bottom:24px;max-width:780px}
 .hero__desc{font-size:16px;line-height:1.8;color:var(--g5);margin-bottom:48px;max-width:780px}
 .hero__tags{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:56px}
 .hero__tag{font-size:13px;font-weight:500;padding:10px 20px;border:1px solid var(--g3);border-radius:24px;color:var(--g6)}
-.hero__tag--yellow{background:var(--yellow);border-color:var(--yellow);color:var(--black);font-weight:600}
+.hero__tag--yellow{background:var(--yellow);border-color:var(--yellow);color:var(--white);font-weight:600}
 .hero__showcase{width:100%;border:1px solid var(--g3);border-radius:4px;overflow:hidden;background:var(--white)}
 .hero__showcase img{width:100%;height:auto}
 
@@ -83,7 +86,7 @@ ul{list-style:none}
 /* ---------- S03 Six UX challenges ---------- */
 .challenges{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
 .challenge{background:var(--white);border:1px solid var(--g3);padding:28px 24px;display:flex;flex-direction:column;gap:12px}
-.challenge--wide{grid-column:span 3;border-color:var(--yellow);background:#FFFCF0}
+.challenge--wide{grid-column:span 3;border-color:var(--yellow);background:#F8F3F2}
 .challenge__num{font-size:28px;font-weight:300;color:var(--yellow);line-height:1}
 .challenge__title{font-size:15px;font-weight:600;color:var(--black);line-height:1.3}
 .challenge__desc{font-size:13px;line-height:1.65;color:var(--g5)}
@@ -172,13 +175,13 @@ ul{list-style:none}
 /* ---------- S04 Feature row (product→component→manufacturer) ---------- */
 .feature-row{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px;align-items:stretch}
 .feature-step{background:var(--white);border:1px solid var(--g3);border-radius:8px;padding:32px 24px;display:flex;flex-direction:column;gap:14px;position:relative}
-.feature-step__num{position:absolute;top:-12px;left:24px;width:32px;height:32px;background:var(--yellow);color:var(--black);font-size:14px;font-weight:700;border-radius:50%;display:flex;align-items:center;justify-content:center;border:2px solid var(--white)}
+.feature-step__num{position:absolute;top:-12px;left:24px;width:32px;height:32px;background:var(--yellow);color:var(--white);font-size:14px;font-weight:700;border-radius:50%;display:flex;align-items:center;justify-content:center;border:2px solid var(--white)}
 .feature-step__label{font-size:11px;font-weight:700;letter-spacing:.14em;color:var(--g4);text-transform:uppercase}
 .feature-step__title{font-size:16px;font-weight:600;color:var(--black);line-height:1.4}
 .feature-step__desc{font-size:13px;color:var(--g5);line-height:1.6}
 .feature-step__icon{display:flex;align-items:center}
 .feature-step__icon img{width:42px;height:42px;display:block}
-.feature-step__arrow{position:absolute;top:50%;right:-14px;width:28px;height:28px;background:var(--yellow);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--black);font-weight:700;z-index:2}
+.feature-step__arrow{position:absolute;top:50%;right:-14px;width:28px;height:28px;background:var(--yellow);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--white);font-weight:700;z-index:2}
 .feature-step:last-child .feature-step__arrow{display:none}
 @media(max-width:900px){.feature-row{grid-template-columns:1fr;gap:32px}.feature-step__arrow{display:none}}
 
@@ -217,7 +220,7 @@ ul{list-style:none}
 .demo__actions{display:flex;gap:12px;flex-shrink:0}
 .demo__action{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:4px;font-size:13px;font-weight:500;cursor:pointer;border:1px solid;transition:all .2s;font-family:inherit;text-decoration:none;background:var(--white)}
 .demo__action--mfr{border-color:var(--yellow);color:var(--black)}
-.demo__action--mfr:hover{background:var(--yellow)}
+.demo__action--mfr:hover{background:var(--yellow);color:var(--white)}
 .demo__action--hr{border-color:#DDD;color:var(--g5)}
 .demo__action--hr:hover{border-color:var(--g4);color:var(--black)}
 
@@ -263,17 +266,17 @@ ul{list-style:none}
 .ai-flow-card{background:var(--white);border:1px solid var(--g3);border-radius:8px;padding:20px 16px;display:flex;flex-direction:column;gap:10px;position:relative}
 .ai-flow-card--dark{background:#1A1A1A;border:2px solid var(--yellow);color:var(--white)}
 .ai-flow-card--highlight{border:2px solid var(--yellow)}
-.ai-flow-badge{width:28px;height:28px;border-radius:50%;background:var(--yellow);color:var(--black);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:0 0 28px}
+.ai-flow-badge{width:28px;height:28px;border-radius:50%;background:var(--yellow);color:var(--white);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:0 0 28px}
 .ai-flow-card__title{font-size:13px;font-weight:700;color:var(--black);line-height:1.3}
 .ai-flow-card--dark .ai-flow-card__title{color:var(--white)}
 .ai-flow-card__desc{font-size:12px;color:var(--g5);line-height:1.5}
 .ai-flow-card--dark .ai-flow-card__desc{color:#aaa}
-.ai-flow-unique-tag{position:absolute;top:-10px;right:12px;background:var(--yellow);color:var(--black);font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:10px}
+.ai-flow-unique-tag{position:absolute;top:-10px;right:12px;background:var(--yellow);color:var(--white);font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:10px}
 
 /* Unique Feature — pills + example cards */
 .ai-pills{display:flex;align-items:center;gap:12px;margin-bottom:32px;flex-wrap:wrap}
 .ai-pill{display:inline-flex;align-items:center;gap:8px;background:var(--white);border:1px solid var(--g3);border-radius:20px;padding:8px 16px;font-size:13px;font-weight:500;color:var(--black)}
-.ai-pill-num{width:20px;height:20px;border-radius:50%;background:var(--yellow);color:var(--black);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:0 0 20px}
+.ai-pill-num{width:20px;height:20px;border-radius:50%;background:var(--yellow);color:var(--white);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:0 0 20px}
 .ai-pill-arrow{color:var(--g4);font-weight:700;font-size:14px}
 
 .ai-examples{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
@@ -290,10 +293,10 @@ ul{list-style:none}
 .ai-example__banner--yellow{background:var(--yellow)}
 .ai-example__banner--dark{background:#1A1A1A}
 .ai-example__banner-label{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
-.ai-example__banner--yellow .ai-example__banner-label{color:var(--black)}
+.ai-example__banner--yellow .ai-example__banner-label{color:var(--white)}
 .ai-example__banner--dark .ai-example__banner-label{color:var(--yellow)}
 .ai-example__banner-text{font-size:14px;font-weight:700;line-height:1.4}
-.ai-example__banner--yellow .ai-example__banner-text{color:var(--black)}
+.ai-example__banner--yellow .ai-example__banner-text{color:var(--white)}
 .ai-example__banner--dark .ai-example__banner-text{color:var(--white)}
 
 /* End to End — dark panel with 3 columns */
@@ -336,7 +339,7 @@ ul{list-style:none}
 .disc__item-img img{width:100%;height:100%;object-fit:contain}
 .disc__item-name{font-size:14px;font-weight:600;color:var(--black)}
 .disc__item-cap{font-size:11px;color:var(--g4);margin-top:2px;letter-spacing:.04em}
-.disc__item-tag{font-size:10px;font-weight:600;color:var(--black);background:var(--yellow);padding:4px 8px;border-radius:2px;letter-spacing:.06em;text-transform:uppercase;display:inline-flex;align-items:center;justify-content:center;min-width:80px;text-align:center}
+.disc__item-tag{font-size:10px;font-weight:600;color:var(--white);background:var(--yellow);padding:4px 8px;border-radius:2px;letter-spacing:.06em;text-transform:uppercase;display:inline-flex;align-items:center;justify-content:center;min-width:80px;text-align:center}
 
 .disc__features{margin-top:32px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .disc__feature{padding:24px;border:1px solid var(--g3);border-radius:6px;background:var(--white)}
@@ -416,9 +419,9 @@ ul{list-style:none}
   <!-- ============ PROJECT HEADER ============ -->
   <header class="ph">
     <div class="ph__inner">
-      <div class="ph__brand">FEGO</div>
+      <div class="ph__brand">SETU</div>
       <div class="ph__center"><b>UX CASE STUDY</b><span class="ph__sep">/</span><span class="ph__grey">PRODUCT STRATEGY</span></div>
-      <a class="ph__back" href="../index.html#competencies"><span>&larr;</span> Back to Portfolio</a>
+      <a class="ph__back" href="../index.html#selected-projects"><span>&larr;</span> Back to Portfolio</a>
     </div>
   </header>
 
@@ -426,8 +429,11 @@ ul{list-style:none}
 
     <!-- ============ S01 PROJECT OVERVIEW ============ -->
     <section class="hero" id="ch01">
+      <figure class="hero__banner">
+        <img src="../assets/projects/setu/hero-banner.webp" alt="SETU — UX Case Study &amp; Product Strategy hero banner" width="2392" height="414">
+      </figure>
       <div class="wrap">
-        <img src="../assets/projects/fego/fego-logo.svg" alt="FEGO logo" width="930" height="247" style="height:32px;width:auto;margin-bottom:48px">
+        <p class="hero__kicker">UX Case Study / Product Strategy</p>
 
         <!-- Table of Contents -->
         <p style="font-size:13px;font-weight:600;letter-spacing:.16em;color:var(--g4);text-transform:uppercase;margin-bottom:20px">Contents</p>
@@ -435,50 +441,60 @@ ul{list-style:none}
           <a href="#ch01" style="text-decoration:none;display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--g2)">
             <span style="font-size:13px;font-weight:700;color:var(--yellow);letter-spacing:.04em;flex:0 0 24px">01</span>
             <span style="font-size:14px;font-weight:400;color:var(--g5)">Project Overview</span>
+            <img src="../assets/projects/setu/setu-contents-icon.svg" alt="" aria-hidden="true" style="height:11px;width:auto;display:block;flex-shrink:0">
           </a>
           <a href="#ch06" style="text-decoration:none;display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--g2)">
             <span style="font-size:13px;font-weight:700;color:var(--yellow);letter-spacing:.04em;flex:0 0 24px">06</span>
             <span style="font-size:14px;font-weight:400;color:var(--g5)">Agentic AI</span>
+            <img src="../assets/projects/setu/setu-contents-icon.svg" alt="" aria-hidden="true" style="height:11px;width:auto;display:block;flex-shrink:0">
           </a>
           <a href="#ch02" style="text-decoration:none;display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--g2)">
             <span style="font-size:13px;font-weight:700;color:var(--yellow);letter-spacing:.04em;flex:0 0 24px">02</span>
             <span style="font-size:14px;font-weight:400;color:var(--g5)">The Problem</span>
+            <img src="../assets/projects/setu/setu-contents-icon.svg" alt="" aria-hidden="true" style="height:11px;width:auto;display:block;flex-shrink:0">
           </a>
           <a href="#ch07" style="text-decoration:none;display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--g2)">
             <span style="font-size:13px;font-weight:700;color:var(--yellow);letter-spacing:.04em;flex:0 0 24px">07</span>
             <span style="font-size:14px;font-weight:400;color:var(--g5)">Manufacturers</span>
+            <img src="../assets/projects/setu/setu-contents-icon.svg" alt="" aria-hidden="true" style="height:11px;width:auto;display:block;flex-shrink:0">
           </a>
           <a href="#ch03" style="text-decoration:none;display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--g2)">
             <span style="font-size:13px;font-weight:700;color:var(--yellow);letter-spacing:.04em;flex:0 0 24px">03</span>
             <span style="font-size:14px;font-weight:400;color:var(--g5)">Product Strategy</span>
+            <img src="../assets/projects/setu/setu-contents-icon.svg" alt="" aria-hidden="true" style="height:11px;width:auto;display:block;flex-shrink:0">
           </a>
           <a href="#ch08" style="text-decoration:none;display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--g2)">
             <span style="font-size:13px;font-weight:700;color:var(--yellow);letter-spacing:.04em;flex:0 0 24px">08</span>
             <span style="font-size:14px;font-weight:400;color:var(--g5)">HR &amp; Talent</span>
+            <img src="../assets/projects/setu/setu-contents-icon.svg" alt="" aria-hidden="true" style="height:11px;width:auto;display:block;flex-shrink:0">
           </a>
           <a href="#ch04" style="text-decoration:none;display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--g2)">
             <span style="font-size:13px;font-weight:700;color:var(--yellow);letter-spacing:.04em;flex:0 0 24px">04</span>
             <span style="font-size:14px;font-weight:400;color:var(--g5)">Entrepreneur</span>
+            <img src="../assets/projects/setu/setu-contents-icon.svg" alt="" aria-hidden="true" style="height:11px;width:auto;display:block;flex-shrink:0">
           </a>
           <a href="#ch09" style="text-decoration:none;display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--g2)">
             <span style="font-size:13px;font-weight:700;color:var(--yellow);letter-spacing:.04em;flex:0 0 24px">09</span>
             <span style="font-size:14px;font-weight:400;color:var(--g5)">Human–AI Interaction</span>
+            <img src="../assets/projects/setu/setu-contents-icon.svg" alt="" aria-hidden="true" style="height:11px;width:auto;display:block;flex-shrink:0">
           </a>
           <a href="#ch05" style="text-decoration:none;display:flex;align-items:center;gap:12px;padding:8px 0">
             <span style="font-size:13px;font-weight:700;color:var(--yellow);letter-spacing:.04em;flex:0 0 24px">05</span>
             <span style="font-size:14px;font-weight:400;color:var(--g5)">Interactive Product Breakdown</span>
+            <img src="../assets/projects/setu/setu-contents-icon.svg" alt="" aria-hidden="true" style="height:11px;width:auto;display:block;flex-shrink:0">
           </a>
           <a href="#ch10" style="text-decoration:none;display:flex;align-items:center;gap:12px;padding:8px 0">
             <span style="font-size:13px;font-weight:700;color:var(--yellow);letter-spacing:.04em;flex:0 0 24px">10</span>
             <span style="font-size:14px;font-weight:400;color:var(--g5)">UX Design Decisions</span>
+            <img src="../assets/projects/setu/setu-contents-icon.svg" alt="" aria-hidden="true" style="height:11px;width:auto;display:block;flex-shrink:0">
           </a>
         </div>
 
         <p class="sec__num">01 — Project Overview</p>
-        <h2 class="hero__sub">FEGO — An Interconnected Business &amp; Manufacturing Ecosystem</h2>
+        <h2 class="hero__sub">SETU — An Interconnected Business &amp; Manufacturing Ecosystem</h2>
         <p class="hero__lead">An ecosystem where Entrepreneurs, Manufacturers, and HR &amp; Talent are interconnected — enabling ideas, industrial capabilities, and human expertise to converge into a functioning business ecosystem.</p>
-        <p class="hero__desc">FEGO is an interconnected business-discovery and manufacturing ecosystem designed to help entrepreneurs move from product exploration to actual production. The platform brings product discovery, component identification, manufacturer discovery and skilled workforce into one connected digital experience — supported by an agentic AI intelligence layer that understands natural-language intent.</p>
-        <img src="../assets/projects/fego/fego-manufacturing-ecosystem.webp" alt="FEGO platform homepage — discover products, find manufacturers and build businesses" width="1440" height="841" loading="lazy" style="width:100%;height:auto;margin-bottom:48px;border-radius:4px">
+        <p class="hero__desc">SETU is an interconnected business-discovery and manufacturing ecosystem designed to help entrepreneurs move from product exploration to actual production. The platform brings product discovery, component identification, manufacturer discovery and skilled workforce into one connected digital experience — supported by an agentic AI intelligence layer that understands natural-language intent.</p>
+        <img src="../assets/projects/setu/setu-home.webp" alt="SETU platform homepage — discover products, find manufacturers and build businesses" width="1440" height="841" loading="lazy" style="width:100%;height:auto;margin-bottom:48px;border-radius:4px">
         <div class="hero__tags">
           <span class="hero__tag">Ecosystem Strategy</span>
           <span class="hero__tag">UX Strategy</span>
@@ -502,22 +518,22 @@ ul{list-style:none}
         <!-- Fragmented workflow — 6 disconnected steps -->
         <div class="frag-flow">
           <div class="frag-flow-card">
-            <div class="frag-flow-card__icon"><img src="../assets/projects/fego/frag-icon-1.svg" alt="Product requirements icon" width="56" height="56"></div>
+            <div class="frag-flow-card__icon"><img src="../assets/projects/setu/frag-icon-1.svg" alt="Product requirements icon" width="56" height="56"></div>
             <h3 class="frag-flow-card__title">Product requirements</h3>
             <p class="frag-flow-card__desc">An idea, a brief, a specification</p>
           </div>
           <div class="frag-flow-card">
-            <div class="frag-flow-card__icon"><img src="../assets/projects/fego/frag-icon-2.svg" alt="Components icon" width="56" height="56"></div>
+            <div class="frag-flow-card__icon"><img src="../assets/projects/setu/frag-icon-2.svg" alt="Components icon" width="56" height="56"></div>
             <h3 class="frag-flow-card__title">Components</h3>
             <p class="frag-flow-card__desc">Identified apart from the product</p>
           </div>
           <div class="frag-flow-card">
-            <div class="frag-flow-card__icon"><img src="../assets/projects/fego/frag-icon-4.svg" alt="Skilled workforce icon" width="56" height="56"></div>
+            <div class="frag-flow-card__icon"><img src="../assets/projects/setu/frag-icon-4.svg" alt="Skilled workforce icon" width="56" height="56"></div>
             <h3 class="frag-flow-card__title">Skilled workforce</h3>
             <p class="frag-flow-card__desc">Recruited through another network</p>
           </div>
           <div class="frag-flow-card">
-            <div class="frag-flow-card__icon"><img src="../assets/projects/fego/frag-icon-5.svg" alt="Manufacturers icon" width="56" height="56"></div>
+            <div class="frag-flow-card__icon"><img src="../assets/projects/setu/frag-icon-5.svg" alt="Manufacturers icon" width="56" height="56"></div>
             <h3 class="frag-flow-card__title">Manufacturers</h3>
             <p class="frag-flow-card__desc">Evaluated one by one</p>
           </div>
@@ -526,13 +542,13 @@ ul{list-style:none}
         <!-- Red X circles with dashed connectors — showing disconnection -->
         <div class="frag-x-row">
           <div class="frag-x-spacer"></div>
-          <div class="frag-x-circle"><img src="../assets/projects/fego/frag-x.svg" alt="Disconnected" width="36" height="36"></div>
+          <div class="frag-x-circle"><img src="../assets/projects/setu/frag-x.svg" alt="Disconnected" width="36" height="36"></div>
           <div class="frag-dash"></div>
-          <div class="frag-x-circle"><img src="../assets/projects/fego/frag-x.svg" alt="Disconnected" width="36" height="36"></div>
+          <div class="frag-x-circle"><img src="../assets/projects/setu/frag-x.svg" alt="Disconnected" width="36" height="36"></div>
           <div class="frag-dash"></div>
-          <div class="frag-x-circle"><img src="../assets/projects/fego/frag-x.svg" alt="Disconnected" width="36" height="36"></div>
+          <div class="frag-x-circle"><img src="../assets/projects/setu/frag-x.svg" alt="Disconnected" width="36" height="36"></div>
           <div class="frag-dash"></div>
-          <div class="frag-x-circle"><img src="../assets/projects/fego/frag-x.svg" alt="Disconnected" width="36" height="36"></div>
+          <div class="frag-x-circle"><img src="../assets/projects/setu/frag-x.svg" alt="Disconnected" width="36" height="36"></div>
           <div class="frag-x-spacer frag-x-spacer--right"></div>
         </div>
 
@@ -549,7 +565,7 @@ ul{list-style:none}
       <div class="wrap">
         <p class="sec__num">03 — Product Strategy &amp; Ecosystem Architecture</p>
         <h2 class="sec__title">From Fragmented Discovery to One Connected Ecosystem.</h2>
-        <p class="sec__lead">FEGO connects three interdependent stakeholders, Entrepreneurs, Manufacturers and HR &amp; Talent through a unified digital ecosystem.</p>
+        <p class="sec__lead">SETU connects three interdependent stakeholders, Entrepreneurs, Manufacturers and HR &amp; Talent through a unified digital ecosystem.</p>
         <p class="sec__lead">Each stakeholder operates within its own discovery environment, while relevant product requirements, component details, manufacturing capabilities and workforce needs remain connected across the platform. An Agentic AI intelligence layer interprets natural-language intent and enables contextual discovery across all three sections.</p>
 
         <!-- Ecosystem Architecture Visual -->
@@ -573,7 +589,7 @@ ul{list-style:none}
           <div class="eco-arch__pillars">
             <div class="eco-arch__pillar">
               <div class="eco-arch__pillar-icon">
-                <img src="../assets/projects/fego/eco-entrepreneur.svg" alt="Entrepreneurs icon" width="48" height="48">
+                <img src="../assets/projects/setu/eco-entrepreneur.svg" alt="Entrepreneurs icon" width="48" height="48">
               </div>
               <p class="eco-arch__pillar-num">01 — Entrepreneurs</p>
               <h3 class="eco-arch__pillar-name">Entrepreneurs</h3>
@@ -587,7 +603,7 @@ ul{list-style:none}
             </div>
             <div class="eco-arch__pillar">
               <div class="eco-arch__pillar-icon">
-                <img src="../assets/projects/fego/eco-manufacturers.svg" alt="Manufacturers icon" width="48" height="48">
+                <img src="../assets/projects/setu/eco-manufacturers.svg" alt="Manufacturers icon" width="48" height="48">
               </div>
               <p class="eco-arch__pillar-num">02 — Manufacturers</p>
               <h3 class="eco-arch__pillar-name">Manufacturers</h3>
@@ -601,7 +617,7 @@ ul{list-style:none}
             </div>
             <div class="eco-arch__pillar">
               <div class="eco-arch__pillar-icon">
-                <img src="../assets/projects/fego/eco-hr-talent.svg" alt="HR &amp; Talent icon" width="48" height="48">
+                <img src="../assets/projects/setu/eco-hr-talent.svg" alt="HR &amp; Talent icon" width="48" height="48">
               </div>
               <p class="eco-arch__pillar-num">03 — HR &amp; Talent</p>
               <h3 class="eco-arch__pillar-name">HR &amp; Talent</h3>
@@ -623,17 +639,17 @@ ul{list-style:none}
               <line x1="232" y1="48" x2="132" y2="142" stroke="#C8C8C8" stroke-width="1.5"/>
               <line x1="248" y1="48" x2="348" y2="142" stroke="#C8C8C8" stroke-width="1.5"/>
               <line x1="142" y1="148" x2="338" y2="148" stroke="#C8C8C8" stroke-width="1.5"/>
-              <text x="172" y="100" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="16" font-weight="700" fill="#F2B80A">&#8596;</text>
-              <text x="308" y="100" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="16" font-weight="700" fill="#F2B80A">&#8596;</text>
-              <text x="240" y="155" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="16" font-weight="700" fill="#F2B80A">&#8596;</text>
+              <text x="172" y="100" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="16" font-weight="700" fill="#95524C">&#8596;</text>
+              <text x="308" y="100" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="16" font-weight="700" fill="#95524C">&#8596;</text>
+              <text x="240" y="155" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="16" font-weight="700" fill="#95524C">&#8596;</text>
               <circle cx="240" cy="42" r="12" fill="#1A1A1A"/>
-              <circle cx="240" cy="42" r="7" fill="#F2B80A"/>
+              <circle cx="240" cy="42" r="7" fill="#95524C"/>
               <text x="240" y="24" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="12" font-weight="600" fill="#333">Entrepreneurs</text>
               <circle cx="132" cy="148" r="12" fill="#1A1A1A"/>
-              <circle cx="132" cy="148" r="7" fill="#F2B80A"/>
+              <circle cx="132" cy="148" r="7" fill="#95524C"/>
               <text x="132" y="173" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="12" font-weight="600" fill="#333">Manufacturers</text>
               <circle cx="348" cy="148" r="12" fill="#1A1A1A"/>
-              <circle cx="348" cy="148" r="7" fill="#F2B80A"/>
+              <circle cx="348" cy="148" r="7" fill="#95524C"/>
               <text x="348" y="173" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="12" font-weight="600" fill="#333">HR &amp; Talent</text>
             </svg>
           </div>
@@ -641,7 +657,7 @@ ul{list-style:none}
           <!-- Ecosystem Value Statement -->
           <div class="eco-arch__value">
             <p class="eco-arch__value-title">Three essential ecosystem pillars. One connected discovery experience.</p>
-            <p class="eco-arch__value-text">FEGO brings entrepreneurial requirements, manufacturing capabilities and human expertise into a shared discovery environment, with relevant context carried across all three sections.</p>
+            <p class="eco-arch__value-text">SETU brings entrepreneurial requirements, manufacturing capabilities and human expertise into a shared discovery environment, with relevant context carried across all three sections.</p>
           </div>
         </div>
 
@@ -653,27 +669,27 @@ ul{list-style:none}
       <div class="wrap">
         <p class="sec__num">04 — Entrepreneur · Product Discovery</p>
         <h2 class="sec__title">From Product Ideas to Component Level Discovery.</h2>
-        <p class="sec__lead">Developing a product often begins with knowing what you want to build, but not necessarily understanding what goes into making it. FEGO simplifies this process by allowing entrepreneurs to explore familiar products, understand their component structures and identify manufacturers capable of producing individual parts.</p>
+        <p class="sec__lead">Developing a product often begins with knowing what you want to build, but not necessarily understanding what goes into making it. SETU simplifies this process by allowing entrepreneurs to explore familiar products, understand their component structures and identify manufacturers capable of producing individual parts.</p>
         <p class="sec__lead">The experience makes product discovery accessible without requiring prior manufacturing knowledge or technical expertise.</p>
 
         <div class="feature-row">
           <div class="feature-step">
             <span class="feature-step__arrow">→</span>
-            <div class="feature-step__icon"><img src="../assets/projects/fego/feat-product-selection.svg" alt="Product Selection icon" width="42" height="42"></div>
+            <div class="feature-step__icon"><img src="../assets/projects/setu/feat-product-selection.svg" alt="Product Selection icon" width="42" height="42"></div>
             <p class="feature-step__label">01 — Product Selection</p>
             <h3 class="feature-step__title">Start with a Product, Not Technical Specifications.</h3>
             <p class="feature-step__desc">Entrepreneurs enter the Product Discovery environment and use intuitive filters to find and select a product category or specific product for example, a ceiling fan.</p>
           </div>
           <div class="feature-step">
             <span class="feature-step__arrow">→</span>
-            <div class="feature-step__icon"><img src="../assets/projects/fego/feat-component-breakdown.svg" alt="Component Breakdown icon" width="42" height="42"></div>
+            <div class="feature-step__icon"><img src="../assets/projects/setu/feat-component-breakdown.svg" alt="Component Breakdown icon" width="42" height="42"></div>
             <p class="feature-step__label">02 — Component Breakdown</p>
             <h3 class="feature-step__title">Understand What Makes the Product.</h3>
-            <p class="feature-step__desc">FEGO presents a visual breakdown of the selected product, identifying its individual components, parts and spares — such as the motor, blades, capacitor, shaft and housing.</p>
+            <p class="feature-step__desc">SETU presents a visual breakdown of the selected product, identifying its individual components, parts and spares — such as the motor, blades, capacitor, shaft and housing.</p>
             <p class="feature-step__desc">This visual representation helps entrepreneurs understand the product's composition without navigating complex technical classifications.</p>
           </div>
           <div class="feature-step">
-            <div class="feature-step__icon"><img src="../assets/projects/fego/feat-component-selection.svg" alt="Component Selection icon" width="42" height="42"></div>
+            <div class="feature-step__icon"><img src="../assets/projects/setu/feat-component-selection.svg" alt="Component Selection icon" width="42" height="42"></div>
             <p class="feature-step__label">03 — Component Selection</p>
             <h3 class="feature-step__title">From Individual Components to Manufacturing Capabilities.</h3>
             <p class="feature-step__desc">Entrepreneurs can explore and select individual components from the breakdown. The selected component carries its context into the Manufacturers section, where relevant manufacturers and their production capabilities can be discovered.</p>
@@ -697,7 +713,7 @@ ul{list-style:none}
 
         <div class="demo">
           <div class="demo__head">
-            <div class="demo__head-title">FEGO &middot; Entrepreneur &mdash; Product Breakdown</div>
+            <div class="demo__head-title">SETU &middot; Entrepreneur &mdash; Product Breakdown</div>
             <span class="demo__badge"><span class="demo__badge-dot"></span>Interactive Demonstration &middot; Simulated Data</span>
           </div>
 
@@ -706,7 +722,7 @@ ul{list-style:none}
             <div class="demo__product">
               <div class="demo__product-label">Ceiling Fan</div>
               <div class="demo__product-imgcard">
-                <img src="../assets/projects/fego/fan-main.webp" alt="Ceiling Fan — complete product view" width="300" height="300">
+                <img src="../assets/projects/setu/fan-main.webp" alt="Ceiling Fan — complete product view" width="300" height="300">
               </div>
             </div>
 
@@ -719,35 +735,35 @@ ul{list-style:none}
 
               <div class="component-grid" id="componentGrid">
                 <button class="component" data-component="motor" type="button">
-                  <div class="component__img"><img src="../assets/projects/fego/fan-motor.webp" alt="Motor" width="100" height="100"></div>
+                  <div class="component__img"><img src="../assets/projects/setu/fan-motor.webp" alt="Motor" width="100" height="100"></div>
                   <div class="component__name">Motor</div>
                 </button>
                 <button class="component" data-component="blades" type="button">
-                  <div class="component__img"><img src="../assets/projects/fego/fan-blades.webp" alt="Blades" width="100" height="100"></div>
+                  <div class="component__img"><img src="../assets/projects/setu/fan-blades.webp" alt="Blades" width="100" height="100"></div>
                   <div class="component__name">Blades</div>
                 </button>
                 <button class="component" data-component="capacitor" type="button">
-                  <div class="component__img"><img src="../assets/projects/fego/fan-capacitor.webp" alt="Capacitor" width="100" height="100"></div>
+                  <div class="component__img"><img src="../assets/projects/setu/fan-capacitor.webp" alt="Capacitor" width="100" height="100"></div>
                   <div class="component__name">Capacitor</div>
                 </button>
                 <button class="component" data-component="shaft" type="button">
-                  <div class="component__img"><img src="../assets/projects/fego/fan-shaft.webp" alt="Shaft" width="100" height="100"></div>
+                  <div class="component__img"><img src="../assets/projects/setu/fan-shaft.webp" alt="Shaft" width="100" height="100"></div>
                   <div class="component__name">Shaft</div>
                 </button>
                 <button class="component" data-component="housing" type="button">
-                  <div class="component__img"><img src="../assets/projects/fego/fan-housing.webp" alt="Housing" width="100" height="100"></div>
+                  <div class="component__img"><img src="../assets/projects/setu/fan-housing.webp" alt="Housing" width="100" height="100"></div>
                   <div class="component__name">Housing</div>
                 </button>
                 <button class="component" data-component="downrod" type="button">
-                  <div class="component__img"><img src="../assets/projects/fego/fan-downrod.webp" alt="Downrod" width="100" height="100"></div>
+                  <div class="component__img"><img src="../assets/projects/setu/fan-downrod.webp" alt="Downrod" width="100" height="100"></div>
                   <div class="component__name">Downrod</div>
                 </button>
                 <button class="component" data-component="bracket" type="button">
-                  <div class="component__img"><img src="../assets/projects/fego/fan-bracket.webp" alt="Mounting Bracket" width="100" height="100"></div>
+                  <div class="component__img"><img src="../assets/projects/setu/fan-bracket.webp" alt="Mounting Bracket" width="100" height="100"></div>
                   <div class="component__name">Mounting Bracket</div>
                 </button>
                 <button class="component" data-component="bearings" type="button">
-                  <div class="component__img"><img src="../assets/projects/fego/fan-bearings.webp" alt="Bearings" width="100" height="100"></div>
+                  <div class="component__img"><img src="../assets/projects/setu/fan-bearings.webp" alt="Bearings" width="100" height="100"></div>
                   <div class="component__name">Bearings</div>
                 </button>
               </div>
@@ -813,7 +829,7 @@ ul{list-style:none}
             <div class="ai-flow-card ai-flow-card--highlight">
               <div class="ai-flow-badge">D</div>
               <div class="ai-flow-card__title">Contextual Understanding</div>
-              <p class="ai-flow-card__desc">Interprets the request against FEGO's product, manufacturing and workforce knowledge. Uses context to resolve ambiguity and identify missing information.</p>
+              <p class="ai-flow-card__desc">Interprets the request against SETU's product, manufacturing and workforce knowledge. Uses context to resolve ambiguity and identify missing information.</p>
             </div>
             <div class="ai-flow-card">
               <div class="ai-flow-badge">E</div>
@@ -833,7 +849,7 @@ ul{list-style:none}
           <p class="ai-eyebrow">The Unique Feature</p>
           <h3 class="ai-subheading">It Listens for Meaning, Not Just Sound.</h3>
           <p class="ai-lead">Accents and regional languages can change how words are pronounced. Sometimes, two entirely different words can sound similar.</p>
-          <p class="ai-lead">Consider <b>brush</b> and <b>bush</b>. Instead of relying on sound recognition alone, the AI checks the interpreted word against the surrounding context and FEGO's domain knowledge. If the intended meaning is still unclear, it asks a focused follow-up question.</p>
+          <p class="ai-lead">Consider <b>brush</b> and <b>bush</b>. Instead of relying on sound recognition alone, the AI checks the interpreted word against the surrounding context and SETU's domain knowledge. If the intended meaning is still unclear, it asks a focused follow-up question.</p>
 
           <div class="ai-pills">
             <span class="ai-pill"><span class="ai-pill-num">1</span>Hear the sound</span>
@@ -951,10 +967,10 @@ ul{list-style:none}
       <div class="wrap">
         <p class="sec__num">07 — Manufacturers &middot; Component-Specific Discovery</p>
         <h2 class="sec__title">Discover Manufacturers by What They Can Make.</h2>
-        <p class="sec__lead">Manufacturers have different machinery, production capabilities, technical expertise and specialisations. FEGO helps entrepreneurs discover relevant manufacturers based on the specific components they need to produce.</p>
+        <p class="sec__lead">Manufacturers have different machinery, production capabilities, technical expertise and specialisations. SETU helps entrepreneurs discover relevant manufacturers based on the specific components they need to produce.</p>
         <p class="sec__lead">Instead of browsing a generic manufacturer directory, discovery begins with the selected product component and matches it against relevant manufacturing capabilities.</p>
 
-        <img src="../assets/projects/fego/fan-product-detail.webp" alt="FEGO product detail page — Ceiling Fan with component breakdown, manufacturing requirements and find manufacturers actions" width="1440" height="841" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin-top:32px;margin-bottom:32px">
+        <img src="../assets/projects/setu/fan-product-detail.webp" alt="SETU product detail page — Ceiling Fan with component breakdown, manufacturing requirements and find manufacturers actions" width="1440" height="841" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin-top:32px;margin-bottom:32px">
 
         <!-- 4 discovery step cards — 2 in a row -->
         <div class="mfr-cards">
@@ -964,7 +980,7 @@ ul{list-style:none}
               <h3 class="mfr-card__title">01 — Component-Based Discovery</h3>
             </div>
             <p class="mfr-card__sub">Start with the Component.</p>
-            <p class="mfr-card__body">Select an individual component from the product breakdown. FEGO uses this selection to identify manufacturing requirements and discover manufacturers with relevant production capabilities.</p>
+            <p class="mfr-card__body">Select an individual component from the product breakdown. SETU uses this selection to identify manufacturing requirements and discover manufacturers with relevant production capabilities.</p>
           </div>
 
           <div class="mfr-card">
@@ -1006,7 +1022,7 @@ ul{list-style:none}
       <div class="wrap">
         <p class="sec__num">08 — HR &amp; Talent · Skilled Workforce</p>
         <h2 class="sec__title">Connecting Manufacturing with the People Who Can Build It.</h2>
-        <p class="sec__lead">Once relevant manufacturers are identified, FEGO extends discovery to the skilled professionals required for production. Using the manufacturing context &mdash; components, processes and production requirements &mdash; it connects entrepreneurs with relevant talent, from motor winders and assemblers to QC technicians and sheet-metal fabricators.</p>
+        <p class="sec__lead">Once relevant manufacturers are identified, SETU extends discovery to the skilled professionals required for production. Using the manufacturing context &mdash; components, processes and production requirements &mdash; it connects entrepreneurs with relevant talent, from motor winders and assemblers to QC technicians and sheet-metal fabricators.</p>
         <p class="sec__lead">Workforce discovery becomes a connected step in the production journey, not a separate recruitment feature.</p>
 
         <!-- Why workforce fits the journey -->
@@ -1041,37 +1057,37 @@ ul{list-style:none}
         <div class="journey-flow">
           <div class="journey-flow__steps">
             <div class="journey-step">
-              <div class="journey-step__icon"><img src="../assets/projects/fego/journey-product-selection.svg" alt="User Input icon" width="42" height="42"></div>
+              <div class="journey-step__icon"><img src="../assets/projects/setu/journey-product-selection.svg" alt="User Input icon" width="42" height="42"></div>
               <p class="journey-step__label">Step 01 &mdash;<br>User Input</p>
               <h3 class="journey-step__title">Start with Natural Language.</h3>
               <p class="journey-step__desc">The entrepreneur describes a product idea or requirement in everyday language.</p>
             </div>
             <div class="journey-step">
-              <div class="journey-step__icon"><img src="../assets/projects/fego/journey-component-identification.svg" alt="AI Interpretation icon" width="42" height="42"></div>
+              <div class="journey-step__icon"><img src="../assets/projects/setu/journey-component-identification.svg" alt="AI Interpretation icon" width="42" height="42"></div>
               <p class="journey-step__label">Step 02 &mdash;<br>AI Interpretation</p>
               <h3 class="journey-step__title">Understand the Intent.</h3>
               <p class="journey-step__desc">AI interprets the request, identifying relevant products, components and manufacturing requirements.</p>
             </div>
             <div class="journey-step">
-              <div class="journey-step__icon"><img src="../assets/projects/fego/journey-component-selection.svg" alt="Structured Requirements icon" width="42" height="42"></div>
+              <div class="journey-step__icon"><img src="../assets/projects/setu/journey-component-selection.svg" alt="Structured Requirements icon" width="42" height="42"></div>
               <p class="journey-step__label">Step 03 &mdash;<br>Structured Requirements</p>
               <h3 class="journey-step__title">Turn Intent into Clarity.</h3>
               <p class="journey-step__desc">The interpreted request is presented as an editable, structured discovery brief.</p>
             </div>
             <div class="journey-step">
-              <div class="journey-step__icon"><img src="../assets/projects/fego/eco-hr-talent.svg" alt="Human Review icon" width="42" height="42"></div>
+              <div class="journey-step__icon"><img src="../assets/projects/setu/eco-hr-talent.svg" alt="Human Review icon" width="42" height="42"></div>
               <p class="journey-step__label">Step 04 &mdash;<br>Human Review</p>
               <h3 class="journey-step__title">Review Before Proceeding.</h3>
               <p class="journey-step__desc">The user reviews, corrects and confirms the structured requirements before proceeding.</p>
             </div>
             <div class="journey-step">
-              <div class="journey-step__icon"><img src="../assets/projects/fego/journey-manufacturer-discovery.svg" alt="Connected Discovery icon" width="42" height="42"></div>
+              <div class="journey-step__icon"><img src="../assets/projects/setu/journey-manufacturer-discovery.svg" alt="Connected Discovery icon" width="42" height="42"></div>
               <p class="journey-step__label">Step 05 &mdash;<br>Connected Discovery</p>
               <h3 class="journey-step__title">Carry Context Forward.</h3>
               <p class="journey-step__desc">Confirmed requirements and relevant context carry across manufacturer and workforce discovery.</p>
             </div>
             <div class="journey-step">
-              <div class="journey-step__icon"><img src="../assets/projects/fego/journey-workforce-discovery.svg" alt="User-led Next Action icon" width="42" height="42"></div>
+              <div class="journey-step__icon"><img src="../assets/projects/setu/journey-workforce-discovery.svg" alt="User-led Next Action icon" width="42" height="42"></div>
               <p class="journey-step__label">Step 06 &mdash;<br>User-led Next Action</p>
               <h3 class="journey-step__title">The User Decides What's Next.</h3>
               <p class="journey-step__desc">The user chooses the next step &mdash; exploring product components, discovering relevant manufacturers or finding skilled workforce.</p>
@@ -1116,8 +1132,8 @@ ul{list-style:none}
 
         <p class="sec__sub">The Larger Product Vision</p>
         <h3 class="sec__title" style="margin-top:0">From Entrepreneurial Idea to Manufactured Product.</h3>
-        <p class="sec__lead">FEGO is envisioned as a connected entrepreneurial ecosystem that brings product discovery, component identification, manufacturing partnerships and skilled workforce discovery into one continuous experience.</p>
-        <p class="sec__lead">Rather than treating these as independent services, FEGO connects the three stages through shared context &mdash; helping entrepreneurs move from understanding what they want to build to identifying manufacturing partners and the skilled professionals required to bring it to life.</p>
+        <p class="sec__lead">SETU is envisioned as a connected entrepreneurial ecosystem that brings product discovery, component identification, manufacturing partnerships and skilled workforce discovery into one continuous experience.</p>
+        <p class="sec__lead">Rather than treating these as independent services, SETU connects the three stages through shared context &mdash; helping entrepreneurs move from understanding what they want to build to identifying manufacturing partners and the skilled professionals required to bring it to life.</p>
         <p class="sec__lead">The foundation is a three-section ecosystem &mdash; <b>Entrepreneur &rarr; Manufacturers &rarr; HR &amp; Talent</b> &mdash; supported by an Agentic AI intelligence layer designed to make discovery more intuitive, contextual and accessible.</p>
         <p class="sec__lead"><b>The vision: Make the journey from entrepreneurial idea to manufactured product more connected, informed and achievable.</b></p>
       </div>
@@ -1132,7 +1148,7 @@ ul{list-style:none}
         <span class="pnav__dir">&larr; Previous</span>
         <span class="pnav__name">MORA</span>
       </a>
-      <a class="pnav__back" href="../index.html#competencies">Back to Portfolio</a>
+      <a class="pnav__back" href="../index.html#selected-projects">Back to Portfolio</a>
       <a class="pnav__link pnav__next" href="varahi-brand-showcase.html">
         <span class="pnav__dir">Next &rarr;</span>
         <span class="pnav__name">Varahi Brand</span>
@@ -1142,7 +1158,7 @@ ul{list-style:none}
 
 <script>
 /* ============================================================
-   FEGO — Interactive Product Breakdown
+   SETU — Interactive Product Breakdown
    Ceiling fan component selection with contextual navigation
    ============================================================ */
 (function(){

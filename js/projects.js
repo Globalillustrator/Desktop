@@ -186,7 +186,7 @@
     }
   }
 
-  /* For custom HTML pages (mora, fego), wire up prev/next from
+  /* For custom HTML pages (mora, setu), wire up prev/next from
      the body data-project-id as well, without rendering content. */
   function initCustomPrevNext() {
     var body = document.body;
