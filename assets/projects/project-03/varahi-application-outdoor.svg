@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#E8E6E0"/>
+  <!-- billboard structure -->
+  <rect x="100" y="80" width="1000" height="500" fill="#1A1A1A"/>
+  <rect x="100" y="80" width="1000" height="500" fill="none" stroke="#111" stroke-width="1"/>
+  <!-- support poles -->
+  <rect x="280" y="580" width="14" height="180" fill="#333"/>
+  <rect x="906" y="580" width="14" height="180" fill="#333"/>
+  <!-- billboard content: logo centered on dark -->
+  <g>
+      <circle cx="600" cy="240" r="70" fill="none" stroke="#F5F4F0" stroke-width="1.2"/>
+      <circle cx="600" cy="240" r="50.4" fill="none" stroke="#F5F4F0" stroke-width="0.8"/>
+      <path d="M570.6 220.4 L600 269.4 L629.4 220.4" fill="none" stroke="#F5F4F0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="570.6" y1="220.4" x2="629.4" y2="220.4" stroke="#F5F4F0" stroke-width="0.8"/>
+      <line x1="5598.0" y1="240.0" x2="6088.0" y2="240.0" stroke="#F5F4F0" stroke-width="0.6"/><line x1="3099.0" y1="4568.4" x2="3344.0" y2="4992.8" stroke="#F5F4F0" stroke-width="0.6"/><line x1="-1899.0" y1="4568.4" x2="-2144.0" y2="4992.7" stroke="#F5F4F0" stroke-width="0.6"/><line x1="-4398.0" y1="240.0" x2="-4888.0" y2="240.0" stroke="#F5F4F0" stroke-width="0.6"/><line x1="-1899.0" y1="-4088.4" x2="-2144.0" y2="-4512.8" stroke="#F5F4F0" stroke-width="0.6"/><line x1="3099.1" y1="-4088.4" x2="3344.1" y2="-4512.7" stroke="#F5F4F0" stroke-width="0.6"/>
+    </g>
+  <text x="600" y="380" font-family="Cormorant Garamond, Georgia, 'Times New Roman', serif" font-size="64" font-weight="500" letter-spacing="24" fill="#F5F4F0" text-anchor="middle">VARAHI</text>
+  <text x="600" y="420" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="8" fill="#999999" text-anchor="middle">SOUTH INDIAN WOODEN HERITAGE</text>
+  <text x="600" y="490" font-family="Cormorant Garamond, Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" fill="#888888" text-anchor="middle">Four generations of handcrafted legacy.</text>
+  <!-- ground -->
+  <rect x="0" y="760" width="1200" height="40" fill="#C8C6C0"/>
+  <text x="600" y="788" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#555555" text-anchor="middle">Outdoor advertising — brand application</text>
+</svg>

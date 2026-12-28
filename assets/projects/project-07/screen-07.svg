@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="399" height="836" viewBox="0 0 399 836">
+  <rect width="399" height="836" rx="36" fill="#0D0D0D"/>
+  <rect x="2" y="2" width="395" height="832" rx="34" fill="none" stroke="#3A3A3A" stroke-width="1"/>
+  <rect x="12" y="12" width="375" height="812" rx="24" fill="#F8F8F8"/>
+  <g>
+      <text x="24" y="30" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#171717">9:41</text>
+      <rect x="315" y="18" width="36" height="12" rx="3" fill="#171717" opacity="0.15"/>
+      <rect x="317" y="20" width="32" height="8" rx="2" fill="#171717"/>
+      <rect x="353" y="22" width="8" height="4" rx="1" fill="#F8F8F8"/>
+    </g>
+<g>
+      <text x="187" y="52" font-family="Cormorant Garamond,Georgia,serif" font-size="15" font-weight="600" letter-spacing="4" fill="#171717" text-anchor="middle">Decoys</text>
+      <line x1="0" y1="68" x2="375" y2="68" stroke="#E8E8E8" stroke-width="1"/>
+    </g>
+<g stroke="#171717" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M32 44 L20 50 L32 56"/></g>
+<g stroke="#171717" stroke-width="1.4" fill="none" stroke-linecap="round"><circle cx="345" cy="46" r="6"/><line x1="350" y1="51" x2="355" y2="56"/></g>
+<text x="24" y="92" font-family="Cormorant Garamond,Georgia,serif" font-size="18" font-weight="500" fill="#171717">Decoys</text>
+<text x="24" y="110" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" letter-spacing="2" fill="#A6A6A6">8 PRODUCTS</text><rect x="24" y="130" width="157" height="180" rx="2" fill="#FFF" stroke="#E8E8E8" stroke-width="1"/>
+    <rect x="24" y="130" width="157" height="148" rx="2" fill="#F5F5F5"/>
+    <g color="#171717" stroke="currentColor" fill="none" stroke-width="1.2"><path d="M94 204 C94 198 100 194 104 196 L110 196 L110 204 Z"/><circle cx="108" cy="197" r="1.5" fill="currentColor"/></g>
+    <text x="32" y="298" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" font-weight="600" fill="#171717">Duck Decoy</text>
+    <text x="173" y="298" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#555555" text-anchor="end">₹1,800</text><rect x="193" y="130" width="157" height="180" rx="2" fill="#FFF" stroke="#E8E8E8" stroke-width="1"/>
+    <rect x="193" y="130" width="157" height="148" rx="2" fill="#F5F5F5"/>
+    <g color="#171717" stroke="currentColor" fill="none" stroke-width="1.2"><path d="M263 204 C263 198 269 194 273 196 L279 196 L279 204 Z"/><circle cx="277" cy="197" r="1.5" fill="currentColor"/></g>
+    <text x="201" y="298" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" font-weight="600" fill="#171717">Pair Set</text>
+    <text x="342" y="298" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#555555" text-anchor="end">₹3,200</text><rect x="24" y="322" width="157" height="180" rx="2" fill="#FFF" stroke="#E8E8E8" stroke-width="1"/>
+    <rect x="24" y="322" width="157" height="148" rx="2" fill="#F5F5F5"/>
+    <g color="#171717" stroke="currentColor" fill="none" stroke-width="1.2"><path d="M94 396 C94 390 100 386 104 388 L110 388 L110 396 Z"/><circle cx="108" cy="389" r="1.5" fill="currentColor"/></g>
+    <text x="32" y="490" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" font-weight="600" fill="#171717">Classic</text>
+    <text x="173" y="490" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#555555" text-anchor="end">₹2,100</text><rect x="193" y="322" width="157" height="180" rx="2" fill="#FFF" stroke="#E8E8E8" stroke-width="1"/>
+    <rect x="193" y="322" width="157" height="148" rx="2" fill="#F5F5F5"/>
+    <g color="#171717" stroke="currentColor" fill="none" stroke-width="1.2"><path d="M263 396 C263 390 269 386 273 388 L279 388 L279 396 Z"/><circle cx="277" cy="389" r="1.5" fill="currentColor"/></g>
+    <text x="201" y="490" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" font-weight="600" fill="#171717">Miniature</text>
+    <text x="342" y="490" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#555555" text-anchor="end">₹950</text><rect x="147" y="800" width="80" height="3" rx="1.5" fill="#171717" opacity="0.3"/>
+</svg>

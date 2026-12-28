@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480">
+<rect width="1280" height="480" fill="#FFFFFF"/>
+<text x="80" y="140" font-family="Cormorant Garamond,Georgia,serif" font-size="44" font-weight="500" fill="#171717">Discover.</text>
+<text x="80" y="190" font-family="Cormorant Garamond,Georgia,serif" font-size="44" font-weight="500" fill="#171717">Explore.</text>
+<text x="80" y="240" font-family="Cormorant Garamond,Georgia,serif" font-size="44" font-weight="500" fill="#171717">Own.</text>
+<line x1="80" y1="270" x2="200" y2="270" stroke="#171717" stroke-width="1"/>
+<text x="80" y="300" font-family="Inter,Helvetica,Arial,sans-serif" font-size="12" fill="#555555">Varahi Digital — coming soon.</text>
+<g transform="translate(1000,240)">
+<circle cx="0" cy="-20" r="14" fill="none" stroke="#171717" stroke-width="1.5"/>
+<path d="M-8 0 Q0 -10 8 0" fill="none" stroke="#171717" stroke-width="1.5"/>
+<circle cx="40" cy="-20" r="14" fill="none" stroke="#A0A0A0" stroke-width="1.5"/>
+<path d="M32 0 Q40 -10 48 0" fill="none" stroke="#A0A0A0" stroke-width="1.5"/>
+<circle cx="80" cy="-20" r="14" fill="none" stroke="#A0A0A0" stroke-width="1.5"/>
+<path d="M72 0 Q80 -10 88 0" fill="none" stroke="#A0A0A0" stroke-width="1.5"/>
+<circle cx="120" cy="-20" r="14" fill="none" stroke="#A0A0A0" stroke-width="1.5"/>
+<path d="M112 0 Q120 -10 128 0" fill="none" stroke="#A0A0A0" stroke-width="1.5"/>
+<circle cx="160" cy="-20" r="14" fill="none" stroke="#A0A0A0" stroke-width="1.5"/>
+<path d="M152 0 Q160 -10 168 0" fill="none" stroke="#A0A0A0" stroke-width="1.5"/>
+</g>
+<text x="1180" y="440" font-family="Cormorant Garamond,Georgia,serif" font-size="14" font-weight="600" letter-spacing="6" fill="#171717" text-anchor="middle">VARAHI</text>
+</svg>

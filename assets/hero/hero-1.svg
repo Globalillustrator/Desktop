@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="500" viewBox="0 0 1280 500">
+  <rect width="1280" height="500" fill="#CFCFCF"/>
+  <rect x="40" y="40" width="22" height="22" fill="none" stroke="#FFFFFF" stroke-width="1.2" opacity="0.55"/>
+  <line x1="46" y1="46" x2="56" y2="56" stroke="#FFFFFF" stroke-width="1.2" opacity="0.55"/>
+  <line x1="56" y1="46" x2="46" y2="56" stroke="#FFFFFF" stroke-width="1.2" opacity="0.55"/>
+  <text x="640" y="255" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#FFFFFF" text-anchor="middle" opacity="0.8">Hero Banner 01</text>
+  <text x="640" y="285" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#FFFFFF" text-anchor="middle" opacity="0.6">Drop hero image here (1280 x 500)</text>
+</svg>

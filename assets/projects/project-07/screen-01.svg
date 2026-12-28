@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="399" height="836" viewBox="0 0 399 836">
+  <rect width="399" height="836" rx="36" fill="#0D0D0D"/>
+  <rect x="2" y="2" width="395" height="832" rx="34" fill="none" stroke="#3A3A3A" stroke-width="1"/>
+  <rect x="12" y="12" width="375" height="812" rx="24" fill="#F8F8F8"/>
+  <g>
+      <text x="24" y="30" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#171717">9:41</text>
+      <rect x="315" y="18" width="36" height="12" rx="3" fill="#171717" opacity="0.15"/>
+      <rect x="317" y="20" width="32" height="8" rx="2" fill="#171717"/>
+      <rect x="353" y="22" width="8" height="4" rx="1" fill="#F8F8F8"/>
+    </g>
+<g>
+      <text x="187" y="52" font-family="Cormorant Garamond,Georgia,serif" font-size="15" font-weight="600" letter-spacing="4" fill="#171717" text-anchor="middle">VARAHI</text>
+      <line x1="0" y1="68" x2="375" y2="68" stroke="#E8E8E8" stroke-width="1"/>
+    </g>
+<g stroke="#171717" stroke-width="1.5" stroke-linecap="round"><line x1="20" y1="44" x2="38" y2="44"/><line x1="20" y1="49" x2="38" y2="49"/><line x1="20" y1="54" x2="38" y2="54"/></g>
+<g stroke="#171717" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M339 40 h2 l2.5 12 h11 l2-8 H342"/><circle cx="344" cy="56" r="1.2"/><circle cx="353" cy="56" r="1.2"/></g>
+<rect x="0" y="70" width="375" height="280" fill="#F5F5F5"/>
+<g color="#171717" stroke="currentColor" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="187" cy="168" r="18"/>
+      <path d="M180 186 L194 186 L198 217 L176 217 Z"/>
+      <path d="M180 186 C166 203 166 224 173 234"/>
+      <path d="M194 186 C208 203 208 224 201 234"/>
+      <path d="M181 217 L181 238 M187 217 L187 238 M193 217 L193 238"/>
+      <path d="M176 238 L198 238" stroke-width="1.8"/>
+    </g>
+<text x="24" y="400" font-family="Cormorant Garamond,Georgia,serif" font-size="22" font-weight="500" fill="#171717">About Us</text>
+<text x="24" y="424" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" letter-spacing="2" fill="#A6A6A6">OUR HERITAGE</text>
+<rect x="24" y="440" width="40" height="1" fill="#171717"/>
+<text x="24" y="470" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#555555">Rooted in a legacy spanning four</text>
+<text x="24" y="488" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#555555">generations, Varahi brings together</text>
+<text x="24" y="506" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#555555">traditional craftsmanship and</text>
+<text x="24" y="524" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#555555">contemporary design.</text>
+<rect x="24" y="560" width="327" height="44" rx="2" fill="#171717"/>
+<text x="187" y="587" font-family="Inter,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#FFF" text-anchor="middle">Discover Our Story</text>
+<rect x="147" y="800" width="80" height="3" rx="1.5" fill="#171717" opacity="0.3"/>
+</svg>

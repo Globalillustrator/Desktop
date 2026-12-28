@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#FFFFFF"/>
+  <rect width="600" height="600" fill="none" stroke="#E5E5E5" stroke-width="1"/>
+  <rect x="60" y="100" width="480" height="180" fill="#171717"/>
+  <text x="300" y="210" font-family="Cormorant Garamond,Georgia,serif" font-size="36" font-weight="600" letter-spacing="14" fill="#FFFFFF" text-anchor="middle">VARAHI</text>
+  <rect x="60" y="300" width="232" height="232" fill="#E5E5E5"/>
+  <rect x="308" y="300" width="232" height="232" fill="#171717"/>
+  <text x="300" y="570" font-family="Inter,Helvetica,sans-serif" font-size="10" letter-spacing="4" fill="#888888" text-anchor="middle">ADS & ILLUSTRATION</text>
+</svg>

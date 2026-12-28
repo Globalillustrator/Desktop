@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="sBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAFAFA"/>
+      <stop offset="100%" stop-color="#E8E8E8"/>
+    </linearGradient>
+    <linearGradient id="sShaft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#888"/>
+      <stop offset="40%" stop-color="#E8E8E8"/>
+      <stop offset="60%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#A0A0A0"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#sBg)"/>
+
+  <!-- Shaft diagonal -->
+  <g transform="rotate(-32 50 50)">
+    <!-- Threaded section (top) -->
+    <rect x="46" y="8" width="8" height="22" fill="url(#sShaft)" stroke="#333" stroke-width="1"/>
+    <g stroke="#444" stroke-width="0.5">
+      <line x1="46" y1="12" x2="54" y2="12"/>
+      <line x1="46" y1="15" x2="54" y2="15"/>
+      <line x1="46" y1="18" x2="54" y2="18"/>
+      <line x1="46" y1="21" x2="54" y2="21"/>
+      <line x1="46" y1="24" x2="54" y2="24"/>
+      <line x1="46" y1="27" x2="54" y2="27"/>
+    </g>
+    <!-- Main shaft body -->
+    <rect x="47" y="30" width="6" height="48" fill="url(#sShaft)" stroke="#333" stroke-width="1"/>
+    <!-- Keyway slot -->
+    <rect x="48.5" y="40" width="3" height="20" fill="#333"/>
+    <!-- Threaded section (bottom) -->
+    <rect x="46" y="78" width="8" height="14" fill="url(#sShaft)" stroke="#333" stroke-width="1"/>
+    <g stroke="#444" stroke-width="0.5">
+      <line x1="46" y1="81" x2="54" y2="81"/>
+      <line x1="46" y1="84" x2="54" y2="84"/>
+      <line x1="46" y1="87" x2="54" y2="87"/>
+    </g>
+    <!-- Nuts -->
+    <rect x="44" y="6" width="12" height="4" fill="#F2B80A" stroke="#5A4500" stroke-width="0.6"/>
+    <rect x="44" y="92" width="12" height="4" fill="#F2B80A" stroke="#5A4500" stroke-width="0.6"/>
+  </g>
+</svg>

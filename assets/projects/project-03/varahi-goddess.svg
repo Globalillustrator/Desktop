@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <rect width="400" height="500" fill="#1A1410"/>
+  <!-- halo -->
+  <circle cx="200" cy="150" r="80" fill="none" stroke="#B8965E" stroke-width="1" opacity="0.4"/>
+  <circle cx="200" cy="150" r="65" fill="none" stroke="#B8965E" stroke-width="0.8" opacity="0.3"/>
+  <!-- head -->
+  <ellipse cx="200" cy="110" rx="28" ry="32" fill="#8B6F47"/>
+  <!-- crown -->
+  <path d="M175 85 L185 70 L192 80 L200 65 L208 80 L215 70 L225 85 Z" fill="#B8965E"/>
+  <!-- body -->
+  <path d="M165 145 C155 175 160 220 170 260 L230 260 C240 220 245 175 235 145 Z" fill="#8B6F47"/>
+  <!-- arms (4 arms) -->
+  <path d="M165 160 C140 170 130 200 140 230" fill="none" stroke="#8B6F47" stroke-width="8" stroke-linecap="round"/>
+  <path d="M165 165 C145 180 150 210 155 235" fill="none" stroke="#8B6F47" stroke-width="7" stroke-linecap="round"/>
+  <path d="M235 160 C260 170 270 200 260 230" fill="none" stroke="#8B6F47" stroke-width="8" stroke-linecap="round"/>
+  <path d="M235 165 C255 180 250 210 245 235" fill="none" stroke="#8B6F47" stroke-width="7" stroke-linecap="round"/>
+  <!-- hands holding objects -->
+  <circle cx="140" cy="232" r="6" fill="#B8965E"/>
+  <circle cx="260" cy="232" r="6" fill="#B8965E"/>
+  <!-- legs (seated cross-legged) -->
+  <path d="M155 260 C140 290 150 330 180 340 L220 340 C250 330 {gw//2+60} 290 245 260 Z" fill="#8B6F47"/>
+  <path d="M170 280 L190 320 M230 280 L210 320" stroke="#1A1410" stroke-width="1.5" fill="none"/>
+  <!-- base/pedestal -->
+  <rect x="145" y="340" width="110" height="12" fill="#B8965E" opacity="0.6"/>
+  <rect x="135" y="352" width="130" height="8" fill="#B8965E" opacity="0.4"/>
+  <!-- decorative dots -->
+  <circle cx="200" cy="70" r="3" fill="#B8965E"/>
+  <text x="200" y="480" font-family="Poppins, Helvetica, Arial, sans-serif" font-size="12" fill="#555" text-anchor="middle" opacity="0.5">Varahi · Divine Feminine</text>
+</svg>

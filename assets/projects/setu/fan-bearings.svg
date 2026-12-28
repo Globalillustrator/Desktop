@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="bBg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAFAFA"/>
+      <stop offset="100%" stop-color="#E8E8E8"/>
+    </linearGradient>
+    <linearGradient id="bOuter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#888"/>
+      <stop offset="100%" stop-color="#444"/>
+    </linearGradient>
+    <linearGradient id="bInner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#222"/>
+      <stop offset="100%" stop-color="#000"/>
+    </linearGradient>
+    <radialGradient id="bBall" cx="0.35" cy="0.35" r="0.6">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#999"/>
+      <stop offset="100%" stop-color="#333"/>
+    </radialGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bBg2)"/>
+
+  <!-- Outer race (ring) -->
+  <circle cx="50" cy="50" r="32" fill="url(#bOuter)" stroke="#111" stroke-width="1.2"/>
+  <!-- Inner race -->
+  <circle cx="50" cy="50" r="18" fill="url(#bInner)" stroke="#111" stroke-width="0.8"/>
+  <!-- Center bore -->
+  <circle cx="50" cy="50" r="8" fill="#1A1A1A" stroke="#000" stroke-width="0.4"/>
+
+  <!-- Ball bearings — 8 balls in cage -->
+  <g>
+    <circle cx="50" cy="29" r="4" fill="url(#bBall)" stroke="#333" stroke-width="0.4"/>
+    <circle cx="65" cy="35" r="4" fill="url(#bBall)" stroke="#333" stroke-width="0.4"/>
+    <circle cx="71" cy="50" r="4" fill="url(#bBall)" stroke="#333" stroke-width="0.4"/>
+    <circle cx="65" cy="65" r="4" fill="url(#bBall)" stroke="#333" stroke-width="0.4"/>
+    <circle cx="50" cy="71" r="4" fill="url(#bBall)" stroke="#333" stroke-width="0.4"/>
+    <circle cx="35" cy="65" r="4" fill="url(#bBall)" stroke="#333" stroke-width="0.4"/>
+    <circle cx="29" cy="50" r="4" fill="url(#bBall)" stroke="#333" stroke-width="0.4"/>
+    <circle cx="35" cy="35" r="4" fill="url(#bBall)" stroke="#333" stroke-width="0.4"/>
+  </g>
+
+  <!-- Cage ring -->
+  <circle cx="50" cy="50" r="25" fill="none" stroke="#F2B80A" stroke-width="0.6" opacity="0.7"/>
+
+  <!-- Highlight ring on outer race -->
+  <circle cx="50" cy="50" r="30" fill="none" stroke="#CCC" stroke-width="0.5" opacity="0.6"/>
+</svg>

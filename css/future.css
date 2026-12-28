@@ -1,0 +1,535 @@
+/* ============================================================
+   Rakesh Mohan — Portfolio · FUTURE THEME (homepage only)
+   Loaded exclusively by index.html AFTER css/style.css.
+   Dark tech-future ambience: micro-atom field, glass panels,
+   holographic hairlines, custom cursor, micro-interactions.
+   Hero banner: animated tech field (glow motes, orbiting
+   atoms, radar pulses, signal comets) — no horizontal lines.
+   CONTENT-NEUTRAL: text, links and markup semantics unchanged.
+   ============================================================ */
+
+/* ---------- Token re-theme (scoped to the homepage body) ---------- */
+html { background:#05070D; }
+body.theme-future {
+  --color-bg:          #05070D;
+  --color-section:     rgba(13,20,34,.60);
+  --color-placeholder: #101828;
+  --color-border:      rgba(148,163,184,.16);
+  --color-border-soft: rgba(148,163,184,.09);
+  --color-text:        #E9F0FB;
+  --color-text-muted:  #97A3B8;
+  --color-text-light:  #6E7A90;
+  --color-link:        #E9F0FB;
+  --color-link-hover:  #00E5FF;
+  --shadow-card:       0 1px 2px rgba(0,0,0,.35), 0 10px 30px rgba(0,0,0,.35);
+  --shadow-card-hover: 0 18px 48px rgba(0,0,0,.5), 0 0 0 1px rgba(0,229,255,.16), 0 0 38px rgba(0,229,255,.12);
+  --shadow-image:      0 0 0 1px rgba(0,229,255,.12), 0 18px 42px rgba(0,0,0,.5);
+}
+body.theme-future {
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(0,229,255,.045), transparent 60%),
+    radial-gradient(1000px 700px at 15% 110%, rgba(139,92,246,.05), transparent 60%),
+    #05070D;
+  color: var(--color-text);
+}
+body.theme-future ::selection { background: rgba(0,229,255,.28); color:#F2FBFF; }
+
+/* ============================================================
+   FX AMBIENCE LAYERS (decorative, no text, no pointer events)
+   ============================================================ */
+#fx-atoms {
+  position: fixed; inset: 0; z-index: -2;
+  width: 100%; height: 100%;
+  pointer-events: none;
+}
+.fx-grid {
+  position: fixed; inset: 0; z-index: -1;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(148,163,184,.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148,163,184,.05) 1px, transparent 1px);
+  background-size: 56px 56px;
+  /* Keep the grid OUT of the header + hero banner zone: no line
+     patterns anywhere near the top of the page at load. */
+  mask-image: linear-gradient(180deg,
+    transparent 0,
+    transparent 44vh,
+    rgba(0,0,0,.85) 58vh,
+    rgba(0,0,0,.85) 90%,
+    transparent 100%);
+  -webkit-mask-image: linear-gradient(180deg,
+    transparent 0,
+    transparent 44vh,
+    rgba(0,0,0,.85) 58vh,
+    rgba(0,0,0,.85) 90%,
+    transparent 100%);
+}
+.fx-aurora {
+  position: fixed; z-index: -1; pointer-events: none;
+  width: 46vw; height: 46vw; border-radius: 50%;
+  filter: blur(90px); opacity: .5;
+}
+.fx-aurora--a {
+  top: -18vw; right: -10vw;
+  background: radial-gradient(circle, rgba(0,229,255,.14), transparent 65%);
+  animation: fx-drift-a 26s ease-in-out infinite alternate;
+}
+.fx-aurora--b {
+  bottom: -20vw; left: -12vw;
+  background: radial-gradient(circle, rgba(139,92,246,.13), transparent 65%);
+  animation: fx-drift-b 32s ease-in-out infinite alternate;
+}
+@keyframes fx-drift-a { from { transform: translate(0,0) } to { transform: translate(-6vw, 5vh) } }
+@keyframes fx-drift-b { from { transform: translate(0,0) } to { transform: translate(5vw, -6vh) } }
+
+/* ---------- Scroll progress beam ---------- */
+.fx-progress {
+  position: fixed; top: 0; left: 0; height: 2px; width: 0; z-index: 300;
+  pointer-events: none;
+  background: linear-gradient(90deg, #00E5FF, #8B5CF6);
+  box-shadow: 0 0 12px rgba(0,229,255,.7), 0 0 3px rgba(139,92,246,.8);
+}
+
+/* ============================================================
+   CUSTOM FUTURISTIC CURSOR (dot + lagging tech ring)
+   Enabled by JS only on fine pointers: html.fx-cursor-on
+   ============================================================ */
+html.fx-cursor-on, html.fx-cursor-on * { cursor: none; }
+#fx-cursor-dot {
+  position: fixed; top: 0; left: 0; z-index: 9999;
+  width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%;
+  background: #00E5FF; box-shadow: 0 0 10px rgba(0,229,255,.9);
+  pointer-events: none; opacity: 0;
+}
+#fx-cursor-ring {
+  position: fixed; top: 0; left: 0; z-index: 9998;
+  width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%;
+  pointer-events: none; opacity: 0;
+  border: 1px solid rgba(0,229,255,.75);
+  box-shadow: 0 0 14px rgba(0,229,255,.22), inset 0 0 10px rgba(0,229,255,.10);
+  transition: width .22s ease, height .22s ease, margin .22s ease,
+              border-color .22s ease, box-shadow .22s ease, opacity .3s ease;
+}
+/* Rotating calibration ticks inside the ring */
+#fx-cursor-ring::before {
+  content: ""; position: absolute; inset: -5px; border-radius: 50%;
+  border: 1px dashed rgba(0,229,255,.35);
+  animation: fx-ring-spin 6s linear infinite;
+}
+@keyframes fx-ring-spin { to { transform: rotate(360deg) } }
+
+#fx-cursor-dot.fx-visible, #fx-cursor-ring.fx-visible { opacity: 1; }
+#fx-cursor-ring.fx-hover {
+  width: 58px; height: 58px; margin: -29px 0 0 -29px;
+  border-color: rgba(0,229,255,.95);
+  box-shadow: 0 0 26px rgba(0,229,255,.45), inset 0 0 16px rgba(0,229,255,.16);
+}
+#fx-cursor-ring.fx-press { transform-origin: center; }
+#fx-cursor-ring.is-pressed {
+  width: 26px; height: 26px; margin: -13px 0 0 -13px;
+}
+
+/* ============================================================
+   HEADER — glass bar, holographic hairline
+   ============================================================ */
+body.theme-future .site-header {
+  background: rgba(5,9,16,.72);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  backdrop-filter: blur(14px) saturate(140%);
+  border-bottom: 1px solid rgba(0,229,255,.14);
+  box-shadow: 0 1px 0 rgba(139,92,246,.08), 0 8px 30px rgba(0,0,0,.35);
+}
+body.theme-future .brand__name { color: var(--color-text); text-shadow: 0 0 18px rgba(0,229,255,.35); }
+
+/* ---------- Profile avatar (top-left) — tech frame ---------- */
+body.theme-future .brand__avatar {
+  position: relative;
+  width: 40px; height: 40px; flex: 0 0 40px;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 1px rgba(0,229,255,.55),
+    0 0 0 4px rgba(0,229,255,.08),
+    0 0 18px rgba(0,229,255,.28);
+  transition: box-shadow .3s ease;
+}
+body.theme-future .brand__photo {
+  display: block;
+  width: 100%; height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  transform: scale(1);
+  transition: transform .35s cubic-bezier(.22,.8,.32,1);
+}
+/* Rotating calibration ring around the avatar */
+body.theme-future .brand__avatar::after {
+  content: ""; position: absolute; inset: -6px; border-radius: 50%;
+  border: 1px dashed rgba(0,229,255,.38);
+  animation: fx-avatar-spin 10s linear infinite;
+  pointer-events: none;
+}
+@keyframes fx-avatar-spin { to { transform: rotate(360deg) } }
+body.theme-future .brand:hover .brand__avatar {
+  box-shadow:
+    0 0 0 1px rgba(0,229,255,.95),
+    0 0 0 4px rgba(0,229,255,.14),
+    0 0 26px rgba(0,229,255,.5);
+}
+body.theme-future .brand:hover .brand__photo { transform: scale(1.08); }
+
+body.theme-future .nav a { color: #B9C4D6; }
+body.theme-future .nav a:hover {
+  color: #00E5FF;
+  text-shadow: 0 0 16px rgba(0,229,255,.6);
+}
+body.theme-future .nav a.is-active::after {
+  background: linear-gradient(90deg, #00E5FF, #8B5CF6);
+  box-shadow: 0 0 10px rgba(0,229,255,.8);
+  height: 2px;
+}
+body.theme-future .nav-cta {
+  color: #00E5FF;
+  border: 1px solid rgba(0,229,255,.45);
+  border-radius: 999px;
+  padding: 6px 18px;
+  background: rgba(0,229,255,.06);
+  transition: color .25s, background .25s, box-shadow .25s, border-color .25s;
+}
+body.theme-future .nav-cta:hover {
+  color: #03110F;
+  background: #00E5FF;
+  border-color: #00E5FF;
+  box-shadow: 0 0 26px rgba(0,229,255,.55);
+}
+body.theme-future .nav-toggle span { background: #CDE1F5; }
+
+/* ============================================================
+   HERO — HUD frame with corner brackets + gradient quote
+   ============================================================ */
+body.theme-future .hero { background: transparent; }
+body.theme-future .hero__viewport { padding: 24px 0; }
+body.theme-future .hero__track {
+  position: relative;
+  height: 300px;
+  /* Solid base layer keeps the global atom-network / grid lines
+     OUT of the banner; its own neon field canvas owns the motion. */
+  background:
+    radial-gradient(60% 90% at 50% 50%, rgba(0,229,255,.05), transparent 70%),
+    radial-gradient(30% 60% at 12% 18%, rgba(186,158,255,.07), transparent 70%),
+    radial-gradient(30% 60% at 88% 84%, rgba(124,255,201,.06), transparent 70%),
+    linear-gradient(rgba(5,7,13,.97), rgba(5,7,13,.97));
+  border: 1px solid rgba(148,163,184,.10);
+  overflow: hidden;
+}
+/* Animated starfield inside the hero banner (drawn by future.js):
+   twinkling neon stars in depth layers + soft radar pulses. */
+#fx-hero {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+/* HUD corner brackets */
+body.theme-future .hero__viewport::before,
+body.theme-future .hero__viewport::after {
+  content: ""; position: absolute; width: 22px; height: 22px;
+  pointer-events: none; z-index: 2;
+}
+body.theme-future .hero__viewport { position: relative; }
+body.theme-future .hero__track .hud-bl,
+body.theme-future .hero__track .hud-br {
+  position: absolute; width: 22px; height: 22px;
+  pointer-events: none; z-index: 2;
+}
+body.theme-future .hero__viewport::before {
+  top: -2px; left: -2px; border-top: 1px solid #00E5FF; border-left: 1px solid #00E5FF;
+  filter: drop-shadow(0 0 6px rgba(0,229,255,.8));
+}
+body.theme-future .hero__viewport::after {
+  top: -2px; right: -2px; border-top: 1px solid #00E5FF; border-right: 1px solid #00E5FF;
+  filter: drop-shadow(0 0 6px rgba(0,229,255,.8));
+}
+body.theme-future .hero__track .hud-bl {
+  bottom: -2px; left: -2px; border-bottom: 1px solid #00E5FF; border-left: 1px solid #00E5FF;
+  filter: drop-shadow(0 0 6px rgba(0,229,255,.8));
+}
+body.theme-future .hero__track .hud-br {
+  bottom: -2px; right: -2px; border-bottom: 1px solid #00E5FF; border-right: 1px solid #00E5FF;
+  filter: drop-shadow(0 0 6px rgba(0,229,255,.8));
+}
+body.theme-future .hero__quote {
+  position: relative; z-index: 1;
+  font-weight: 300; letter-spacing: .01em;
+  background: linear-gradient(100deg, #D7F7FF 0%, #FFFFFF 28%, #9FE8FF 52%, #C9BBFF 76%, #D7F7FF 100%);
+  background-size: 220% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: fx-quote-shimmer 8s linear infinite;
+  filter: drop-shadow(0 0 22px rgba(0,229,255,.18));
+}
+@keyframes fx-quote-shimmer { to { background-position: -220% 0 } }
+body.theme-future .hero__quote cite {
+  font-family: "JetBrains Mono", "Space Grotesk", monospace;
+  font-size: 12px; letter-spacing: .14em; text-transform: uppercase;
+  background: none; color: #00E5FF; -webkit-text-fill-color: #00E5FF;
+  text-shadow: 0 0 14px rgba(0,229,255,.5);
+  animation: fx-cite-blink 4s ease-in-out infinite;
+}
+@keyframes fx-cite-blink { 0%,100% { opacity: .85 } 50% { opacity: .55 } }
+
+/* ============================================================
+   ACCORDION — glass rows, sheen sweep, glow states
+   ============================================================ */
+body.theme-future .acc-list {
+  background: transparent;
+  border-top: 1px solid rgba(148,163,184,.10);
+}
+body.theme-future .acc {
+  border-bottom: 1px solid rgba(148,163,184,.10);
+}
+body.theme-future .acc__btn { color: var(--color-text); }
+body.theme-future .acc__btn:focus-visible {
+  outline: 1px solid #00E5FF; outline-offset: -1px;
+}
+body.theme-future .acc__row {
+  position: relative; overflow: hidden;
+  background: linear-gradient(90deg, rgba(13,20,34,0), rgba(13,20,34,.35) 18%, rgba(13,20,34,.35) 82%, rgba(13,20,34,0));
+  transition: background .35s ease;
+}
+/* Sheen sweep on row hover */
+body.theme-future .acc__row::after {
+  content: ""; position: absolute; top: 0; bottom: 0; left: -60%;
+  width: 45%; pointer-events: none;
+  background: linear-gradient(100deg, transparent, rgba(0,229,255,.07), transparent);
+  transform: skewX(-18deg);
+  transition: left .7s ease;
+}
+body.theme-future .acc__btn:hover .acc__row::after { left: 115%; }
+body.theme-future .acc__label {
+  color: var(--color-text);
+  font-family: "Space Grotesk", "Inter", sans-serif;
+  font-weight: 400;
+  transition: color .25s ease, text-shadow .25s ease, letter-spacing .35s ease;
+}
+body.theme-future .acc__btn:hover .acc__label {
+  color: #FFFFFF;
+  text-shadow: 0 0 22px rgba(0,229,255,.65);
+}
+body.theme-future .acc.is-open .acc__label {
+  color: #00E5FF;
+  text-shadow: 0 0 26px rgba(0,229,255,.5);
+}
+body.theme-future .acc__chevron {
+  color: #9FB4CE;
+  transition: transform .45s cubic-bezier(.4,0,.2,1), color .25s, filter .25s;
+}
+body.theme-future .acc__btn:hover .acc__chevron { color: #00E5FF; }
+body.theme-future .acc.is-open .acc__chevron {
+  color: #00E5FF;
+  filter: drop-shadow(0 0 8px rgba(0,229,255,.8));
+}
+/* Open panel: holo hairline + soft inner glow */
+body.theme-future .acc.is-open { position: relative; }
+body.theme-future .acc.is-open::before {
+  content: ""; position: absolute; left: var(--gutter); right: var(--gutter); top: -1px; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(0,229,255,.6), rgba(139,92,246,.4), transparent);
+  pointer-events: none;
+}
+body.theme-future .acc__content {
+  padding: 8px 0 44px;
+}
+/* Panel content stagger reveal (uses existing open classes) */
+body.theme-future .acc.is-open .profile__body > p,
+body.theme-future .acc.is-open .exp-group,
+body.theme-future .acc.is-open .card {
+  animation: fx-rise .55s cubic-bezier(.22,.8,.32,1) both;
+}
+body.theme-future .acc.is-open .exp-group:nth-child(2) { animation-delay: .07s }
+body.theme-future .acc.is-open .exp-group:nth-child(3) { animation-delay: .14s }
+body.theme-future .acc.is-open .exp-group:nth-child(4) { animation-delay: .21s }
+body.theme-future .acc.is-open .card:nth-child(2) { animation-delay: .09s }
+body.theme-future .acc.is-open .card:nth-child(3) { animation-delay: .18s }
+body.theme-future .acc.is-open .card:nth-child(4) { animation-delay: .27s }
+@keyframes fx-rise { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
+
+/* ============================================================
+   PROFILE PANEL
+   ============================================================ */
+body.theme-future .profile__subheading {
+  font-family: "Space Grotesk", sans-serif; font-weight: 500;
+  color: #CFE2F4;
+}
+body.theme-future .profile__body p { color: #AEBDD2; }
+body.theme-future .profile__statement {
+  color: var(--color-text);
+  border-top: 1px solid rgba(148,163,184,.14);
+}
+
+/* ============================================================
+   EXPERTISE PANEL
+   ============================================================ */
+body.theme-future .exp-group__num {
+  font-family: "JetBrains Mono", monospace;
+  color: #00E5FF; letter-spacing: .2em;
+  text-shadow: 0 0 12px rgba(0,229,255,.5);
+}
+body.theme-future .exp-group__title { color: var(--color-text); }
+body.theme-future .exp-group__list { border-top: 1px solid rgba(148,163,184,.12); }
+body.theme-future .exp-group__list li {
+  color: #9FB0C6;
+  border-bottom: 1px solid rgba(148,163,184,.08);
+  transition: color .2s ease, padding-left .25s ease;
+}
+body.theme-future .exp-group__list li:hover {
+  color: #E4F4FF; padding-left: 8px;
+}
+
+/* ============================================================
+   PROJECT CARDS — glass, gradient border, tilt + spotlight
+   ============================================================ */
+body.theme-future .cards { gap: 40px; }
+body.theme-future .card {
+  position: relative;
+  background:
+    linear-gradient(rgba(13,20,34,.72), rgba(10,16,28,.86)) padding-box,
+    linear-gradient(135deg, rgba(0,229,255,.45), rgba(139,92,246,.28) 55%, rgba(0,229,255,.12)) border-box;
+  border: 1px solid transparent;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  transform-style: preserve-3d;
+  transition: transform .3s ease, box-shadow .3s ease;
+  overflow: hidden;
+}
+/* Cursor spotlight (coordinates set by future.js) */
+body.theme-future .card::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(300px circle at var(--mx,50%) var(--my,50%), rgba(0,229,255,.10), transparent 65%);
+  opacity: 0; transition: opacity .35s ease;
+}
+body.theme-future .card:hover::after { opacity: 1; }
+/* Scan sweep across the card on hover */
+body.theme-future .card::before {
+  content: ""; position: absolute; top: 0; bottom: 0; left: -70%;
+  width: 42%; pointer-events: none; z-index: 1;
+  background: linear-gradient(100deg, transparent, rgba(0,229,255,.09), transparent);
+  transform: skewX(-16deg); transition: left .8s ease;
+}
+body.theme-future .card:hover::before { left: 128%; }
+
+body.theme-future .card:hover {
+  box-shadow: var(--shadow-card-hover);
+}
+
+/* Icon tile — kept light so all brand glyphs stay legible */
+body.theme-future .card__tile {
+  background: rgba(244,248,252,.96);
+  border: 1px solid rgba(255,255,255,.22);
+  box-shadow: 0 10px 28px rgba(0,0,0,.45), inset 0 0 14px rgba(0,229,255,.10);
+  transition: box-shadow .3s ease, transform .3s ease;
+}
+body.theme-future .card:hover .card__tile {
+  box-shadow: 0 12px 34px rgba(0,0,0,.5), 0 0 26px rgba(0,229,255,.25), inset 0 0 18px rgba(0,229,255,.16);
+  transform: translateY(-2px);
+}
+body.theme-future .card__glyph--kanji {
+  color: #0A1420;
+  text-shadow: 0 0 10px rgba(0,229,255,.25);
+}
+
+body.theme-future .card__title {
+  font-family: "Space Grotesk", sans-serif;
+  color: #F3F8FF;
+  text-shadow: 0 0 24px rgba(0,229,255,.25);
+}
+body.theme-future .card__subtitle {
+  color: #8FD9F0;
+  font-weight: 500;
+}
+body.theme-future .card__about-label {
+  font-family: "JetBrains Mono", monospace;
+  color: #5E6F88;
+  letter-spacing: .18em;
+}
+body.theme-future .card__desc { color: #A3B2C9; }
+body.theme-future .card__viewmore {
+  color: #7FDCFF;
+  border: 1px solid rgba(0,229,255,.5);
+  background: rgba(0,229,255,.05);
+  transition: background .25s ease, color .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+body.theme-future .card__viewmore svg { transition: transform .25s ease; }
+body.theme-future .card__viewmore:hover,
+body.theme-future .card:hover .card__viewmore {
+  background: #00E5FF;
+  color: #03110F;
+  border-color: #00E5FF;
+  box-shadow: 0 0 28px rgba(0,229,255,.55);
+}
+body.theme-future .card__viewmore:hover svg { transform: translateX(4px); }
+
+/* ============================================================
+   FOOTER — glass, glow links
+   ============================================================ */
+body.theme-future .site-footer {
+  background: rgba(6,10,18,.6);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(0,229,255,.12);
+  position: relative;
+}
+body.theme-future .site-footer::before {
+  content: ""; position: absolute; top: -1px; left: 20%; right: 20%; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(0,229,255,.7), transparent);
+}
+body.theme-future .footer__brand span { color: var(--color-text); }
+body.theme-future .footer__brand img { filter: drop-shadow(0 0 8px rgba(0,229,255,.5)); }
+body.theme-future .footer__tagline { color: #8EA0B9; }
+body.theme-future .footer__col-title {
+  font-family: "JetBrains Mono", monospace;
+  color: #00E5FF; letter-spacing: .22em;
+}
+body.theme-future .footer__email,
+body.theme-future .footer__phone { color: #C7D5E8; }
+body.theme-future .footer__email:hover,
+body.theme-future .footer__phone:hover {
+  color: #00E5FF; text-shadow: 0 0 14px rgba(0,229,255,.6);
+}
+body.theme-future .footer__linkedin {
+  color: #DCE9F7; border: 1px solid rgba(148,163,184,.25);
+  transition: background .25s, color .25s, border-color .25s, box-shadow .25s;
+}
+body.theme-future .footer__linkedin:hover {
+  background: #00E5FF; color: #03110F; border-color: #00E5FF;
+  box-shadow: 0 0 26px rgba(0,229,255,.5);
+}
+body.theme-future .footer__links a { color: #A9BACF; }
+body.theme-future .footer__links a:hover { color: #00E5FF; }
+body.theme-future .footer__bottom { border-top: 1px solid rgba(148,163,184,.10); }
+body.theme-future .footer__bottom > span { color: #5E6F88; }
+body.theme-future .json-note { color: #A3B2C9; }
+body.theme-future .json-note code { color: #7FDCFF; }
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 768px) {
+  body.theme-future .nav {
+    background: rgba(7,11,19,.96);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(0,229,255,.16);
+  }
+  body.theme-future .nav a { border-bottom: 1px solid rgba(148,163,184,.10); color: #C4D2E4; }
+  body.theme-future .hero__viewport::before,
+  body.theme-future .hero__viewport::after { display: none; }
+  body.theme-future .hero__track { height: 220px; }
+}
+
+/* ============================================================
+   REDUCED MOTION — static, calm theme still intact
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  .fx-aurora, #fx-cursor-ring::before,
+  body.theme-future .brand__avatar::after,
+  body.theme-future .hero__quote,
+  body.theme-future .hero__quote cite { animation: none !important; }
+  body.theme-future .card::before { display: none; }
+}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="399" height="836" viewBox="0 0 399 836">
+  <rect width="399" height="836" rx="36" fill="#0D0D0D"/>
+  <rect x="2" y="2" width="395" height="832" rx="34" fill="none" stroke="#3A3A3A" stroke-width="1"/>
+  <rect x="12" y="12" width="375" height="812" rx="24" fill="#F8F8F8"/>
+  <g>
+      <text x="24" y="30" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#171717">9:41</text>
+      <rect x="315" y="18" width="36" height="12" rx="3" fill="#171717" opacity="0.15"/>
+      <rect x="317" y="20" width="32" height="8" rx="2" fill="#171717"/>
+      <rect x="353" y="22" width="8" height="4" rx="1" fill="#F8F8F8"/>
+    </g>
+<g>
+      <text x="187" y="52" font-family="Cormorant Garamond,Georgia,serif" font-size="15" font-weight="600" letter-spacing="4" fill="#171717" text-anchor="middle">Lampshades</text>
+      <line x1="0" y1="68" x2="375" y2="68" stroke="#E8E8E8" stroke-width="1"/>
+    </g>
+<g stroke="#171717" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M32 44 L20 50 L32 56"/></g>
+<g stroke="#171717" stroke-width="1.4" fill="none" stroke-linecap="round"><circle cx="345" cy="46" r="6"/><line x1="350" y1="51" x2="355" y2="56"/></g>
+<text x="24" y="92" font-family="Cormorant Garamond,Georgia,serif" font-size="18" font-weight="500" fill="#171717">Lampshades</text>
+<text x="24" y="110" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" letter-spacing="2" fill="#A6A6A6">12 PRODUCTS</text>
+<rect x="24" y="122" width="327" height="36" rx="2" fill="#F5F5F5"/>
+<text x="40" y="144" font-family="Inter,Helvetica,Arial,sans-serif" font-size="10" fill="#A6A6A6">Sort by: Featured</text>
+<path d="M323 138 l-4 4 l-4 -4" stroke="#A6A6A6" stroke-width="1.2" fill="none"/><rect x="24" y="170" width="157" height="180" rx="2" fill="#FFF" stroke="#E8E8E8" stroke-width="1"/>
+    <rect x="24" y="170" width="157" height="148" rx="2" fill="#F5F5F5"/>
+    <g color="#171717" stroke="currentColor" fill="none" stroke-width="1.2" stroke-linejoin="round">
+      <path d="M102 234 C100 234 98 236 98 238 C98 240 100 241 102 241 C104 241 106 240 106 238 C106 236 104 234 102 234 Z" fill="currentColor"/>
+      <path d="M102 241 L102 243 M96 245 L108 245 L106 248 L98 248 Z M98 248 L98 250 L106 250 L106 248 M94 252 L110 252 L108 255 L96 255 Z"/>
+    </g>
+    <text x="32" y="338" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" font-weight="600" fill="#171717">Brass Lamp</text>
+    <text x="173" y="338" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#555555" text-anchor="end">₹2,400</text><rect x="193" y="170" width="157" height="180" rx="2" fill="#FFF" stroke="#E8E8E8" stroke-width="1"/>
+    <rect x="193" y="170" width="157" height="148" rx="2" fill="#F5F5F5"/>
+    <g color="#171717" stroke="currentColor" fill="none" stroke-width="1.2" stroke-linejoin="round">
+      <path d="M271 234 C269 234 267 236 267 238 C267 240 269 241 271 241 C273 241 275 240 275 238 C275 236 273 234 271 234 Z" fill="currentColor"/>
+      <path d="M271 241 L271 243 M265 245 L277 245 L275 248 L267 248 Z M267 248 L267 250 L275 250 L275 248 M263 252 L279 252 L277 255 L265 255 Z"/>
+    </g>
+    <text x="201" y="338" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" font-weight="600" fill="#171717">Rosewood</text>
+    <text x="342" y="338" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#555555" text-anchor="end">₹3,800</text><rect x="24" y="362" width="157" height="180" rx="2" fill="#FFF" stroke="#E8E8E8" stroke-width="1"/>
+    <rect x="24" y="362" width="157" height="148" rx="2" fill="#F5F5F5"/>
+    <g color="#171717" stroke="currentColor" fill="none" stroke-width="1.2" stroke-linejoin="round">
+      <path d="M102 426 C100 426 98 428 98 430 C98 432 100 433 102 433 C104 433 106 432 106 430 C106 428 104 426 102 426 Z" fill="currentColor"/>
+      <path d="M102 433 L102 435 M96 437 L108 437 L106 440 L98 440 Z M98 440 L98 442 L106 442 L106 440 M94 444 L110 444 L108 447 L96 447 Z"/>
+    </g>
+    <text x="32" y="530" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" font-weight="600" fill="#171717">Heritage</text>
+    <text x="173" y="530" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#555555" text-anchor="end">₹4,200</text><rect x="193" y="362" width="157" height="180" rx="2" fill="#FFF" stroke="#E8E8E8" stroke-width="1"/>
+    <rect x="193" y="362" width="157" height="148" rx="2" fill="#F5F5F5"/>
+    <g color="#171717" stroke="currentColor" fill="none" stroke-width="1.2" stroke-linejoin="round">
+      <path d="M271 426 C269 426 267 428 267 430 C267 432 269 433 271 433 C273 433 275 432 275 430 C275 428 273 426 271 426 Z" fill="currentColor"/>
+      <path d="M271 433 L271 435 M265 437 L277 437 L275 440 L267 440 Z M267 440 L267 442 L275 442 L275 440 M263 444 L279 444 L277 447 L265 447 Z"/>
+    </g>
+    <text x="201" y="530" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" font-weight="600" fill="#171717">Wall Mount</text>
+    <text x="342" y="530" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#555555" text-anchor="end">₹1,900</text><rect x="147" y="800" width="80" height="3" rx="1.5" fill="#171717" opacity="0.3"/>
+</svg>
